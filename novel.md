@@ -1280,2410 +1280,1775 @@ Ibara menggeleng, tetapi ekspresinya tidak setegang tadi. Chitanda menunduk pada
 
 Itu mungkin cukup untuk hari ini.
 
-Pintu ruang klub diketuk.
+Tidak ada yang mengetuk pintu.
 
-Ketukan itu terlalu cepat untuk guru, terlalu sopan untuk siswa yang benar-benar akrab dengan kami, dan terlalu tidak sabar untuk seseorang yang hanya kebetulan lewat. Kami semua menoleh.
+Kalau ada hal yang patut disyukuri pada hari panjang, mungkin itu salah satunya. Tidak semua hari harus ditutup dengan masalah baru yang menyamar sebagai urusan kecil. Hujan masih turun, ruang klub masih lembap, dan partitur di meja masih belum menemukan tempatnya masing-masing. Itu sudah cukup untuk memenuhi kuota ketidakjelasan.
 
-"Silakan," kata Chitanda.
+Danbayashi-san datang menjelang bel pulang. Ia menerima partitur cadangan dari Chitanda, mengucapkan terima kasih dua kali, lalu pergi setelah memastikan bahwa halaman solo tidak hilang. Tidak ada drama tambahan. Tidak ada orang yang menangis. Tidak ada pengumuman bahwa seseorang telah tumbuh menjadi lebih kuat. Sore itu berakhir seperti laci yang ditutup pelan.
 
-Pintu terbuka.
+Aku pulang dengan payung yang sama.
 
-Seorang siswa laki-laki yang kukenal wajahnya tetapi tidak namanya berdiri di sana. Ia memegang selembar kertas kecil berwarna kuning muda. Di belakangnya, Satoshi mengangkat alis.
+Di jalan, Satoshi membicarakan sesuatu tentang paduan suara yang memiliki sejarah lebih panjang daripada yang kubayangkan. Ibara memotongnya tiga kali. Chitanda berjalan sedikit di belakang kami, memegang mapnya dengan kedua tangan. Sesekali ia menatap genangan air di pinggir jalan, seolah di sana ada tulisan yang belum sempat kering.
 
-"Fukube-san ada?"
-
-"Aku?" Satoshi menunjuk dirinya sendiri. "Tentu saja ada. Aku ada dalam kadar yang cukup tinggi."
-
-Siswa itu tampak tidak tahu harus bereaksi bagaimana, jadi ia memilih mengabaikannya. Pilihan yang bijaksana.
-
-"Dari kantin. Katanya ini soal kupon."
-
-"Kupon?"
-
-Satoshi berdiri dan menerima kertas itu. Setelah membacanya, ia mengeluarkan suara pendek.
-
-"Oh."
-
-Ibara menyipitkan mata. "Apa lagi?"
-
-Satoshi berbalik kepada kami. Senyumnya kembali, tetapi matanya terlihat sedikit ingin tahu.
-
-"Sepertinya ada hadiah makan siang gratis yang tidak mau dimakan."
-
-"Itu masalah kantin," kataku.
-
-"Benar," kata Chitanda.
-
-Aku menatapnya.
-
-Matanya sudah berubah.
-
-"Tapi," lanjutnya, "kenapa seseorang tidak mau memakai kupon makan gratis?"
-
-Tidak ada hal baik yang terjadi setelah Chitanda mengucapkan "kenapa".
-
-Aku melihat payung di tasku, partitur di meja, dan langit yang masih hujan.
-
-Hari ini belum selesai rupanya.
-
-## Cerita 2 - Kupon yang Tidak Dipakai
-
-### 5 - Hadiah yang Tidak Mengenyangkan
-
-Kertas kuning muda itu ternyata benar-benar dari kantin.
-
-Aku tidak tahu mengapa hal itu sedikit mengecewakan. Mungkin karena setelah gudang tua, bus, paduan suara, dan pembahasan tentang kebebasan, kata "kantin" terdengar seperti benda yang jatuh dari rak yang salah. Di satu sisi, itu melegakan. Di sisi lain, seseorang yang baru saja melewati hari panjang tidak seharusnya diminta mengerahkan pikiran untuk memikirkan nasi kari.
-
-Satoshi membaca kertas itu sekali lagi, kali ini dengan suara cukup keras agar kami semua mendengar.
-
-"Pemberitahuan. Kupon hadiah makan siang gratis nomor tujuh belas belum ditukar. Masa berlaku sampai hari ini pukul empat sore. Pemilik kupon dimohon menukarkannya di loket kantin. Jika tidak ditukar, hadiah dianggap hangus. Ditujukan kepada Fukube Satoshi dari Komite Umum, mohon bantu konfirmasi kepada siswa terkait."
-
-"Kenapa ditujukan padamu?" tanya Ibara.
-
-"Karena Komite Umum adalah tempat semua hal yang tidak punya rumah berakhir."
-
-"Jawab dengan benar."
-
-Satoshi tersenyum seperti orang yang baru saja diberi kesempatan menjelaskan sesuatu yang sebenarnya tidak perlu dijelaskan.
-
-"Kantin mengadakan undian kecil minggu ini. Hadiahnya bukan uang atau benda mewah, melainkan satu paket makan siang gratis. Karena kupon yang satu ini belum ditukar, petugas kantin bertanya kepada anggota Komite Umum yang kebetulan lewat. Aku kebetulan lewat. Itulah tragedinya."
-
-"Kalau begitu, kembalikan kepada kantin," kataku.
-
-"Sayangnya, tragedi sudah masuk ke ruang klub."
-
-Siswa yang membawa kertas itu masih berdiri di dekat pintu. Ia tampak lega karena tugasnya selesai, tetapi belum yakin apakah boleh pergi. Chitanda menyadarinya lebih dulu.
-
-"Terima kasih sudah mengantarkannya."
-
-"Ah, ya."
-
-Ia membungkuk sedikit lalu pergi. Pintu tertutup.
-
-Kertas kuning itu tinggal di tangan Satoshi.
-
-"Pemilik kuponnya siapa?" tanya Chitanda.
-
-"Nakajo Ren. Kelas 1-D."
-
-Nama itu tidak memberiku gambaran apa pun. Di SMA Kamiyama, jumlah siswa terlalu banyak untuk diingat seluruhnya, dan otakku tidak menyediakan ruang penyimpanan gratis untuk nama kelas satu yang tidak pernah berhubungan denganku. Namun Satoshi mengangguk seolah nama itu memang memiliki arti.
-
-"Kau kenal?" tanya Ibara.
-
-"Tidak bisa disebut kenal. Tapi aku tahu wajahnya. Siswa kelas satu, agak pendiam. Kalau makan di kantin, biasanya duduk di meja dekat jendela samping."
-
-"Kau tahu hal semacam itu juga?"
-
-"Mayaka, jangan meremehkan jangkauan pengamatan manusia yang sering tidak punya pekerjaan penting."
-
-"Itu bukan hal yang perlu dibanggakan."
-
-Chitanda memandang kertas kuning itu. Matanya belum sepenuhnya kembali menjadi mata yang biasa menyeret kami ke dalam berbagai masalah, tetapi arahnya sudah berbahaya.
-
-"Kalau dia mendapatkan kupon makan gratis, kenapa tidak ditukar?"
-
-Pertanyaan itu sederhana.
-
-Jawaban yang paling sederhana juga ada.
-
-"Lupa," kataku.
-
-"Tapi kantin sampai meminta Satoshi-san mencarinya. Berarti mereka sudah mengumumkannya, bukan?"
-
-"Mungkin dia tidak mendengar."
-
-"Kalau begitu, setelah diberi tahu, ia akan menukarnya."
-
-"Mungkin dia tidak suka menu hadiah."
-
-Satoshi mengangkat kertas. "Menurut ini, hadiahnya paket pilihan. Nasi kari, udon, roti isi, atau paket harian. Cukup fleksibel untuk sebuah kebaikan yang berasal dari kantin sekolah."
-
-"Mungkin dia sedang diet."
-
-Ibara menatapku. "Siswa SMA laki-laki kelas satu yang menolak makan siang gratis karena diet?"
-
-"Kemungkinannya tidak nol."
-
-"Itu pembelaan yang buruk."
-
-Aku tidak membantah. Bahkan bagiku, pembelaan itu buruk.
-
-Chitanda berdiri.
-
-"Kantin masih buka, kan?"
-
-"Tunggu," kata Ibara. "Chi-chan, ini urusan kantin. Kalau kupon itu hangus, ya sudah."
-
-"Mungkin begitu." Chitanda melihat kertas itu lagi. "Tapi kalau ia lupa, kita bisa memberitahunya. Kalau ia tidak tahu cara menukarnya, kita bisa bertanya. Dan kalau ia sengaja tidak menukarnya..."
-
-Ia berhenti.
-
-Aku menyelesaikan kalimatnya di dalam kepala.
-
-Kalau ia sengaja tidak menukarnya, Chitanda ingin tahu alasannya.
-
-"Kau baru saja berkata akan mencoba mengatakan hal lebih cepat dari kemarin," kataku.
-
-"Ya."
-
-"Itu tidak berarti kau harus mencoba mengetahui semua hal lebih cepat juga."
-
-Chitanda berkedip. Rupanya ia tidak menyangka aku akan mengatakan itu.
-
-Aku juga tidak menyangka.
-
-Namun sudah terlanjur keluar, dan menariknya kembali akan lebih boros tenaga.
-
-"Aku tahu," katanya. "Tapi ini bukan tentang memaksa seseorang menjelaskan hal yang tidak ingin ia jelaskan. Kalau masa berlaku kuponnya sampai pukul empat, setelah itu ia tidak bisa menggunakannya lagi. Aku hanya ingin tahu apakah ada sesuatu yang bisa dilakukan sebelum itu."
-
-Ibara menghela napas.
-
-"Kau sudah terdengar seperti biasa."
-
-"Apakah itu buruk?"
-
-"Tidak. Hanya saja, biasanya setelah Chi-chan terdengar seperti biasa, Oreki terlihat seperti kehilangan harapan."
-
-"Aku sudah kehilangan beberapa hal hari ini. Harapan bukan yang terbesar."
-
-Satoshi melipat kertas itu dengan rapi.
-
-"Kalau begitu, mari kita ke kantin. Sebagai catatan, aku datang bukan karena penasaran. Aku datang karena namaku tertulis di surat ini. Ini kewajiban administratif."
-
-"Tidak ada yang bertanya," kata Ibara.
-
-Kami meninggalkan ruang klub.
-
-Kantin setelah jam sekolah tidak lagi menyerupai kantin. Saat makan siang, tempat itu adalah sebuah sistem yang hampir kacau: antrean yang berbelok tanpa aturan jelas, suara nampan, uang receh, siswa yang kebingungan memilih antara roti kari dan udon, serta petugas kantin yang memanggil nomor pesanan dengan ketepatan seorang komandan perang. Namun setelah kelas berakhir, kantin berubah menjadi ruangan dengan meja kosong, kursi yang sedikit miring, dan bau minyak goreng yang tertinggal seperti catatan kaki.
-
-Di loket, seorang petugas perempuan sedang menghitung uang kembalian. Ia mengangkat wajah ketika melihat Satoshi.
-
-"Ah, Fukube-kun. Soal kupon itu?"
-
-"Saya datang bersama tim penyelamat yang tidak resmi."
-
-Petugas itu memandang kami bertiga. Ia tampak menilai apakah ia harus tertawa. Akhirnya ia memilih tersenyum sedikit saja.
-
-"Nakajo-kun belum datang. Padahal sudah diumumkan dua kali saat istirahat siang."
-
-"Dia tahu dirinya menang?" tanya Chitanda.
-
-"Seharusnya tahu. Nama pemenang ditempel di papan kantin sejak kemarin."
-
-Di samping loket, memang ada selembar kertas putih ditempel dengan selotip. Di bagian atas tertulis "Pemenang Undian Menu Musim Gugur". Beberapa nama sudah diberi tanda centang. Nomor tujuh belas, Nakajo Ren, 1-D, belum.
-
-"Hadiah seperti ini sering tidak diambil?" tanya Satoshi.
-
-"Kalau hadiah makanan, biasanya tidak." Petugas kantin meletakkan uang receh ke dalam kotak. "Kalau hadiahnya alat tulis atau gantungan kunci, ada saja yang lupa. Tapi makan siang gratis... jarang."
-
-Itu masuk akal. Dalam ekosistem siswa SMA, makanan gratis menempati posisi cukup tinggi. Mungkin tidak setinggi libur mendadak, tetapi jelas lebih tinggi daripada nasihat guru.
-
-"Nakajo-kun biasa makan di sini?" tanya Chitanda.
-
-"Hampir setiap hari. Dia biasanya membeli roti polos atau nasi porsi kecil. Kadang sup miso kalau masih ada."
-
-Ibara mengerutkan kening. "Kalau begitu, seharusnya dia senang mendapat kupon."
-
-Petugas itu tidak menjawab. Mungkin ia berpikir sama, tetapi sebagai orang dewasa yang bekerja di kantin, ia tidak ingin mengomentari kebiasaan makan seorang siswa terlalu jauh.
-
-Aku melihat daftar pemenang.
-
-Kertasnya biasa saja. Nama-nama ditulis cetak dari komputer, lalu dicentang dengan pena biru. Di bawahnya ada catatan kecil: "Kupon tidak dapat diuangkan. Berlaku sampai Jumat pukul 16.00." Hari ini Jumat.
-
-"Kuponnya ada pada Nakajo?" tanyaku.
-
-"Seharusnya. Kemarin sudah diambil oleh perwakilan kelasnya. Katanya akan disampaikan."
-
-"Perwakilan kelasnya?"
-
-"Saya lupa namanya. Anak laki-laki yang duduk di dekat pintu kelas 1-D. Rambutnya pendek."
-
-Deskripsi itu kurang lebih bisa cocok dengan setengah populasi siswa laki-laki kelas satu.
-
-Satoshi melihat jam. "Sekarang pukul tiga lewat dua puluh. Kalau kita ingin menemukan Nakajo-kun sebelum kuponnya hangus, masih ada waktu."
-
-"Kau terdengar bersemangat," kataku.
-
-"Aku terdengar bertanggung jawab."
-
-"Perbedaannya tipis."
-
-Kami keluar dari kantin dan berjalan menuju gedung kelas satu.
-
-Aku tidak terlalu sering masuk ke koridor kelas satu. Tidak ada larangan, tetapi siswa kelas dua yang berkeliaran di sana tanpa alasan akan terlihat seperti orang yang salah mengambil rute atau orang yang punya urusan merepotkan. Hari ini, sayangnya, kami punya urusan merepotkan.
-
-Kelas 1-D masih cukup ramai. Beberapa siswa duduk di meja, beberapa berdiri di dekat pintu, dan seorang anak laki-laki sedang menghapus papan tulis dengan gerakan setengah hati. Satoshi, sebagai makhluk sosial yang bisa bernapas dalam lingkungan seperti itu, langsung bertanya kepada dua siswa di dekat pintu.
-
-"Maaf. Nakajo-kun ada?"
-
-Salah satu dari mereka menunjuk ke dalam kelas.
-
-Di dekat jendela, seorang siswa laki-laki sedang memasukkan buku ke tas. Tubuhnya tidak kecil, tetapi ia tampak seperti orang yang berusaha menempati ruang sesedikit mungkin. Rambutnya rapi, seragamnya juga rapi, dan di atas mejanya ada buku catatan dengan sampul cokelat muda.
-
-Satoshi berjalan lebih dulu.
-
-"Nakajo-kun?"
-
-Siswa itu mengangkat wajah. Matanya bergerak dari Satoshi ke Ibara, ke Chitanda, lalu berhenti sebentar padaku. Aku tidak tahu apa yang ia simpulkan dari rombongan aneh ini. Mungkin ia menyimpulkan bahwa hidupnya baru saja menjadi sedikit lebih sulit. Jika iya, kesimpulan itu cukup tepat.
-
-"Ya."
-
-"Aku Fukube dari kelas dua. Soal kupon kantin..."
-
-Begitu kata "kupon" keluar, tangan Nakajo berhenti.
-
-Gerakannya kecil, tetapi cukup jelas. Ia tidak tampak terkejut. Lebih tepatnya, ia tampak seperti seseorang yang mendengar suara yang sejak tadi ia harapkan tidak terdengar.
-
-"Kantin bilang masa berlakunya sampai pukul empat," kata Satoshi. "Kalau kau lupa, masih sempat ditukar."
-
-"Saya tidak lupa."
-
-Jawabannya pendek.
-
-Chitanda melangkah setengah langkah ke depan, lalu berhenti. Sepertinya ia menahan diri agar tidak terlalu mendesak.
-
-"Kalau ada yang tidak jelas tentang cara menukarnya, kami bisa bertanya ke kantin."
-
-"Tidak apa-apa."
-
-"Tapi kuponnya akan hangus."
-
-"Ya."
-
-Tidak ada nada menantang dalam jawaban itu. Ia hanya mengatakan "ya" seolah menyetujui bahwa hari ini Jumat.
-
-Ibara membuka mulut, tetapi menutupnya lagi. Itu keputusan yang bagus. Jika ia langsung bertanya "kenapa", Nakajo mungkin akan semakin mengecil di kursinya.
-
-"Begitu," kata Satoshi. "Kalau kau memang tidak ingin memakainya, kami tidak akan memaksa."
-
-Nakajo menunduk sedikit.
-
-"Maaf sudah merepotkan."
-
-Itu kalimat yang sering dipakai untuk mengakhiri percakapan sebelum percakapan itu menjadi percakapan sungguhan.
-
-Kami tidak punya alasan kuat untuk menahannya. Nakajo memasukkan buku catatan cokelat muda ke tas, menutup ritsleting, lalu keluar dari kelas. Saat melewati kami, Chitanda menatapnya dengan ekspresi yang sulit disebut puas.
-
-"Ia tidak lupa," kata Ibara setelah Nakajo cukup jauh.
-
-"Ya," jawab Satoshi.
-
-"Dan dia juga tidak terlihat tidak suka makan gratis."
-
-"Ekspresi tidak suka makan gratis itu seperti apa?"
-
-"Satoshi."
-
-"Maaf."
-
-Aku melihat ke meja Nakajo yang kosong.
-
-Ada sesuatu yang menggangguku.
-
-"Tadi kuponnya kelihatan?" tanyaku.
-
-Chitanda menoleh. "Kupon?"
-
-"Kalau dia tidak lupa, berarti dia tahu kupon itu ada. Tapi dia tidak mengeluarkannya saat kita membahasnya."
-
-"Mungkin ada di dompet," kata Satoshi.
-
-"Mungkin."
-
-Itu jawaban yang bisa diterima, tetapi tidak terlalu menyenangkan.
-
-Kami kembali ke koridor. Pada saat itu, dari arah tangga, Nakajo terlihat lagi. Rupanya ia tidak langsung pulang. Ia berhenti di depan pintu kelas 1-D, melihat ke dalam sebentar, lalu masuk dengan langkah cepat. Karena kami baru saja keluar dari sana, secara alami kami berhenti. Atau setidaknya, Chitanda berhenti, dan karena ia berhenti, seluruh rombongan berhenti.
-
-Tidak semua hal yang terjadi di depan mata harus dilihat.
-
-Namun jika seseorang sudah berhenti, berpura-pura tidak melihat membutuhkan usaha tersendiri.
-
-Dari celah pintu, kami melihat Nakajo berdiri di samping meja yang bukan mejanya. Ia mengeluarkan selembar kertas kuning muda dari buku catatan cokelat muda, lalu menyelipkannya ke dalam buku catatan biru yang terletak di meja itu.
-
-Gerakannya cepat dan rapi.
-
-Kemudian ia keluar dari kelas melalui pintu belakang.
-
-Chitanda menarik napas kecil.
-
-"Oreki-san."
-
-"Aku melihatnya."
-
-"Itu kuponnya, kan?"
-
-"Kemungkinan besar."
-
-Ibara menatap pintu kelas 1-D.
-
-"Kalau itu kupon miliknya, kenapa dia menaruhnya di buku catatan orang lain?"
-
-Itu pertanyaan yang jauh lebih baik daripada "kenapa seseorang tidak memakai kupon makan gratis".
-
-Sayangnya, pertanyaan yang lebih baik biasanya juga lebih merepotkan.
-
-### 6 - Makan Siang yang Dikembalikan
-
-Ketika kami kembali ke ruang klub, hujan sudah berhenti.
-
-Langit di luar jendela masih berwarna abu-abu, tetapi tidak lagi tampak berniat membasahi siapa pun. Payung di tasku tetap tidak berguna. Dalam satu hari, payung itu sudah menjadi bukti bahwa persiapan tidak selalu berarti hasil. Jika benda mati bisa merasa bangga karena dibutuhkan, payungku mungkin sedang mengalami masa sulit.
-
-Di atas meja ruang klub, Satoshi meletakkan kertas kuning dari kantin, atau lebih tepatnya, salinan pemberitahuan yang tadi diberikan kepadanya. Kupon aslinya kini berada di buku catatan biru milik seseorang di kelas 1-D. Kami tidak mengambilnya. Mengambil kertas dari buku catatan orang lain hanya karena penasaran adalah tindakan yang bahkan Klub Sastra Klasik pun sebaiknya hindari.
-
-"Jadi," kata Satoshi, "fakta yang kita punya sederhana. Nakajo-kun mendapatkan kupon makan gratis, tahu kupon itu ada, tidak menukarnya, lalu memasukkannya ke buku catatan orang lain."
-
-"Mungkin dia mengembalikan kupon itu," kata Chitanda.
-
-"Kepada siapa?" tanya Ibara.
-
-"Pemilik sebenarnya."
-
-Itu kemungkinan yang memang muncul. Masalahnya, daftar kantin menyebut Nakajo sebagai pemenang. Jika ada pemilik lain, berarti ada sesuatu yang tidak tertulis di daftar itu.
-
-Aku bersandar di kursi.
-
-"Bagaimana cara seseorang mendapatkan kupon itu?"
-
-Satoshi mengeluarkan satu selebaran kecil dari sakunya. Aku tidak tahu kapan ia mengambilnya. Mungkin di kantin. Mungkin ia selalu membawa selebaran acak sebagai persiapan. Menebak kebiasaan Satoshi tidak selalu produktif.
-
-"Undian Menu Musim Gugur," katanya. "Setiap pembelian paket harian atau menu baru mendapat satu lembar undian. Tulis nama dan kelas, masukkan ke kotak. Hadiah utama, paket makan siang gratis."
-
-"Menu baru itu berapa harganya?" tanya Ibara.
-
-"Tiga ratus delapan puluh yen."
-
-"Nakajo biasanya membeli roti polos atau nasi kecil," kata Chitanda.
-
-"Itu kata petugas kantin," jawab Satoshi. "Roti polos seratus dua puluh yen, nasi kecil seratus lima puluh yen, sup miso delapan puluh yen. Kalau digabung pun tidak selalu sampai harga paket harian."
-
-"Tapi dia bisa saja membeli menu baru sekali," kata Ibara.
-
-"Bisa."
-
-Aku mengambil selebaran itu.
-
-Di bagian bawah ada tulisan kecil: "Nama pemenang diambil dari lembar undian. Kupon hanya berlaku untuk nama yang tertulis." Dengan kata lain, jika seseorang menulis nama Nakajo di lembar undian, kantin akan menganggap Nakajo sebagai pemenang.
-
-"Kita tidak tahu siapa yang membeli menu baru," kataku.
-
-"Tapi kita tahu siapa yang tidak memakai kuponnya," kata Chitanda.
-
-"Dan kita tahu dia mengembalikannya kepada seseorang."
-
-Ibara menyilangkan tangan.
-
-"Jadi ada siswa lain yang membeli menu baru, mendapat lembar undian, lalu menulis nama Nakajo?"
-
-"Kemungkinan begitu."
-
-"Kenapa?"
-
-Satoshi mengangkat jari. "Untuk membuat Nakajo-kun mendapat makan siang gratis tanpa harus bilang apa-apa."
-
-Ibara menatapnya. "Kau terdengar terlalu cepat menyimpulkan."
-
-"Aku hanya menyusun versi yang paling cocok dengan adegan tadi. Selain itu, tindakan semacam itu cukup masuk akal. Kalau kau ingin membantu seseorang yang selalu membeli makanan paling murah, memberi uang langsung jelas tidak enak. Memberi kupon hadiah lewat undian terlihat lebih natural."
-
-"Tapi Nakajo sadar."
-
-"Ya," kataku. "Karena itu dia tidak memakainya."
-
-Chitanda menunduk pada selebaran.
-
-"Kenapa ia tidak memakainya? Kalau maksud orang itu baik..."
-
-"Maksud baik tidak selalu membuat penerimanya nyaman," kata Ibara.
-
-Kalimat itu keluar lebih lembut dari yang kuduga.
-
-Chitanda mengangkat wajah.
-
-Ibara tampak sedikit tidak senang karena semua orang memandangnya, jadi ia melanjutkan dengan nada yang lebih tajam.
-
-"Kalau seseorang memberimu sesuatu diam-diam, kau bisa merasa berterima kasih. Tapi kau juga bisa merasa dilihat dari tempat yang tidak ingin kau perlihatkan. Apalagi kalau orang itu teman sekelas."
-
-Tidak ada yang langsung menjawab.
-
-Kata-kata Ibara tidak terdengar seperti deduksi, melainkan pengalaman umum yang tidak perlu disebutkan sumbernya. Dalam kasus seperti itu, bertanya lebih jauh hanya akan membuat udara memburuk.
-
-Satoshi memutar selebaran di meja.
-
-"Ada satu masalah. Jika Nakajo-kun mengembalikan kupon itu ke buku catatan biru, berarti pemberi kupon akan tahu bahwa bantuannya ditolak."
-
-"Dan kalau pemberi kupon mengambilnya lalu menukarnya," kata Chitanda, "nama yang tertulis tetap Nakajo-kun. Ia tidak bisa menukarnya."
-
-"Benar."
-
-"Jadi kupon itu akan hangus."
-
-"Kemungkinan besar."
-
-Chitanda memandang jendela. Hujan memang sudah berhenti, tetapi kaca masih menyimpan garis-garis air yang turun pelan. Satu garis bertemu garis lain, menjadi lebih berat, lalu bergerak lebih cepat sampai hilang di bingkai bawah.
-
-"Apakah tidak ada cara agar kupon itu dipakai tanpa membuat siapa pun merasa dipermalukan?"
-
-Itu pertanyaan Chitanda hari ini.
-
-Pertanyaan kemarin adalah bagaimana seseorang menyanyikan kebebasan yang belum ia pahami. Pertanyaan hari ini adalah bagaimana seseorang memakan makan siang gratis tanpa merasa sedang dikasihani.
-
-Perbedaannya besar.
-
-Namun rasa merepotkannya tidak terlalu berbeda.
-
-"Ada," kata Satoshi.
-
-Aku menatapnya.
-
-Ia tersenyum.
-
-"Kita mencuri kupon itu, menukarnya, lalu membagi makanannya secara merata. Dengan begitu, semua orang menjadi pelaku dan korban."
-
-"Ditolak," kata Ibara.
-
-"Aku belum selesai."
-
-"Tidak perlu selesai."
-
-Chitanda tampak memikirkan sesuatu. "Kalau kantin sendiri yang menganggapnya kesalahan administrasi?"
-
-Satoshi berhenti memutar selebaran.
-
-"Maksudmu?"
-
-"Misalnya, kupon nomor tujuh belas tidak bisa dipakai karena nama pada lembar undian tidak sesuai dengan orang yang menerima kupon. Kalau begitu, kantin bisa membatalkannya."
-
-"Itu hanya membuat kupon hangus dengan lebih resmi," kataku.
-
-"Belum tentu. Kalau hadiah itu sudah disiapkan, kantin bisa menggunakannya sebagai makanan contoh. Bukan untuk Nakajo-kun saja, tapi untuk beberapa siswa. Misalnya meja tempat ia biasa duduk."
-
-Ibara memandang Chitanda.
-
-"Chi-chan, kau baru saja menyusun rencana yang cukup licik."
-
-"Benarkah?"
-
-"Itu pujian."
-
-"Aku tidak yakin harus senang."
-
-Satoshi menepuk meja sekali, pelan.
-
-"Bisa. Kantin memang sering membagikan sisa roti menjelang tutup kalau jumlahnya tanggung. Kalau aku bilang kupon ini bermasalah dan lebih baik diubah menjadi pembagian contoh menu, mereka mungkin mau. Apalagi ini hanya satu paket."
-
-"Kau punya wewenang?" tanyaku.
-
-"Tidak."
-
-"Itu terdengar menjanjikan."
-
-"Tapi aku punya kemampuan terlihat seperti orang yang punya wewenang kecil."
-
-Sayangnya, itu benar.
-
-Kami kembali ke kantin.
-
-Petugas kantin yang tadi masih ada. Ia sedang menutup salah satu wadah lauk dengan penutup logam. Ketika melihat kami datang lagi, ia tampak tidak sepenuhnya terkejut. Mungkin orang yang bekerja di kantin sekolah sudah terbiasa dengan siswa yang kembali karena lupa membeli sesuatu, lupa mengambil kembalian, atau lupa bahwa mereka belum cukup kenyang.
-
-Satoshi menjelaskan dengan bahasa yang lebih rapi daripada biasanya. Ia tidak menyebut bahwa Nakajo mengembalikan kupon ke buku catatan orang lain. Ia hanya mengatakan ada kemungkinan lembar undian diisi oleh siswa selain pemilik nama, sehingga kupon nomor tujuh belas sebaiknya tidak ditukar sebagai hadiah pribadi. Sebagai gantinya, agar hadiah tidak terbuang, bisakah kantin menjadikannya contoh menu yang dibagi ke meja kelas 1-D besok siang?
-
-Petugas kantin mendengarkan sampai selesai.
-
-"Kalian memikirkan hal rumit hanya untuk satu kupon, ya."
-
-"Itu kelemahan pendidikan menengah," kata Satoshi.
-
-Petugas itu tertawa kecil.
-
-"Boleh saja. Tapi jangan sampai terlihat seperti hadiah khusus. Besok ada menu kroket labu. Biasanya ada beberapa potong untuk contoh. Saya bisa menambah satu piring kecil untuk meja dekat jendela, bilang saja promosi menu."
-
-Chitanda menunduk. "Terima kasih banyak."
-
-"Jangan berterima kasih terlalu serius. Ini hanya kroket."
-
-Kalimat itu terdengar ringan. Namun kadang keringanan seperti itu justru yang dibutuhkan agar sesuatu bisa diterima.
-
-Keesokan harinya, kami tidak benar-benar mengawasi.
-
-Setidaknya, itulah yang ingin kukatakan. Pada kenyataannya, Satoshi mengajakku ke kantin dengan alasan ingin membeli roti, Ibara ikut karena tidak percaya Satoshi hanya membeli roti, dan Chitanda sudah berada di dekat pintu kantin lebih dulu dengan alasan yang bahkan tidak sempat ia buat. Jika ini bukan mengawasi, mungkin definisi mengawasi perlu diperbarui.
-
-Saat istirahat siang, kantin kembali menjadi makhluk yang berisik. Antrean bergerak, berhenti, lalu bergerak lagi. Di meja dekat jendela samping, Nakajo duduk bersama tiga siswa lain. Di antara mereka ada siswa yang mejanya kemarin memiliki buku catatan biru. Ia tertawa pendek menanggapi sesuatu yang dikatakan teman di sebelahnya, tetapi matanya beberapa kali bergerak ke arah Nakajo.
-
-Petugas kantin keluar dari sisi loket membawa piring kecil.
-
-"Promosi menu baru. Meja ini dapat contoh kroket labu. Kalau cocok, beli besok."
-
-Salah satu siswa di meja itu langsung bersorak kecil. Siswa dengan buku catatan biru tampak terkejut. Nakajo memandang piring itu, lalu petugas kantin, lalu teman-temannya.
-
-"Gratis?" tanya salah satu dari mereka.
-
-"Contoh menu," kata petugas kantin. "Gratis kalau kalian tidak mengeluh terlalu keras."
-
-Mereka tertawa.
-
-Piring itu diletakkan di tengah meja. Ada beberapa potong kroket kecil, cukup untuk dibagi, tidak cukup untuk membuat siapa pun merasa menerima hadiah besar. Salah satu siswa langsung mengambil. Siswa dengan buku catatan biru mengambil setelahnya, lalu mendorong piring sedikit ke arah Nakajo.
-
-Nakajo diam sebentar.
-
-Kemudian ia mengambil satu potong.
-
-Itu saja.
-
-Tidak ada musik yang berbunyi. Tidak ada orang yang bertepuk tangan. Tidak ada pengumuman bahwa satu persoalan kecil telah diselesaikan dengan cara yang tidak akan tercatat di mana pun. Seorang siswa kelas satu hanya memakan sepotong kroket labu yang dibagikan sebagai contoh menu.
-
-Namun Chitanda mengembuskan napas dengan pelan.
-
-"Syukurlah."
-
-"Kau tahu," kata Satoshi, "kalau kita terus memecahkan masalah dengan membagikan makanan, Klub Sastra Klasik mungkin akan menjadi organisasi paling populer di sekolah."
-
-"Itu tidak akan terjadi," kataku.
-
-"Kenapa?"
-
-"Karena kita tidak punya anggaran."
-
-Ibara melihat meja dekat jendela itu.
-
-"Yang penting mereka tidak tahu."
-
-"Siapa yang tidak tahu?" tanya Satoshi.
-
-"Semua orang."
-
-Satoshi tersenyum kecil. "Jawaban yang sangat baik."
-
-Chitanda masih memperhatikan meja itu. Aku bisa menebak apa yang ia pikirkan, atau setidaknya menebak arah pikirannya. Ia mungkin ingin tahu siapa yang pertama kali menulis nama Nakajo di lembar undian. Ia mungkin ingin tahu apakah Nakajo akan berterima kasih, apakah siswa dengan buku catatan biru akan meminta maaf, apakah hubungan mereka akan berubah setelah kupon itu kembali tanpa kata.
-
-Namun ia tidak mengatakan "saya penasaran".
-
-Itu membuatku sedikit terkejut.
-
-Chitanda menyadari tatapanku.
-
-"Ada apa, Oreki-san?"
-
-"Tidak."
-
-"Benarkah?"
-
-"Aku hanya berpikir, kadang nama yang tidak disebut menyelesaikan lebih banyak hal."
-
-Chitanda memandangku sejenak, lalu mengangguk perlahan.
-
-"Ya."
-
-Jawaban itu pendek.
-
-Mungkin cukup.
-
-Kami meninggalkan kantin sebelum terlihat terlalu mencurigakan. Di koridor depan kantin, papan pengumuman sudah mulai dipenuhi kertas baru menjelang Kanya Festival. Jadwal rapat, daftar perlengkapan, pengumuman klub, dan beberapa poster berwarna saling menempati ruang dengan kesopanan yang terbatas.
-
-Ibara tiba-tiba berhenti.
-
-"Tunggu."
-
-Satoshi, yang hampir menabraknya, berhenti setengah langkah di belakang.
-
-"Mayaka, kalau kau berhenti mendadak di koridor, orang di belakangmu bisa mengalami tragedi."
-
-"Lihat itu."
-
-Ia menunjuk salah satu poster Kanya Festival.
-
-Poster itu bergambar gerbang sekolah, beberapa balon kata, dan tulisan besar yang mengumumkan jadwal pembukaan. Warnanya cukup mencolok. Secara umum, tidak ada yang aneh.
-
-Kecuali posisinya.
-
-Poster itu ditempel terlalu rendah.
-
-Bagian bawahnya hampir sejajar dengan pinggang siswa yang berdiri di depannya, sementara bagian atas papan masih memiliki ruang kosong yang cukup luas. Jika yang menempel adalah siswa pendek, hal itu bisa dipahami. Namun empat paku payung di sudut poster terpasang rapi, jaraknya sama, dan sisi kertasnya sejajar dengan bingkai papan.
-
-Dengan kata lain, poster itu tidak ditempel asal-asalan.
-
-Ibara menyipitkan mata.
-
-"Ini sengaja."
-
-Aku melihat papan pengumuman itu.
-
-Hari-hari setelah hujan rupanya tidak selalu lebih kering.
-
-## Cerita 3 - Poster yang Terlalu Rendah
-
-### 7 - Papan yang Penuh Bekas Pin
-
-Di SMA Kamiyama, papan pengumuman bukan hanya papan.
-
-Secara fisik, tentu saja ia papan. Permukaannya dilapisi bahan yang cukup lunak untuk ditusuk paku payung, cukup keras untuk tidak langsung hancur, dan cukup tua untuk menyimpan bekas tusukan dari masa ketika kami masih belum masuk sekolah ini. Namun secara sosial, papan pengumuman adalah medan perang yang disepakati tanpa rapat. Setiap klub ingin kertasnya terlihat. Setiap panitia ingin pengumumannya tidak tertutup. Setiap siswa ingin lewat tanpa harus membaca terlalu banyak informasi yang tidak berhubungan dengannya.
-
-Poster Kanya Festival yang ditunjuk Ibara menempati bagian bawah medan perang itu.
-
-"Memang rendah," kata Satoshi.
-
-"Itu bukan sekadar rendah," kata Ibara.
-
-"Ada jenis rendah yang berbeda?"
-
-"Ada. Rendah karena asal tempel, dan rendah karena sengaja ditempel di sana."
-
-Chitanda mendekat ke papan. Aku ingin mengatakan bahwa mendekat ke papan pengumuman tidak termasuk kegiatan yang harus dilakukan oleh empat anggota Klub Sastra Klasik setelah makan siang, tetapi kalimat seperti itu biasanya hanya berfungsi sebagai hiasan. Tidak ada yang akan mendengarkannya.
-
-Poster itu berukuran B4. Di tengahnya ada gambar gerbang sekolah yang dibuat dengan garis sederhana. Beberapa balon kata mengelilingi gerbang itu, masing-masing memuat nama acara: konser mini, pameran kaligrafi, kafe kelas, pertunjukan panggung. Judul "Kanya Festival" dicetak besar di atas. Warna poster cukup cerah untuk menarik perhatian, tetapi tidak sampai menyakiti mata.
-
-Masalahnya, bagian atas papan kosong.
-
-Jika poster digeser ke atas sekitar tiga puluh sentimeter, ia akan berada di posisi yang wajar. Orang dewasa bisa membacanya tanpa menunduk. Siswa kelas satu yang tidak terlalu tinggi pun tidak perlu merasa sedang membaca pengumuman untuk anak SD.
-
-"Mungkin yang menempel poster ini pendek," kata Satoshi.
-
-Ibara menoleh kepadanya.
-
-"Aku tidak sedang mengejek tinggi badan siapa pun," tambah Satoshi.
-
-"Kalau orang pendek yang menempel, biasanya sudutnya tidak serapi ini." Ibara menunjuk empat sudut poster. "Lihat. Jarak paku payung ke tepi kertas hampir sama semua. Sisi poster juga sejajar dengan bingkai papan. Orang yang menempelnya tahu cara menempel poster."
-
-Aku melihat lebih dekat.
-
-Benar. Poster itu rendah, tetapi tidak miring. Justru karena rapi, posisinya terasa aneh.
-
-"Mungkin ia ingin anak kecil yang datang ke festival bisa membaca," kataku.
-
-"Kanya Festival bukan acara penitipan anak," kata Ibara.
-
-Chitanda memandang bagian bawah poster. "Di baliknya ada sesuatu?"
-
-Itu pertanyaan yang membuat Ibara sedikit mengangguk.
-
-"Mungkin."
-
-Ia tidak langsung menyentuh poster. Mayaka Ibara bisa cukup kasar kepada Satoshi, tetapi terhadap kertas yang ditempel rapi, ia punya kesopanan yang berbeda. Ia menunduk dan melihat sisi bawah poster dari samping.
-
-"Ada bekas lem."
-
-"Lem?" tanya Satoshi.
-
-"Bukan dari poster ini. Poster ini pakai paku payung. Tapi di belakangnya ada bekas lem lama."
-
-Satoshi ikut menunduk. Chitanda juga. Dari kejauhan, mungkin kami terlihat seperti empat siswa yang menemukan serangga langka di papan pengumuman. Itu bukan citra yang ingin kubawa dalam riwayat sekolahku.
-
-Di balik sisi bawah poster, memang terlihat garis kusam. Bukan garis yang tegas. Lebih seperti sisa kertas lama yang pernah ditempel dengan lem cair, lalu dicabut tanpa seluruh permukaannya ikut terangkat. Di bagian kiri bawah, ada empat lubang pin lama yang tersusun hampir membentuk persegi.
-
-Poster baru menutup semua bekas itu dengan tepat.
-
-"Sengaja," kata Ibara.
-
-"Atau kebetulan yang cukup terampil," kataku.
-
-"Kau sendiri tidak percaya itu."
-
-Benar.
-
-Aku tidak percaya.
-
-Saat kami masih memandangi poster itu, seorang siswi datang dari arah tangga sambil membawa gulungan kertas. Ia mengenakan ban lengan panitia Kanya. Rambutnya dipotong sebahu, dan langkahnya menunjukkan bahwa ia sudah berjalan bolak-balik terlalu banyak hari itu.
-
-"Ah."
-
-Ia berhenti ketika melihat kami di depan papan.
-
-"Kalian dari Klub Sastra Klasik, kan?"
-
-Satoshi tersenyum. "Tergantung urusannya."
-
-"Kalau urusannya buruk?" tanya siswi itu.
-
-"Kami mungkin hanya kebetulan lewat."
-
-"Kalau begitu, kali ini kebetulan lewatlah sebentar." Ia menunjuk poster yang rendah. "Aku Kouno Rie dari panitia Kanya. Poster itu harus dipindah. Ada yang menempelnya terlalu rendah, dan aku baru mau membetulkan."
-
-"Kau yang membuat poster?" tanya Ibara.
-
-"Bukan. Tapi aku yang mengatur papan pengumuman. Kalau semua orang menempel seenaknya, papan ini akan menjadi tempat pembuangan kertas."
-
-Kalimat itu membuat Ibara tampak sedikit menghargainya.
-
-"Jangan dipindah dulu," kata Ibara.
-
-Kouno mengangkat alis. "Kenapa?"
-
-"Karena mungkin ada alasan poster itu ditempel di sana."
-
-"Alasan estetika yang buruk?"
-
-"Bukan. Lihat bekas di belakangnya."
-
-Kouno menunduk. Setelah melihat sisi poster, ekspresinya berubah sedikit. Ia bukan terkejut besar. Lebih tepatnya, wajahnya mengatakan bahwa satu pekerjaan kecil baru saja berubah menjadi pekerjaan yang tidak bisa diselesaikan dengan memindahkan paku payung.
-
-"Bekas pengumuman lama," katanya.
-
-"Kau tahu pengumuman apa?"
-
-"Tidak. Papan ini dibersihkan minggu lalu. Banyak bekas kertas yang sudah terlalu lama. Aku tidak membaca semuanya."
-
-"Siapa yang menempel poster ini?" tanya Chitanda.
-
-"Seharusnya siswa panitia kelas satu. Namanya Takase. Aku menyuruhnya menempel tiga poster Kanya di papan lantai satu, dua, dan dekat kantin. Dua lainnya normal. Hanya yang ini rendah."
-
-"Berarti dia sengaja membuat satu berbeda," kata Ibara.
-
-Kouno menyilangkan tangan.
-
-"Atau dia salah sekali dari tiga percobaan."
-
-"Itu juga mungkin," kata Satoshi. "Manusia jarang konsisten dalam kesalahannya."
-
-Ibara tidak menanggapi. Ia memandang bekas lem di balik poster.
-
-"Kalau dipindah ke atas, bekas ini akan terlihat lagi."
-
-"Bekas lem saja bukan masalah," kata Kouno.
-
-"Bukan hanya lem."
-
-Ibara menunjuk bagian kanan bawah yang tertutup poster. Dari sudut samping, terlihat sedikit kertas putih yang tertinggal. Di atasnya ada potongan huruf. Hanya dua karakter yang jelas: "ceri". Sebelum dan sesudahnya hilang.
-
-"Ceri?" tanya Chitanda.
-
-"Bukan buah, sepertinya," kata Satoshi.
-
-Ia mengatakannya terlalu cepat.
-
-Aku menoleh.
-
-Satoshi sedang tersenyum seperti biasa, tetapi matanya tidak benar-benar bercanda.
-
-"Kau mengenali sesuatu?" tanyaku.
-
-"Tidak yakin."
-
-"Kalau kau tidak yakin, biasanya kau punya tiga kemungkinan dan satu di antaranya hampir benar."
-
-"Houtarou, kau terlalu percaya pada kemampuan database-ku."
-
-"Aku hanya percaya pada kebiasaan burukmu."
-
-Satoshi mengangkat kedua tangan.
-
-"Ada klub kecil yang namanya mungkin mengandung kata itu. Klub Penelitian Cerita Rakyat. Mereka kadang menulis singkat 'Peneliti Cerita Rakyat' di pengumuman. Tapi aku tidak tahu apakah itu bekas mereka."
-
-"Klub itu masih ada?" tanya Chitanda.
-
-Satoshi menggeleng.
-
-"Tidak. Tahun ini tidak masuk daftar klub aktif."
-
-Kouno menghela napas.
-
-"Kalau begitu, poster ini menutup bekas klub yang sudah tidak ada?"
-
-"Mungkin," kata Ibara.
-
-"Dan itu alasan untuk membiarkan poster Kanya ditempel terlalu rendah?"
-
-Ibara tidak segera menjawab.
-
-Kerapian papan pengumuman jelas penting bagi Kouno. Posisi poster yang salah membuat seluruh susunan terlihat berat sebelah. Bahkan aku, yang tidak memiliki minat khusus terhadap desain papan pengumuman, bisa melihatnya. Namun jika poster itu dipindah, bekas pengumuman klub yang sudah bubar akan muncul kembali di tengah papan yang paling ramai dilewati siswa.
-
-"Siapa Takase?" tanya Ibara.
-
-Kouno memandang lorong. "Kelas 1-B. Dia sedang membantu mengangkut kardus di ruang panitia."
-
-"Aku ingin bertanya sesuatu padanya."
-
-Kouno tampak menimbang apakah ia harus mengizinkan siswa dari klub lain ikut campur. Lalu ia melihat poster itu lagi.
-
-"Baik. Tapi jangan membuatnya takut. Dia sudah cukup takut setiap kali aku memegang daftar tugas."
-
-"Kau terdengar menyadari masalahmu sendiri," kata Satoshi.
-
-"Itu tidak berarti aku akan memperbaikinya hari ini."
-
-Kouno berjalan lebih dulu. Ibara mengikutinya tanpa ragu. Chitanda juga. Aku dan Satoshi berjalan di belakang.
-
-"Kau benar-benar tidak yakin?" tanyaku pelan.
-
-"Tentang klub itu?"
-
-"Ya."
-
-Satoshi tersenyum tipis.
-
-"Aku yakin klub itu sudah tidak ada. Yang tidak kuyakini adalah apakah orang yang menutup bekasnya ingin kita tahu alasan itu."
-
-Itu jawaban yang tidak nyaman.
-
-Ketidaknyamanan itu biasanya tanda bahwa kami sudah terlalu jauh untuk pura-pura hanya lewat.
-
-### 8 - Klub yang Tidak Ada
-
-Ruang panitia Kanya berisi terlalu banyak kardus untuk ukuran ruangan kelas biasa.
-
-Kardus-kardus itu ditumpuk di dekat dinding, sebagian bertuliskan "hiasan panggung", "pita pembatas", "kabel", dan "jangan dibuka sampai Jumat". Tulisan terakhir membuatku ingin tahu apa yang akan terjadi bila dibuka pada Kamis, tetapi rasa ingin tahu itu bisa kuabaikan dengan mudah. Di tengah ruangan, beberapa siswa panitia memeriksa daftar perlengkapan. Suasana di sana bukan panik, tetapi cukup dekat untuk dianggap saudara jauhnya.
-
-Kouno memanggil seorang siswa kelas satu yang sedang mengikat tali rafia.
-
-"Takase-kun."
-
-Siswa itu menoleh dengan wajah orang yang siap menerima koreksi.
-
-"Ya?"
-
-"Poster di papan kantin. Kau yang menempelnya?"
-
-"Ya."
-
-"Kenapa rendah?"
-
-Pertanyaan Kouno terlalu langsung. Bahkan Ibara tampak sedikit terkejut, dan itu bukan hal yang sering terjadi.
-
-Takase menunduk. "Maaf. Saya akan menempelkannya lagi."
-
-"Bukan itu yang kutanyakan. Kenapa rendah?"
-
-Ia memegang tali rafia dengan kedua tangan. Simpulnya sudah jadi, tetapi ia terus menarik ujungnya seolah bisa membuat simpul itu lebih benar dari sebelumnya.
-
-"Saya kira lebih mudah dilihat."
-
-Kebohongan itu tidak buruk. Hanya terlalu cepat.
-
-Kouno membuka mulut, tetapi Ibara mendahuluinya.
-
-"Poster itu menutup bekas pengumuman Klub Penelitian Cerita Rakyat, kan?"
-
-Takase mengangkat wajah.
-
-Itu cukup sebagai jawaban.
-
-Satoshi bersandar di dekat pintu. Chitanda memandang Takase dengan mata yang tidak mendesak, tetapi tetap membuat seseorang sulit berpaling. Aku memilih berdiri di tempat yang tidak terlalu terlihat. Dalam situasi seperti ini, kehadiran terlalu banyak orang hanya akan membuat jawaban menjadi lebih kecil.
-
-"Kau anggota klub itu?" tanya Ibara.
-
-Takase menggeleng.
-
-"Bukan. Saya kelas satu."
-
-"Kalau begitu, kenapa?"
-
-"Senpai saya."
-
-Ia berhenti. Lalu, seolah menyadari kalimat itu terlalu kurang, ia menambahkan, "Di SMP. Mizutani-senpai. Dia masuk SMA Kamiyama lebih dulu. Dia anggota klub itu."
-
-"Klubnya bubar karena tidak cukup anggota," kata Satoshi.
-
-Takase memandangnya. "Senpai tahu?"
-
-"Aku hanya tahu daftar klub. Tidak lebih."
-
-Itu mungkin benar. Namun cara Satoshi mengatakannya membuatku tidak yakin apakah "tidak lebih" berarti "sedikit lebih".
-
-Takase memandang tali rafia di tangannya.
-
-"Mizutani-senpai bilang dia tidak apa-apa. Katanya klub kecil memang begitu. Kalau tidak ada anggota baru, ya selesai. Tapi waktu saya melihat bekas pengumuman itu masih di papan..."
-
-Ia tidak menyelesaikan kalimatnya.
-
-"Ada yang menertawakannya?" tanya Chitanda pelan.
-
-"Tidak. Belum."
-
-Belum.
-
-Kata itu menjelaskan lebih banyak daripada laporan panjang.
-
-Kanya Festival akan membuat papan pengumuman ramai dilihat. Siswa yang biasanya melewati papan tanpa menoleh akan berhenti. Siswa dari luar sekolah mungkin akan membaca pengumuman lama dan bertanya apa itu. Bekas kertas yang biasanya hanya sampah visual bisa berubah menjadi bahan komentar. Tidak perlu ada niat jahat. Kadang rasa malu lahir dari perhatian yang terlalu ringan.
-
-"Jadi kau menutupnya," kata Ibara.
-
-Takase mengangguk.
-
-"Saya tahu posisinya jelek. Tapi kalau dipindah, bekasnya terlihat lagi. Saya pikir, hanya sampai papan dibersihkan berikutnya."
-
-Kouno mengusap pelipis.
-
-"Kau seharusnya bilang."
-
-"Maaf."
-
-"Kalau semua orang menutup bekas yang tidak mereka sukai tanpa bilang, papan itu akan menjadi lapisan kertas aneh."
-
-"Maaf."
-
-Jawaban Takase makin kecil.
-
-Ibara memandangnya, lalu memandang Kouno.
-
-"Poster itu tetap harus dinaikkan."
-
-Takase menunduk.
-
-Namun Ibara belum selesai.
-
-"Tapi bekas pengumuman lama juga tidak perlu ditampilkan. Kalau papan itu memang mau dirapikan untuk Kanya, rapikan semuanya. Jangan hanya memindahkan satu poster."
-
-Kouno menatap Ibara. "Maksudmu?"
-
-"Lepas poster Kanya. Bersihkan sisa kertas lama. Kalau bekas lem tidak bisa hilang, tutup dengan kertas jadwal kecil yang memang perlu ditempel. Setelah itu tempel poster Kanya di posisi yang benar."
-
-"Itu pekerjaan tambahan."
-
-"Ya."
-
-"Kau mengatakannya dengan mudah."
-
-"Karena aku akan membantu."
-
-Aku menoleh kepada Ibara.
-
-Ia tidak menoleh balik. Keputusan telah dibuat, rupanya tanpa rapat. Dalam organisasi kecil bernama Klub Sastra Klasik, rapat sering kali memang hanya formalitas yang terjadi setelah seseorang memutuskan sesuatu.
-
-"Aku juga akan membantu," kata Chitanda.
-
-"Kalau semua orang membantu, aku akan mengawasi," kata Satoshi.
-
-"Kau juga membantu," kata Ibara.
-
-"Aku khawatir kemampuan estetisku merusak papan."
-
-"Kalau begitu, kau bersihkan bekas lem."
-
-Satoshi menatapku, seolah meminta pertolongan.
-
-Aku memutuskan untuk tidak melihatnya.
-
-Kouno akhirnya menghela napas.
-
-"Baik. Kalau kalian membantu, aku tidak keberatan. Tapi jangan membuat susunan papan lebih buruk."
-
-"Aku tidak akan membiarkan itu terjadi," kata Ibara.
-
-Ucapan itu memiliki kepercayaan diri yang cukup kuat untuk menakuti paku payung.
-
-Kami kembali ke papan pengumuman dengan membawa kain lap, penggaris panjang, beberapa kertas jadwal, dan cairan pembersih yang baunya terlalu tegas. Poster Kanya dilepas. Di baliknya, bekas pengumuman lama terlihat lebih jelas.
-
-Klub Penelitian Cerita Rakyat Menerima Anggota Baru.
-
-Di bawah tulisan itu, hanya tersisa potongan kalimat. "Pertemuan setiap..." lalu robek. "Ruang..." lalu hilang. Ada gambar kecil yang mungkin dimaksudkan sebagai topeng festival, tetapi sebagian wajahnya ikut tercabut bersama kertas. Bukan sesuatu yang lucu. Justru karena tidak lucu, ia tampak lebih menyedihkan.
-
-Takase melihatnya sebentar, lalu memalingkan muka.
-
-Ibara tidak mengatakan apa-apa.
-
-Ia membasahi kain, menekan bekas kertas, lalu menggosok perlahan. Gerakannya sabar. Tidak seperti orang yang sedang membersihkan noda, melainkan seperti orang yang sedang mengembalikan permukaan pada fungsi semula.
-
-"Klub itu benar-benar tidak ada lagi?" tanya Chitanda.
-
-Satoshi melihat daftar klub yang ditempel Kouno di papan sebelah.
-
-"Tidak ada di daftar tahun ini. Mungkin semua anggotanya lulus, atau tidak ada pembina. Klub kecil sering tidak mati dengan suara keras. Ia hanya tidak muncul di daftar berikutnya."
-
-Kalimat itu membuat Ibara berhenti sesaat.
-
-Kemudian ia kembali menggosok.
-
-"Keluar dari sebuah klub," katanya, "bukan berarti semua yang pernah dibuat jadi tidak ada."
-
-Tidak ada yang menanggapi.
-
-Aku tidak tahu apakah Ibara sedang memikirkan Manga Research Society. Mungkin iya, mungkin tidak. Memastikan itu akan menjadi tindakan yang tidak sopan. Seseorang boleh berbicara dari pengalaman tanpa diminta memperlihatkan sumbernya.
-
-Bekas lem lama akhirnya tidak hilang sepenuhnya. Ada warna kusam yang tetap tertinggal. Ibara menutupinya dengan jadwal rapat panitia yang memang perlu ditempel, lalu mengatur ulang dua poster kecil di sampingnya. Poster Kanya ditempel lebih tinggi, tepat di tengah papan. Kali ini papan itu tampak wajar.
-
-Takase berdiri di belakang kami.
-
-"Terima kasih."
-
-"Jangan berterima kasih kepadaku," kata Ibara. "Lain kali, bilang pada panitia sebelum menempel poster seenaknya."
-
-"Ya."
-
-"Dan kalau kau ingin menjaga sesuatu, jaga dengan cara yang tidak membuat orang lain harus menebak terlalu banyak."
-
-Takase mengangguk. Ia tampak tidak tahu harus menjawab apa.
-
-Kouno memeriksa papan, lalu mengangguk puas.
-
-"Ini lebih baik."
-
-"Tentu saja," kata Ibara.
-
-"Kau mau masuk panitia dekorasi?"
-
-"Tidak."
-
-Jawabannya begitu cepat hingga Satoshi tertawa kecil.
-
-Saat kami hendak pergi, Kouno menerima panggilan dari seorang guru di ujung koridor. Ia menoleh kepada kami.
-
-"Kalian benar-benar Klub Sastra Klasik?"
-
-"Pertanyaan itu mulai sering muncul akhir-akhir ini," kataku.
-
-"Kalau begitu, ada guru perpustakaan yang mencari kalian tadi. Kase-sensei. Katanya kalau melihat kalian, suruh datang ke perpustakaan."
-
-Chitanda berkedip.
-
-"Perpustakaan?"
-
-"Ya. Katanya ada buku yang kembali, tapi tidak tahu dari mana."
-
-Satoshi menepuk-nepuk tangannya yang terkena bau pembersih.
-
-"Setelah kupon dan poster, sekarang buku. Urusan kita makin sesuai nama klub."
-
-"Jangan senang dulu," kataku.
-
-"Aku tidak senang. Aku hanya menemukan konsistensi."
-
-Ibara menatap papan yang sudah rapi sekali lagi. Matanya berhenti pada jadwal rapat yang menutup bekas lem lama.
-
-"Setidaknya kali ini," katanya, "yang tidak terlihat memang tidak perlu terlihat."
-
-Kami menuju perpustakaan.
-
-Aku merasa hari itu sudah cukup panjang.
-
-Tentu saja, hari yang cukup panjang jarang meminta pendapatku.
-
-## Cerita 4 - Buku Tanpa Peminjam
-
-### 9 - Cap Tanggal yang Kosong
-
-Perpustakaan sekolah setelah jam pelajaran berakhir memiliki jenis sunyi yang berbeda dari ruang kelas kosong.
-
-Ruang kelas kosong terasa seperti tempat yang baru saja ditinggalkan. Kursi belum sepenuhnya lurus, kapur masih menempel di papan, dan udara menyimpan sisa suara siswa. Perpustakaan, sebaliknya, tampak seperti tempat yang sejak awal memang menunggu untuk diam. Bahkan ketika ada beberapa siswa membaca, suara halaman yang dibalik terdengar seperti bagian dari keheningan itu sendiri.
-
-Kase-sensei berdiri di meja sirkulasi.
-
-Ia guru perpustakaan yang jarang meninggikan suara. Jika seseorang melanggar aturan, ia tidak perlu marah. Ia hanya menatap pelanggar itu dengan wajah yang membuat orang tersebut merasa telah mengecewakan kamus, katalog, dan seluruh sistem pengetahuan manusia.
-
-"Terima kasih sudah datang," katanya.
-
-Di atas meja ada sebuah buku tua.
-
-Sampulnya berwarna cokelat gelap, tidak mengilap. Judulnya dicetak dengan huruf yang sudah sedikit pudar: Pengantar Hukum Keluarga dan Warisan. Di sudut bawah sampul ada label perpustakaan lama yang warnanya berbeda dari label buku-buku sekarang.
-
-Chitanda melihat judul itu, lalu menarik tangannya yang hampir menyentuh sampul.
-
-Gerakannya kecil. Mungkin hanya karena ia tidak ingin menyentuh buku tua sembarangan. Mungkin bukan.
-
-"Buku ini ditemukan di kotak pengembalian pagi tadi," kata Kase-sensei.
-
-"Kalau sudah dikembalikan, bukankah berarti masalah selesai?" tanyaku.
-
-Kase-sensei tersenyum tipis.
-
-"Seharusnya begitu. Tapi kartu peminjamnya kosong."
-
-Ia membuka bagian belakang buku. Di sana ada kantong kertas kecil dan kartu peminjaman. Kartu itu memang kosong. Tidak ada nama, tidak ada kelas, tidak ada tanggal kembali. Bahkan cap tanggal terakhir di lembar pengembalian hanya menunjukkan tahun yang cukup lama, sebelum kami masuk SMA Kamiyama.
-
-Satoshi mencondongkan tubuh.
-
-"Mungkin buku ini tidak pernah dipinjam."
-
-"Kalau begitu, bagaimana ia berada di kotak pengembalian?" tanya Chitanda.
-
-Itu pertanyaan yang seharusnya dibiarkan mengambang beberapa detik, tetapi Satoshi menjawab terlalu cepat.
-
-"Dibawa oleh seseorang yang meminjamnya tanpa dicatat."
-
-"Fukube-kun," kata Kase-sensei, "jawaban cepat tidak selalu salah, tetapi kadang kurang membantu."
-
-"Saya akan mencatatnya sebagai nasihat perpustakaan."
-
-Kase-sensei menutup buku.
-
-"Buku ini dulunya berada di rak referensi lama. Beberapa tahun lalu, saat perpustakaan merapikan koleksi, buku ini seharusnya dipindahkan ke ruang arsip. Namun pagi ini ia kembali lewat kotak pengembalian."
-
-"Sensei tampak tidak terlalu terkejut," kata Ibara.
-
-Kase-sensei memandangnya.
-
-Ibara tidak mundur. Itu salah satu hal yang kadang berguna dari dirinya.
-
-"Saya terkejut," kata Kase-sensei. "Hanya saja, terkejut tidak selalu perlu ditunjukkan dengan suara besar."
-
-Itu jawaban yang sulit disangkal, terutama di perpustakaan.
-
-Aku melihat buku itu lagi. Buku tua, kartu kosong, cap lama, kotak pengembalian. Jika ini hanya kelalaian perpustakaan, Kase-sensei tidak perlu memanggil kami. Ia bisa memasukkan buku ke rak atau arsip, lalu selesai. Fakta bahwa ia memanggil Klub Sastra Klasik berarti ia ingin seseorang mengetahui sesuatu, tetapi tidak terlalu banyak.
-
-Itu jenis permintaan yang merepotkan karena batasnya tidak terlihat.
-
-"Apa yang Sensei ingin kami lakukan?" tanya Chitanda.
-
-"Cari tahu bagaimana buku ini kembali, jika mungkin. Bukan siapa yang membawanya."
-
-Perbedaan itu terlalu jelas untuk diabaikan.
-
-"Bukan siapa?" ulang Satoshi.
-
-"Ya. Bukan siapa."
-
-Chitanda memandang Kase-sensei. "Kenapa?"
-
-Kase-sensei meletakkan tangan di atas sampul buku, ringan saja.
-
-"Karena kadang perpustakaan harus mengetahui alur buku, bukan alur hidup pembacanya."
-
-Kalimat itu terdengar seperti aturan yang dibuat setelah seseorang melanggar aturan lain.
-
-Aku membuka buku dengan izin Kase-sensei. Halaman-halamannya menguning. Beberapa bagian memiliki bekas lipatan sangat halus, bukan lipatan kasar, melainkan tanda kecil di pojok halaman. Tidak ada coretan. Orang yang membacanya cukup hati-hati.
-
-Di halaman judul, stempel perpustakaan lama masih ada. Di bawahnya tertulis nomor klasifikasi. Nomor itu tidak cocok dengan sistem label baru yang kulihat di rak.
-
-"Kalau buku ini pernah dipindahkan ke arsip, bagaimana siswa bisa mengambilnya?" tanya Ibara.
-
-"Sebelum dipindahkan," jawab Kase-sensei. "Atau lewat guru."
-
-"Sensei?"
-
-Kase-sensei tidak menjawab.
-
-Itu juga jawaban.
-
-Chitanda memandang buku itu lagi. Ia tampak ingin bertanya, tetapi menahan diri. Beberapa hari lalu, ia mungkin langsung bertanya sampai detail paling kecil. Sekarang, ia menatap sampul buku seolah sampul itu punya jarak yang harus dihormati.
-
-Aku membalik beberapa halaman.
-
-Di antara halaman seratus dua belas dan seratus tiga belas, ada selembar kertas kecil.
-
-Bukan pembatas buku. Hanya potongan kertas bergaris dari buku catatan, dilipat sekali. Di dalamnya tertulis beberapa angka:
-
-112.
-
-148.
-
-203.
-
-Tidak ada nama.
-
-"Nomor halaman," kata Satoshi.
-
-"Terima kasih atas kontribusi informatifmu," kataku.
-
-"Aku berusaha sederhana."
-
-Aku membuka halaman seratus dua belas. Isinya tentang pewarisan ketika ahli waris masih di bawah umur. Halaman seratus empat puluh delapan membahas wali keluarga. Halaman dua ratus tiga membahas pembagian harta dalam kasus keluarga dengan susunan yang tidak umum.
-
-Topiknya cukup jelas.
-
-Terlalu jelas.
-
-Chitanda melihat halaman itu sebentar, lalu mengalihkan pandangan ke jendela.
-
-"Buku ini," kata Ibara pelan, "dipakai untuk mencari sesuatu yang cukup pribadi."
-
-Kase-sensei tidak membantah.
-
-Di luar jendela perpustakaan, halaman sekolah mulai sepi. Sisa air hujan di tanah memantulkan cahaya sore yang pucat. Beberapa siswa berlari menuju gedung klub olahraga, membawa suara yang langsung mengecil begitu pintu perpustakaan tertutup.
-
-"Kalau kami mencari bagaimana buku ini kembali," kataku, "kami perlu tahu kapan buku ini hilang."
-
-"Saya tidak pernah mencatatnya hilang," kata Kase-sensei.
-
-"Karena Sensei tahu siapa yang membawanya?"
-
-Satoshi menatapku sekilas. Ibara juga. Chitanda tetap memandang jendela.
-
-Kase-sensei diam beberapa saat.
-
-"Karena buku itu tidak mengganggu siapa pun selama tidak ada yang mencarinya."
-
-Itu bukan jawaban pustakawan yang benar.
-
-Namun mungkin, dalam kasus ini, jawaban yang benar memang bukan jawaban pustakawan.
-
-"Jadi," kata Chitanda, masih memandang jendela, "buku itu dipinjam tanpa catatan karena mencatatnya akan membuat sesuatu terlihat."
-
-Kase-sensei tersenyum sangat tipis.
-
-"Mungkin."
-
-Kata itu menutup lebih banyak pintu daripada membukanya.
-
-Aku melihat potongan kertas berisi nomor halaman. Tulisan angkanya rapi, tetapi tidak khas. Siapa pun bisa menulis angka seperti itu bila ia tidak ingin dikenali.
-
-"Buku ini kembali sekarang karena Kanya Festival?" tanya Satoshi.
-
-"Kenapa festival?" tanya Ibara.
-
-"Menjelang Kanya, banyak ruang dibersihkan. Rak lama, lemari, gudang klub. Kalau seseorang menyimpan buku ini di tempat yang jarang dibuka, ia mungkin baru menemukannya lagi."
-
-"Atau," kataku, "karena orang itu akan lulus."
-
-Chitanda menoleh.
-
-"Lulus?"
-
-"Kalau buku ini dipinjam beberapa tahun lalu, peminjamnya mungkin siswa kelas tiga sekarang. Mengembalikan buku sebelum lulus masuk akal. Ia tidak ingin membawa urusan sekolah keluar dari sekolah."
-
-Kase-sensei melihat buku itu.
-
-"Itu kemungkinan."
-
-Kemungkinan yang tidak ia bantah adalah kemungkinan yang cukup dekat dengan benar.
-
-Chitanda menyentuh tepi meja, bukan bukunya.
-
-"Kalau begitu, apakah kita perlu mencari lebih jauh?"
-
-Pertanyaan itu ditujukan kepada kami, tetapi juga kepada dirinya sendiri.
-
-Aku memandang kartu peminjam yang kosong. Kartu kosong biasanya tanda kelalaian. Namun hari ini, seperti kupon tanpa nama dan bekas poster yang ditutup, kekosongan itu mungkin memang dibuat agar seseorang bisa lewat tanpa meninggalkan jejak terlalu jelas.
-
-"Kita belum tahu bagaimana buku ini kembali," kataku.
-
-"Kotak pengembalian," kata Satoshi.
-
-"Itu terlalu akhir. Maksudku, bagaimana ia keluar dari tempat penyimpanannya dan kembali tanpa catatan. Tapi mungkin kita bisa menjawabnya tanpa nama."
-
-Kase-sensei mengangguk.
-
-"Itu cukup."
-
-Tentu saja cukup.
-
-Yang tidak cukup adalah sore hariku.
-
-### 10 - Nomor Halaman
-
-Buku tua punya kebiasaan meninggalkan petunjuk yang tidak dimaksudkan sebagai petunjuk.
-
-Bau kertas, warna label, bentuk stempel, bekas lipatan, bahkan debu di tepi halaman. Semua itu bukan pesan rahasia. Tidak ada orang yang berkata, "Aku akan menyisakan debu ini agar siswa malas dari Klub Sastra Klasik bisa menyusun kesimpulan beberapa tahun kemudian." Namun benda yang cukup lama berada di tempat yang tidak semestinya sering kali menjadi saksi yang tidak tahu bahwa ia bersaksi.
-
-Kami memulai dari rak.
-
-Kase-sensei membawa kami ke sudut perpustakaan yang memuat koleksi hukum, ekonomi, dan buku-buku panduan yang judulnya membuat siswa biasa kehilangan minat sebelum membuka halaman pertama. Di rak itu, nomor klasifikasi baru tertempel rapi. Buku Pengantar Hukum Keluarga dan Warisan seharusnya tidak berada di sana. Label lamanya berbeda ukuran, berbeda warna, dan menggunakan sistem penomoran lama.
-
-"Buku ini dari rak referensi lama," kata Kase-sensei. "Sebelum ruang baca diperluas."
-
-"Di mana rak lama itu?" tanya Chitanda.
-
-"Sebagian dipindahkan ke ruang arsip. Sebagian disiangi."
-
-"Disiangi?"
-
-"Dikeluarkan dari koleksi aktif."
-
-Satoshi mengangguk. "Eufemisme perpustakaan untuk pensiun paksa."
-
-"Kurang lebih," kata Kase-sensei.
-
-Ia membawa kami ke ruang kecil di belakang meja sirkulasi. Ruang itu berisi lemari arsip, buku-buku lama, majalah terikat, dan beberapa kotak kardus yang diberi label tahun. Jika ruang klub kami adalah tempat benda-benda tidak penting berkumpul karena tidak ada yang membuangnya, ruang arsip perpustakaan adalah tempat benda-benda penting menunggu sampai semua orang lupa mengapa ia penting.
-
-Di salah satu lemari, ada celah kosong seukuran buku itu.
-
-"Tempatnya di sini?" tanya Ibara.
-
-"Seharusnya."
-
-"Berarti seseorang mengambilnya dari ruang arsip."
-
-"Atau buku itu tidak pernah sampai ke ruang arsip," kataku.
-
-Kase-sensei menatapku.
-
-Aku melanjutkan, "Kalau buku itu sudah beberapa tahun tidak dicari dan tidak ada catatan hilang, mungkin saat pemindahan dulu buku ini sudah tidak ada di rak. Lalu karena tidak ada yang ingin membuat masalah dari satu buku tua, kekosongan itu dibiarkan."
-
-"Itu terdengar seperti menuduh perpustakaan ceroboh," kata Satoshi.
-
-"Aku hanya menuduh sistem manusiawi."
-
-"Lebih buruk."
-
-Kase-sensei tidak tersinggung. Ia justru membuka buku catatan inventaris lama. Di sana tercatat pemindahan koleksi referensi tiga tahun lalu. Judul buku itu ada, tetapi di kolom catatan hanya tertulis "dipindahkan". Tidak ada paraf petugas.
-
-"Saat itu perpustakaan direnovasi kecil," kata Kase-sensei. "Banyak buku dipindahkan dalam dua hari."
-
-"Jadi mungkin buku ini sudah dipinjam sebelum pemindahan," kata Chitanda.
-
-"Ya."
-
-"Tanpa catatan."
-
-Kase-sensei diam.
-
-Aku melihat potongan kertas nomor halaman lagi.
-
-"Kase-sensei, apakah siswa boleh membaca buku referensi di luar perpustakaan?"
-
-"Tidak."
-
-"Tapi guru boleh membawa buku keluar?"
-
-"Boleh, dengan catatan."
-
-"Dan kalau guru tidak mencatat?"
-
-Ibara menatapku seperti ingin mengatakan bahwa pertanyaan itu terlalu langsung. Mungkin benar.
-
-Kase-sensei menutup buku inventaris.
-
-"Maka itu kelalaian guru."
-
-"Atau keputusan guru."
-
-Kase-sensei tidak menjawab.
-
-Chitanda memandang potongan kertas itu.
-
-"Siswa yang membutuhkan halaman-halaman ini mungkin tidak ingin namanya tercatat di kartu peminjam. Kalau ada nama di kartu, siapa pun yang membuka buku bisa melihatnya. Bahkan jika tidak ada yang berniat buruk."
-
-"Benar," kata Satoshi. "Dan topiknya cukup jelas untuk membuat nama di kartu terasa seperti pengumuman kecil."
-
-Ibara mengerutkan kening.
-
-"Tapi kalau buku itu dibawa keluar tanpa catatan, perpustakaan kehilangan buku."
-
-"Itu juga benar," kata Kase-sensei.
-
-Di sanalah masalahnya.
-
-Prosedur ada agar buku tidak hilang. Privasi ada agar orang tidak terluka oleh informasi yang seharusnya tidak menjadi tontonan. Biasanya dua hal itu berjalan berdampingan. Kadang keduanya berdiri berhadapan, dan seseorang harus memilih mana yang dilanggar sedikit.
-
-"Orang yang mengembalikannya," kataku, "tidak ingin mengembalikannya langsung kepada Sensei."
-
-"Kenapa?" tanya Chitanda.
-
-"Kalau ia mengembalikan langsung, percakapan akan terjadi. Terima kasih, maaf, atau sesuatu seperti itu. Dengan kotak pengembalian, ia hanya mengembalikan buku."
-
-"Tapi ia menyelipkan nomor halaman."
-
-"Karena nomor halaman itu bagian dari alasan buku dipinjam. Mungkin ia ingin mengembalikan bukan hanya buku, tapi juga tanda bahwa buku itu dipakai dengan hati-hati."
-
-Satoshi menyentuh dagunya.
-
-"Atau ia lupa membuang kertas."
-
-"Itu juga mungkin."
-
-"Kau memilih kemungkinan yang lebih manusiawi hari ini."
-
-"Aku hanya sedang malas mencari kemungkinan yang lebih buruk."
-
-Chitanda tersenyum sedikit, lalu kembali serius.
-
-"Sensei tahu siapa orangnya."
-
-Kase-sensei memandangnya.
-
-"Kenapa kau berpikir begitu?"
-
-"Karena Sensei meminta kami mencari bagaimana buku ini kembali, bukan siapa yang membawanya. Itu berarti siapa sudah tidak menjadi pertanyaan bagi Sensei."
-
-Kase-sensei menutup matanya sebentar.
-
-"Chitanda-san, rasa ingin tahu yang baik kadang tahu di mana harus berhenti."
-
-Kalimat itu tidak keras.
-
-Namun di perpustakaan, kalimat yang tidak keras bisa terdengar sangat jelas.
-
-Chitanda memegang tepi potongan kertas. Ia tidak mengangkatnya.
-
-"Ya," katanya. "Saya mengerti."
-
-Aku tidak tahu apakah ia benar-benar mengerti. Mungkin ia hanya memilih untuk mengerti.
-
-Aku berkata, "Buku ini pernah dipinjam tanpa catatan oleh seorang siswa yang membutuhkan informasi pribadi. Seorang guru, mungkin Sensei atau guru lain, membiarkannya karena mencatat peminjaman akan membuka sesuatu yang tidak perlu diketahui orang lain. Buku itu tidak pernah masuk arsip karena sudah berada di luar rak saat pemindahan koleksi. Sekarang, sebelum lulus atau sebelum meninggalkan sekolah, siswa itu mengembalikannya lewat kotak pengembalian agar buku kembali tanpa membuat namanya muncul."
-
-Tidak ada yang segera berbicara.
-
-"Itu menjawab bagaimana," kata Kase-sensei akhirnya.
-
-"Tidak menjawab siapa."
-
-"Saya memang tidak menanyakan itu."
-
-Kase-sensei mengambil potongan kertas nomor halaman dan memasukkannya ke amplop kecil. Bukan ke tempat sampah. Bukan juga kembali ke buku.
-
-"Buku ini akan saya pindahkan ke arsip. Kali ini dengan catatan."
-
-"Apakah catatan itu akan menyebut peminjaman tanpa catatan?" tanya Satoshi.
-
-"Tidak. Hanya bahwa buku kembali ke koleksi."
-
-"Catatan yang tidak menulis semua hal," gumam Chitanda.
-
-Kase-sensei tersenyum. "Perpustakaan menyimpan banyak hal. Tapi tidak semuanya harus berada di kartu peminjam."
-
-Kami meninggalkan perpustakaan saat matahari sudah rendah.
-
-Di lorong, Chitanda berjalan sedikit lebih lambat dari biasanya. Aku tidak bertanya apakah buku itu mengingatkannya pada urusan keluarganya. Ia tidak menyentuh buku itu terlalu lama sejak awal. Itu cukup sebagai jawaban yang boleh tidak dibuka.
-
-Satoshi, yang berjalan di depan, tiba-tiba berhenti.
-
-"Ah."
-
-"Apa lagi?" tanya Ibara.
-
-"Aku lupa menyerahkan komentar untuk booklet Kanya."
-
-"Komentar?"
-
-"Seratus dua puluh karakter dari setiap organisasi sekolah. Tenggatnya hari ini."
-
-Ibara menatapnya.
-
-"Satoshi."
-
-"Aku tahu. Aku akan menulisnya sekarang."
-
-"Kau selalu berkata begitu sebelum membuat orang lain repot."
-
-"Kali ini aku akan membuat diriku sendiri repot."
-
-Itu terdengar seperti janji yang berbahaya.
-
-Dalam pengalaman kami, ketika Satoshi membuat dirinya sendiri repot, orang lain biasanya ikut mendapat bagian.
-
-## Cerita 5 - Komentar yang Hilang
-
-### 11 - Seratus Dua Puluh Karakter
-
-Seratus dua puluh karakter bukan jumlah yang besar.
-
-Kalau dipakai untuk menjelaskan rumus matematika, ia terlalu sedikit. Kalau dipakai untuk meminta maaf kepada guru, ia mungkin cukup asal kesalahannya tidak besar. Kalau dipakai untuk menggambarkan sebuah klub, ia berada di daerah yang merepotkan: terlalu panjang untuk diisi dengan satu kalimat asal, terlalu pendek untuk menjelaskan hal yang benar-benar penting.
-
-Keesokan harinya, Satoshi membawa tiga draf.
-
-Ia meletakkannya di meja ruang klub dengan sikap orang yang membawa bukti penelitian besar. Kertas pertama penuh coretan. Kertas kedua ditulis rapi. Kertas ketiga dilipat dua.
-
-"Komentar untuk booklet Kanya," katanya.
-
-"Kenapa ada tiga?" tanya Ibara.
-
-"Karena peradaban berkembang melalui percobaan."
-
-"Jawab dengan benar."
-
-"Yang pertama terlalu lucu, yang kedua terlalu hambar, yang ketiga mungkin terlalu jujur."
-
-Kalimat terakhir keluar dengan nada ringan, tetapi tidak seringan seharusnya.
-
-Chitanda mengambil kertas pertama dengan hati-hati.
-
-"Klub Sastra Klasik: menerima buku lama, teka-teki kecil, dan anggota yang tersesat secara administratif. Konsultasi tentang bus tidak termasuk."
-
-"Tolak," kataku.
-
-"Cepat sekali," kata Satoshi.
-
-"Karena menyebut bus akan membuat beberapa orang bertanya."
-
-Chitanda menurunkan kertas itu dengan wajah yang terlalu serius untuk komentar konyol. "Aku juga menolak."
-
-"Dua suara menolak. Demokrasi memang tajam."
-
-Ibara mengambil kertas kedua.
-
-"Klub Sastra Klasik mempelajari karya sastra klasik dan menerbitkan antologi Hyouka. Kami menerima kunjungan pada jadwal kegiatan klub."
-
-"Itu normal," kata Chitanda.
-
-"Terlalu normal," kata Satoshi.
-
-"Normal tidak selalu buruk," kata Ibara.
-
-"Benar. Tapi normal juga kadang tidak mengatakan apa-apa."
-
-Ibara memandangnya. "Lalu yang ketiga?"
-
-Satoshi tidak langsung memberikannya.
-
-Itu hal kecil. Namun dalam ruangan tempat kami sering melihat hal kecil berubah menjadi urusan panjang, gerakan seperti itu cukup untuk membuatku mencatatnya.
-
-"Yang ketiga belum selesai," katanya.
-
-"Kau bilang ada tiga draf," kata Ibara.
-
-"Draf yang belum selesai tetap draf."
-
-Ibara mengulurkan tangan. "Biar kulihat."
-
-Satoshi tersenyum dan menarik kertas itu sedikit.
-
-"Mayaka, rasa ingin tahu yang agresif bisa merusak ekosistem."
-
-"Aku hanya mau membaca komentar klub."
-
-"Komentar klub masih dalam masa pertumbuhan."
-
-Chitanda memandang Satoshi, lalu kertas terlipat di tangannya.
-
-"Apakah ada yang tidak ingin kau perlihatkan?"
-
-Satoshi berhenti.
-
-Senyumnya masih ada, tetapi seperti poster yang ditempel terlalu rapi di tempat yang salah, keberadaannya justru menarik perhatian.
-
-"Bukan begitu. Aku hanya belum puas."
-
-"Kalau begitu, pakai draf kedua," kataku.
-
-"Houtarou selalu memilih jalan keluar terpendek."
-
-"Karena biasanya ada."
-
-Satoshi tertawa kecil. "Baiklah. Draf kedua saja."
-
-Ia memasukkan kertas ketiga ke tas serutnya.
-
-Aku tidak mengatakan apa-apa. Ibara juga tidak. Namun mata Ibara mengikuti gerakan tangan Satoshi sampai tas itu tertutup.
-
-Sore itu, Kouno datang ke ruang klub.
-
-Kali ini ia membawa map plastik tebal. Wajahnya memperlihatkan kelelahan orang yang sudah terlalu sering menata kertas dan masih harus menghadapi kertas berikutnya.
-
-"Maaf mengganggu."
-
-"Kouno-san," kata Chitanda. "Ada masalah dengan poster lagi?"
-
-"Bukan poster. Komentar booklet."
-
-Satoshi mengangkat tangan dengan tenang. "Kalau ini soal komentarku, aku sudah menyerahkannya."
-
-"Itu masalahnya. Komentarmu tidak ada."
-
-Ruangan menjadi diam.
-
-Satoshi berkedip sekali.
-
-"Tidak ada?"
-
-"Tidak ada di bundel. Aku sudah memeriksa map komentar, meja panitia, dan kotak pengumpulan. Komentar dari Klub Sastra Klasik hilang."
-
-"Mungkin terselip," kata Satoshi.
-
-"Mungkin. Karena itu aku datang."
-
-Kouno membuka map dan menunjukkan daftar organisasi. Hampir semua nama klub sudah diberi tanda cek. Di baris Klub Sastra Klasik, ada tanda titik kecil, bukan cek. Seseorang mungkin sempat menandai bahwa komentar diterima, lalu ragu.
-
-"Siapa yang menerima komentarnya?" tanya Ibara.
-
-"Aku. Satoshi-kun menyerahkannya langsung setelah istirahat."
-
-"Draf kedua?" tanyaku.
-
-Satoshi menatapku.
-
-"Tentu saja."
-
-Jawabannya terlalu halus.
-
-Kouno meletakkan beberapa lembar komentar yang sudah terkumpul. Ada komentar Klub Kaligrafi, Klub Musik Ringan, Klub Teh, Komite Perpustakaan. Semuanya pendek, rapi, dan sebagian besar tidak menarik. Itu bukan celaan. Komentar resmi sekolah memang tidak diciptakan untuk mengguncang hati manusia.
-
-Kami membantu mencari.
-
-Mencari selembar kertas di antara banyak kertas adalah kegiatan yang cukup dekat dengan hukuman. Kami memeriksa map Kouno, rak ruang klub, meja panitia sementara, bahkan kotak sampah kertas di dekat ruang guru. Hasilnya nihil.
-
-Di tengah pencarian, Ibara menemukan kertas kecil di bawah meja ruang klub.
-
-"Ini?"
-
-Satoshi bergerak lebih cepat daripada biasanya.
-
-"Bukan."
-
-Ia mengambil kertas itu sebelum Ibara membuka seluruhnya.
-
-Namun Ibara sudah membaca satu baris.
-
-Aku melihatnya dari perubahan wajahnya.
-
-"Satoshi," katanya pelan.
-
-"Itu catatan pribadi."
-
-"Tadi kau bilang draf ketiga belum selesai."
-
-"Catatan pribadi bisa belum selesai."
-
-Ibara menatapnya. "Aku hanya membaca satu kalimat."
-
-Satoshi tidak menjawab.
-
-Chitanda tampak hendak bertanya, tetapi berhenti. Kouno, yang tidak memahami suasana, memandang kami bergantian.
-
-"Apakah itu komentar yang hilang?"
-
-"Bukan," kata Satoshi.
-
-Kata itu tidak keras, tetapi cukup tegas.
-
-Ibara menunduk. "Kalimatnya..."
-
-Satoshi memasukkan kertas itu ke saku.
-
-"Mayaka."
-
-Ia jarang memanggil Ibara dengan nama seperti itu dalam suasana serius.
-
-Ibara menutup mulut.
-
-Aku tidak tahu kalimat apa yang ia baca. Namun karena Satoshi tampak seperti seseorang yang baru saja kehilangan pegangan pada leluconnya sendiri, aku bisa menebak arah masalahnya.
-
-Kouno menghela napas.
-
-"Kalau komentar itu tidak ditemukan, aku perlu versi baru hari ini. Percetakan booklet dimulai besok pagi."
-
-"Akan kubuat," kata Satoshi.
-
-"Sekarang?"
-
-"Sekarang."
-
-Ia tersenyum.
-
-Senyum itu berhasil secara bentuk, tetapi gagal secara fungsi.
-
-Setelah Kouno pergi, Ibara berdiri di dekat jendela. Satoshi duduk di kursi biasa, memutar pensil di jarinya. Chitanda memandang meja. Aku melihat kertas komentar klub lain yang tersisa.
-
-"Satoshi," kata Ibara.
-
-"Ya?"
-
-"Kau takut tulisannya dibaca?"
-
-Pensil di tangan Satoshi berhenti.
-
-Tidak jatuh.
-
-Hanya berhenti.
-
-### 12 - Orang yang Tahu Banyak
-
-Satoshi tidak langsung menjawab.
-
-Dalam keadaan biasa, ia akan memberi tiga jawaban yang semuanya benar sebagian dan tidak satu pun berguna. Ia akan berbicara tentang sejarah booklet festival, tentang keterbatasan seratus dua puluh karakter, atau tentang bagaimana manusia menemukan tulisan untuk menyesali tulisan. Kali ini, ia hanya memandang pensil di tangannya.
-
-"Takut mungkin bukan kata yang tepat," katanya akhirnya.
-
-"Lalu apa?" tanya Ibara.
-
-"Tidak siap."
-
-Jawaban itu terlalu pendek untuk Satoshi.
-
-Chitanda mengangkat wajah. Ia tidak berkata apa-apa. Mungkin ia ingat gudang. Mungkin tidak. Namun cara ia menunggu membuatku tahu bahwa ia sedang memilih untuk tidak membantu dengan pertanyaan terlalu cepat.
-
-Aku mengambil salah satu komentar klub lain.
-
-"Komentar yang diserahkan ke Kouno hilang setelah kau menyerahkannya."
-
-"Begitu katanya."
-
-"Tanda di daftar Kouno bukan cek, tapi titik. Artinya ia mungkin belum benar-benar memasukkannya ke bundel saat kau menariknya kembali."
-
-Satoshi tersenyum lemah.
-
-"Houtarou, kalau kau sedang menuduhku, setidaknya gunakan kalimat yang lebih elegan."
-
-"Aku sedang menghemat."
-
-"Tentu saja."
-
-Ibara berbalik dari jendela.
-
-"Kau menariknya sendiri?"
-
-Satoshi meletakkan pensil.
-
-"Ya."
-
-Tidak ada lelucon setelah itu.
-
-Pengakuan yang tidak diikuti lelucon dari Satoshi terasa seperti koridor sekolah tanpa suara sepatu. Tidak mustahil, hanya tidak biasa.
-
-"Kenapa?" tanya Ibara.
-
-Satoshi mengeluarkan kertas dari sakunya. Ia tidak membukanya. Kertas itu tetap terlipat.
-
-"Draf terakhir terlalu serius."
-
-"Itu alasan untuk tidak menyerahkannya sejak awal," kata Ibara. "Bukan alasan untuk menyerahkan lalu mengambil lagi."
-
-"Awalnya kupikir tidak apa-apa. Seratus dua puluh karakter. Siapa yang akan membacanya dengan sungguh-sungguh? Orang datang ke Kanya untuk makan takoyaki, melihat panggung, lalu pulang. Komentar klub hanya hiasan yang membuat booklet terlihat lengkap."
-
-"Lalu?"
-
-"Lalu aku membayangkan seseorang benar-benar membacanya."
-
-Ia tertawa kecil.
-
-"Aneh, ya. Tulisan dibuat untuk dibaca. Tapi ketika benar-benar dibaca, tiba-tiba ia menjadi merepotkan."
-
-Chitanda berkata pelan, "Apa yang kau tulis?"
-
-Satoshi memandang kertas terlipat itu.
-
-"Tidak banyak."
-
-"Boleh kami tahu?"
-
-Ia diam beberapa saat, lalu membuka kertas.
-
-"Klub Sastra Klasik adalah tempat orang-orang yang tidak selalu tahu tempatnya sendiri berkumpul di satu ruangan dan, kadang-kadang, menemukan bahwa tidak tahu pun bisa menjadi awal pembicaraan."
-
-Seratus dua puluh karakter atau tidak, aku tidak menghitung.
-
-Kalimat itu tidak buruk.
-
-Justru karena tidak buruk, aku mengerti mengapa Satoshi menariknya.
-
-"Itu bagus," kata Chitanda.
-
-"Itulah masalahnya," jawab Satoshi.
-
-Ibara menatapnya. "Kenapa itu masalah?"
-
-Satoshi melipat kertas lagi.
-
-"Karena kalau aku menulis komentar seperti itu, orang mungkin mengira aku sedang berbicara tentang klub. Padahal mungkin aku sedang berbicara tentang diriku sendiri."
-
-Tidak ada yang bergerak.
-
-Satoshi Fukube adalah orang yang tahu banyak hal. Ia tahu informasi kecil yang tidak berguna, nama klub yang bubar, jadwal panitia, rute bus, asal-usul lelucon, dan cukup banyak hal lain untuk membuat orang lupa bahwa mengetahui bukan berarti memiliki arah. Selama ia berbicara dengan ringan, semua pengetahuan itu menjadi permainan. Jika ia menulis kalimat serius, permainan berhenti.
-
-"Aku bisa menjadi database," katanya. "Itu mudah. Database tidak perlu punya pendapat. Database hanya mengeluarkan informasi ketika diminta. Tapi akhir-akhir ini, kadang aku berpikir..."
-
-Ia berhenti.
-
-Ibara tidak mendesak.
-
-"Aku berpikir aku terlalu sering tahu jalan orang lain, tapi tidak tahu jalanku sendiri."
-
-Kalimat itu jatuh di meja, tidak terlalu keras.
-
-Mayaka Ibara bisa marah dengan cepat. Ia bisa mengoreksi, menusuk, dan memotong jalan lari Satoshi dengan ketepatan yang kadang membuatku bersyukur bukan aku yang menjadi sasaran. Namun saat itu, ia tidak melakukan apa pun.
-
-Ia hanya berdiri.
-
-Mungkin itu jawaban terbaik yang ia punya.
-
-Chitanda menunduk. "Komentar itu tidak harus dicetak."
-
-Satoshi menatapnya.
-
-"Kalau belum siap dibaca orang banyak," lanjut Chitanda, "mungkin tidak perlu."
-
-"Tapi Kouno-san butuh komentar."
-
-"Tulis yang lain," kataku.
-
-Satoshi menoleh kepadaku. "Kau membuatnya terdengar mudah."
-
-"Karena memang mudah. Yang sulit bukan menulis komentar. Yang sulit adalah memutuskan komentar mana yang tidak perlu diserahkan."
-
-Ia memandangku beberapa saat, lalu tertawa pelan.
-
-"Houtarou, kadang kau terdengar seperti orang yang telah belajar sesuatu dari kejadian yang tidak ingin ia akui."
-
-"Itu salah tafsir."
-
-"Tentu saja."
-
-Satoshi mengambil kertas baru.
-
-Ia menulis tidak lama. Hanya beberapa baris, lalu menghitung karakter dengan ujung pensil. Setelah itu ia menyerahkan kertas kepada Ibara lebih dulu.
-
-Ibara membacanya.
-
-"Klub Sastra Klasik menerbitkan antologi Hyouka dan menerima kunjungan selama Kanya Festival. Kami menunggu di ruang klub dengan kegiatan yang biasa."
-
-"Terlalu biasa?" tanya Satoshi.
-
-"Tidak."
-
-"Tidak lucu?"
-
-"Tidak."
-
-"Itu kritik?"
-
-"Bukan."
-
-Ibara menyerahkan kertas itu kembali.
-
-"Itu cukup."
-
-Satoshi menerima kertas itu.
-
-"Cukup, ya."
-
-Tidak ada punchline.
-
-Kouno datang lagi menjelang sore, kali ini dengan wajah orang yang sudah tidak punya tenaga untuk terkejut oleh apa pun. Satoshi menyerahkan komentar baru. Kouno membacanya, mengangguk, dan memasukkannya ke map.
-
-"Terima kasih. Semoga tidak hilang lagi."
-
-"Kalau hilang lagi, itu berarti komentar kami menolak nasibnya sendiri," kata Satoshi.
-
-"Aku akan menganggap itu bukan laporan resmi."
-
-Kouno menutup map, lalu mengeluarkan kertas lain.
-
-"Ngomong-ngomong, karena kalian masih di sini..."
-
-"Kalimat itu biasanya buruk," kataku.
-
-"Peta festival," kata Kouno. "Ada jalan yang hilang."
-
-Satoshi menatapku.
-
-"Houtarou, komentar tadi sepertinya menarik masalah baru sebagai biaya cetak."
-
-Kouno membentangkan peta di meja.
-
-Di atas kertas itu, garis-garis lorong sekolah, gerbang, lapangan, dan jalan sekitar digambar rapi. Beberapa panah menunjukkan rute pengunjung. Secara umum, peta itu tampak cukup baik.
-
-Namun Chitanda segera menunduk.
-
-"Jalan ini..." katanya.
-
-Jarinya berhenti di sisi timur sekolah.
-
-Di peta, tidak ada garis di sana.
-
-Padahal seingatku, di dunia nyata, ada jalan.
-
-## Cerita 6 - Jalan yang Tidak Ada di Peta
-
-### 13 - Peta yang Terlalu Sederhana
-
-Peta adalah kebohongan yang disepakati.
-
-Tidak ada peta yang benar-benar menggambarkan dunia. Jalan dibuat lebih lurus, bangunan dibuat lebih kecil, jarak dipaksa masuk kertas, dan hal-hal yang dianggap tidak penting dihapus begitu saja. Jika peta menggambar semua batu, selokan, papan nama, dan kucing yang tidur di bawah pagar, ia mungkin lebih jujur, tetapi tidak bisa dipakai.
-
-Masalahnya, peta Kanya Festival menghapus sesuatu yang bisa dipakai.
-
-"Jalan pintas timur," kata Kouno. "Seharusnya ada di sini. Dari gerbang samping, melewati permukiman, lalu keluar dekat toko alat tulis."
-
-"Aku tahu jalan itu," kata Ibara. "Kadang dipakai siswa pulang."
-
-"Aku juga," kata Satoshi. "Jalan itu sempit, tapi cukup untuk pejalan kaki."
-
-"Kenapa tidak digambar?" tanya Chitanda.
-
-"Itu yang ingin kutanyakan." Kouno menunjuk peta. "Draf peta ini dibuat oleh tim rute. Aku memeriksa setelah dicetak uji, dan jalan itu hilang. Kalau salah, harus diperbaiki malam ini sebelum masuk percetakan."
-
-"Perbaiki saja," kataku.
-
-Kouno menatapku. "Aku juga ingin begitu. Tapi ada yang aneh."
-
-Ia mengeluarkan peta lingkungan sekolah dari map lain. Peta kota yang lebih rinci. Di peta itu, jalan pintas timur jelas ada. Toko alat tulis di ujungnya ada. Rumah-rumah kecil di sepanjangnya ada. Bahkan saluran air kecil yang biasanya tidak diperhatikan orang pun digambar.
-
-Lalu ia menunjuk peta festival lagi.
-
-"Di sini, toko alat tulis tetap digambar. Bangunan di sekitar jalan juga tetap digambar. Yang hilang hanya garis jalannya."
-
-Aku memandang peta itu.
-
-Jika seseorang lupa menggambar area timur, toko dan bangunan sekitar juga akan hilang. Jika peta disederhanakan, beberapa detail kecil lain seharusnya ikut dihapus. Namun yang terjadi terlalu spesifik. Jalan itu hilang, sementara dunia di sekitarnya tetap ada.
-
-"Siapa yang membuat peta?" tanya Ibara.
-
-"Tim rute. Ketua kecilnya Hamada-kun, kelas dua. Tapi peta ini melewati beberapa tangan."
-
-"Hamada-kun bilang apa?"
-
-"Katanya itu versi yang ia terima dari anggota lain. Anggota lain bilang mengikuti peta tahun lalu."
-
-Satoshi mengangkat alis.
-
-"Peta tahun lalu juga tidak punya jalan itu?"
-
-"Aku cek. Tahun lalu ada."
-
-"Tahun sebelumnya?"
-
-"Ada."
-
-"Lebih lama?"
-
-Kouno menghela napas. "Aku tidak punya semua arsip."
-
-Satoshi berdiri.
-
-"Aku mungkin tahu tempat mencari."
-
-"Database?" tanya Ibara.
-
-"Bukan. Ruang panitia lama. Database yang berdebu."
-
-Kami pergi ke ruang panitia, yang dalam beberapa hari terakhir mulai tampak seperti pusat cuaca buruk untuk kertas. Di salah satu lemari, Kouno menyimpan booklet Kanya tahun-tahun sebelumnya. Ia mengeluarkan lima bundel. Satoshi membuka peta satu per satu.
-
-Tahun lalu, jalan timur ada.
-
-Dua tahun lalu, ada.
-
-Tiga tahun lalu, tidak ada.
-
-Empat tahun lalu, ada.
-
-"Menarik," kata Satoshi.
-
-"Kata itu tidak pernah membawa kedamaian," kataku.
-
-Peta tiga tahun lalu menghapus jalan yang sama. Toko alat tulis tetap ada. Bangunan sekitar tetap ada. Garis jalan hilang.
-
-Chitanda memandang dua peta tanpa jalan itu berdampingan.
-
-"Berarti ini bukan kesalahan baru."
-
-"Atau seseorang mengulangi kesalahan lama," kata Kouno.
-
-"Kesalahan yang sama persis," kata Ibara.
-
-Aku membandingkan peta. Tahun tiga tahun lalu, di dekat area jalan yang hilang ada tanda kecil yang tidak ada di peta sekarang: simbol larangan masuk sementara untuk kendaraan. Namun jalan itu sendiri bukan jalan kendaraan. Simbol itu mungkin tidak relevan.
-
-"Kita lihat langsung," kata Chitanda.
-
-Tidak ada yang terkejut. Kalau Chitanda melihat peta yang tidak menggambar jalan nyata, ia tentu ingin memastikan apakah jalan itu masih ada. Itu masih lebih baik daripada ingin memastikan makna hidup, jadi aku tidak mengeluh terlalu keras.
-
-Kami meninggalkan sekolah lewat gerbang samping.
-
-Jalan timur itu berada di antara tembok sekolah dan permukiman lama. Lebarnya cukup untuk dua orang berjalan berdampingan, tetapi tidak cukup untuk membuat keduanya merasa akrab. Di satu sisi ada pagar rendah dan rumah-rumah kecil. Di sisi lain, saluran air sempit mengalir pelan. Toko alat tulis terlihat di ujung jalan, papan namanya mulai pudar.
-
-Jalan itu jelas ada.
-
-Namun setelah beberapa langkah, Chitanda berhenti.
-
-Di pagar salah satu rumah, ada pita putih kecil.
-
-Bukan hiasan. Bukan juga tanda festival. Pita itu diikat sederhana pada pagar kayu, di dekat pintu masuk. Di sampingnya ada papan nama keluarga yang sebagian tertutup kain.
-
-Ibara melihatnya dan tidak berkata apa-apa.
-
-Satoshi menurunkan suara. "Rumah berduka."
-
-Kouno menggenggam peta.
-
-"Di sini?"
-
-Tidak ada yang menjawab. Jawabannya tidak perlu.
-
-Jalan yang hilang dari peta melewati tepat di depan rumah itu.
-
-Pada hari biasa, beberapa siswa yang lewat mungkin tidak menjadi masalah. Namun Kanya Festival bukan hari biasa. Jika jalan itu digambar sebagai rute pintas, pengunjung dari luar sekolah akan mengalir lewat sini. Mereka akan berbicara, tertawa, membawa makanan, bertanya arah, dan mungkin berhenti tepat di depan rumah yang sedang berusaha menjaga keheningan.
-
-Peta yang akurat bisa menjadi sangat tidak sopan.
-
-Chitanda memandang pita putih itu. Bibirnya bergerak sedikit, tetapi ia tidak mengatakan apa pun.
-
-Kouno melipat peta dengan hati-hati.
-
-"Aku mengerti kenapa jalan ini dihapus."
-
-"Belum tentu," kata Satoshi pelan. "Kita tahu alasan yang mungkin. Kita belum tahu siapa yang melakukannya."
-
-"Apakah itu perlu?" tanya Ibara.
-
-Pertanyaan itu tertuju kepada Kouno.
-
-Kouno tampak kesulitan menjawab.
-
-"Untuk laporan panitia, mungkin perlu. Peta tidak boleh diubah tanpa izin. Kalau ada jalur yang dihapus, harus ada alasan resmi."
-
-"Alasan resmi bisa dibuat," kataku.
-
-Semua orang menoleh.
-
-Aku tidak suka ketika itu terjadi.
-
-"Jalan ini sempit," lanjutku. "Tidak cocok untuk arus pengunjung. Ada saluran air, permukiman, dan tidak ada ruang untuk antrean kalau orang berhenti. Itu alasan praktis."
-
-"Tapi alasan sebenarnya..."
-
-Kouno berhenti.
-
-Ia juga melihat pita putih itu.
-
-"Alasan sebenarnya tidak harus masuk laporan," kata Ibara.
-
-Chitanda masih diam.
-
-Aku memperhatikan peta tiga tahun lalu yang dibawa Satoshi. Tahun itu jalan yang sama juga dihapus. Mungkin pada tahun itu ada alasan serupa. Mungkin rumah yang sama, mungkin rumah lain. Peta festival rupanya pernah belajar menahan diri, lalu lupa, lalu diingatkan lagi.
-
-"Kita kembali," kataku.
-
-"Sudah cukup?" tanya Chitanda.
-
-"Untuk mengetahui jalannya ada, ya. Untuk mengetahui kenapa dihapus, hampir cukup. Yang tersisa hanya menentukan jawaban seperti apa yang akan diberikan kepada Kouno."
-
-Chitanda memandangku.
-
-Biasanya, pada titik ini ia akan berkata bahwa ia penasaran pada siapa yang menghapus jalan itu. Ia tidak mengatakannya.
-
-Itu membuat jalan sempit itu terasa lebih sunyi.
-
-### 14 - Rute Pengunjung
-
-Kouno membutuhkan jawaban sebelum matahari tenggelam.
-
-Percetakan booklet Kanya tidak menunggu pertimbangan moral empat anggota klub yang tidak punya wewenang. Peta harus selesai malam itu. Jika peta salah, pengunjung bisa tersesat. Jika peta terlalu benar, orang-orang yang tidak ada hubungannya dengan festival bisa terganggu. Dua masalah itu sama-sama nyata, dan sayangnya keduanya tidak bisa diselesaikan dengan mengatakan bahwa kami hanya kebetulan lewat.
-
-Kami kembali ke ruang panitia.
-
-Hamada-kun, ketua kecil tim rute, dipanggil oleh Kouno. Ia siswa kelas dua yang tampak lelah dengan cara yang berbeda dari Kouno. Kouno lelah karena terlalu banyak hal harus diatur. Hamada tampak lelah karena satu hal tertentu berusaha ia sembunyikan dari terlalu banyak orang.
-
-"Peta ini," kata Kouno, "jalan timurnya dihapus. Kau tahu alasannya?"
-
-Hamada melihat peta, lalu melihat kami. Tatapannya berhenti pada Chitanda sebentar, mungkin karena presiden Klub Sastra Klasik tidak termasuk orang yang ia harapkan berada dalam rapat peta.
-
-"Aku mengikuti draf lama."
-
-"Draf lama yang mana?"
-
-"Yang ada di map tim rute."
-
-"Tiga tahun lalu?"
-
-Hamada diam.
-
-Kouno menutup mata sebentar.
-
-"Hamada-kun."
-
-"Jalan itu sempit," kata Hamada cepat. "Kalau pengunjung lewat sana, arusnya susah diatur. Lagipula rute utama lewat gerbang depan sudah cukup."
-
-Itu alasan praktis yang sama dengan yang kupikirkan.
-
-Terlalu siap.
-
-"Apakah hanya itu?" tanya Chitanda.
-
-Suaranya sopan. Justru karena sopan, Hamada tampak lebih sulit menghindar.
-
-"Ya."
-
-Kebohongan yang baik tidak selalu panjang. Kadang ia pendek agar tidak tersandung. Namun kebohongan yang terlalu pendek juga meninggalkan ruang kosong di belakangnya.
-
-"Kami tadi melihat jalannya," kata Ibara.
-
-Hamada menunduk.
-
-Kouno memegang peta lebih erat. "Kau kenal keluarga di rumah itu?"
-
-Hamada tidak langsung menjawab.
-
-Lalu ia mengangguk.
-
-"Tetangga nenekku."
-
-Tidak ada yang berkata apa-apa.
-
-"Aku tidak meminta izin resmi," lanjut Hamada. "Kalau meminta, mungkin ditolak karena alasan peta harus akurat. Kalau tidak menghapusnya, orang akan lewat depan rumah itu seharian. Aku pikir... kalau ada yang bertanya, aku bisa bilang jalan itu terlalu sempit."
-
-"Itu memang benar," kataku.
-
-Hamada menatapku, agak terkejut.
-
-"Tapi tidak seluruhnya," tambahku.
-
-"Aku tahu."
-
-Kouno menghela napas. "Kau membuat perubahan tanpa melapor."
-
-"Maaf."
-
-"Kalau peta salah dan ada pengunjung protes, siapa yang bertanggung jawab?"
-
-"Aku."
-
-"Bukan. Panitia."
-
-Hamada menunduk lebih dalam.
-
-Kouno bukan orang yang kejam. Ia hanya sedang berdiri di posisi yang menuntutnya peduli pada prosedur. Prosedur itu tidak salah. Tanpa prosedur, festival akan menjadi tumpukan niat baik yang saling menabrak. Namun prosedur juga tidak bisa menampung semua hal yang terjadi di depan rumah seseorang.
-
-"Kalau jalan itu tidak digambar," kata Chitanda, "pengunjung masih bisa sampai ke toko alat tulis?"
-
-"Bisa lewat jalan utama," jawab Hamada. "Memutar sedikit."
-
-"Seberapa jauh?"
-
-"Dua menit. Mungkin tiga kalau ramai."
-
-"Kalau begitu," kata Ibara, "kenapa tidak buat rute utama lebih jelas? Panahnya sekarang kurang tegas."
-
-Kouno melihat peta.
-
-Ibara mengambil pensil. Tanpa meminta izin, ia menggambar garis ringan di atas salinan uji coba. Bukan garis jalan yang hilang, melainkan panah dari gerbang depan menuju toko alat tulis lewat jalan utama. Ia menambahkan tanda kecil "rute pengunjung" di sudut.
-
-"Kalau begini, orang tidak akan mencari jalan pintas."
-
-"Tapi peta tetap tidak akurat," kata Kouno.
-
-"Peta festival tidak harus menggambar semua jalan," kataku.
-
-Kouno menatapku.
-
-"Ia harus membuat pengunjung sampai tujuan tanpa mengganggu tempat yang tidak perlu dilewati. Kalau jalan timur dihapus begitu saja, peta terlihat salah. Kalau rute alternatif dibuat jelas, penghapusan itu menjadi penyederhanaan."
-
-Satoshi bersiul pelan tanpa suara.
-
-"Houtarou, kau baru saja membela kebohongan peta."
-
-"Aku membela peta yang berguna."
-
-"Perbedaan yang menarik."
-
-Kouno memandang peta lama, peta baru, lalu Hamada.
-
-"Untuk laporan?"
-
-"Tulis: rute pengunjung dialihkan dari jalan sempit area permukiman ke jalan utama demi kelancaran arus," kataku.
-
-"Itu tidak menyebut..."
-
-Ia tidak menyelesaikan kalimat.
-
-"Tidak perlu," kata Ibara.
-
-Hamada mengangkat wajah. Ia tampak ingin mengatakan terima kasih, tetapi menahannya. Mungkin karena jika ia mengucapkan terima kasih, alasan yang tidak disebut akan menjadi terlalu jelas.
-
-Chitanda memandangnya.
-
-"Hamada-san."
-
-"Ya?"
-
-"Lain kali, mungkin lebih baik melapor kepada Kouno-san. Tidak semua alasan harus diumumkan, tetapi setidaknya harus ada orang yang ikut menanggung keputusan."
-
-Hamada menunduk.
-
-"Ya."
-
-Kouno mengusap dahinya.
-
-"Aku tidak suka perubahan tanpa izin. Tapi aku juga tidak suka membuat rumah itu dilalui pengunjung."
-
-"Itu sikap yang sehat," kata Satoshi.
-
-"Jangan beri penilaian."
-
-"Baik."
-
-Kouno mengambil salinan peta bersih.
-
-"Kita revisi sekarang. Jalan timur tetap tidak digambar sebagai rute. Panah jalan utama diperjelas. Tambahkan catatan bahwa area permukiman bukan jalur pengunjung."
-
-"Tidak menyebut rumah itu?" tanya Hamada.
-
-"Tidak."
-
-Jawaban Kouno pendek, tetapi cukup.
-
-Kami membantu sejauh yang bisa dilakukan orang yang tidak berada dalam panitia. Ibara mengatur posisi panah agar tidak mengganggu ikon acara. Satoshi mencari peta lama untuk memastikan tidak ada rute lain yang hilang. Chitanda memeriksa daftar tujuan pengunjung. Aku duduk di dekat jendela, mengamati bahwa ternyata membantu pun bisa dilakukan dengan energi lebih sedikit jika orang lain cukup kompeten.
-
-Namun sebelum semuanya selesai, Kouno datang kepadaku membawa dua versi peta.
-
-"Oreki-kun. Mana yang final?"
-
-Satu versi menggambar jalan timur sebagai garis tipis tanpa panah. Versi lain tidak menggambarnya sama sekali, tetapi rute utama lebih jelas.
-
-Kalau memilih versi pertama, peta lebih akurat. Orang yang tahu jalan itu ada tidak akan merasa peta menyembunyikan sesuatu. Namun beberapa pengunjung mungkin tetap menggunakannya.
-
-Kalau memilih versi kedua, peta tidak lengkap. Tapi tujuan praktisnya lebih jelas.
-
-Kouno menunggu.
-
-Jam dinding ruang panitia menunjukkan waktu yang tidak ramah.
-
-Peta harus dicetak ulang malam itu.
-
-### 15 - Garis yang Tidak Ditarik
-
-Aku memilih peta tanpa jalan timur.
-
-Keputusan itu tidak terasa heroik. Ia bahkan tidak terasa seperti keputusan besar. Aku hanya menunjuk versi kedua dan berkata, "Yang ini." Kouno mengangguk, mencatat sesuatu, lalu membawa peta itu ke meja lain. Hamada membantu menempelkan koreksi pada master cetak. Ibara memeriksa apakah panah baru tidak bertabrakan dengan teks. Satoshi menyatakan bahwa peta itu sekarang "secara moral lebih sederhana dan secara geografis sedikit kurang ambisius", lalu diabaikan oleh semua orang.
-
-Chitanda tidak bertanya mengapa aku memilih versi itu.
-
-Itu bagian yang paling aneh.
-
-Biasanya, jika ada jawaban yang tidak lengkap di depannya, ia akan menatapku dengan mata yang membuatku merasa seperti papan pengumuman yang ditempeli pertanyaan. Hari itu, ia hanya melihat peta, lalu melihat garis yang tidak ada.
-
-"Apakah ini cukup?" tanya Kouno.
-
-"Untuk pengunjung, cukup," jawabku.
-
-"Untuk laporan panitia?"
-
-"Tulis alasan rute. Jalan sempit area permukiman tidak digunakan untuk menghindari kepadatan. Itu benar."
-
-"Tidak seluruhnya."
-
-"Laporan panitia tidak selalu memoar."
-
-Kouno menatapku beberapa detik, lalu tertawa kecil karena lelah.
-
-"Kau terdengar seperti orang yang sering mencari alasan agar tidak menulis panjang."
-
-"Itu memang keahlian yang kukembangkan."
-
-Peta final ditempel di papan ruang panitia. Dibandingkan peta awal, perubahannya kecil: beberapa panah lebih tebal, satu catatan kecil ditambahkan, dan satu garis tetap tidak digambar. Kalau seseorang tidak tahu jalan timur, ia tidak akan merasa ada yang hilang. Kalau seseorang tahu, ia mungkin akan mengira panitia menyederhanakan peta.
-
-Mungkin itu cukup.
-
-Hamada berdiri di dekat pintu. Ia tidak ikut menatap peta terlalu lama. Setelah Kouno menyuruhnya membawa salinan ke ruang guru, ia membungkuk sedikit kepada kami.
-
-"Terima kasih."
-
-Kouno menoleh tajam. "Untuk apa?"
-
-Hamada tampak membeku.
-
-Satoshi menyelamatkannya dengan wajah paling polos yang bisa ia buat.
-
-"Untuk membantu pekerjaan panitia sampai selesai, tentu saja."
-
-"Ah. Ya. Itu."
-
-Kouno memandang kami satu per satu, lalu menghela napas.
-
-"Aku tidak akan bertanya."
-
-"Keputusan bijaksana," kata Satoshi.
-
-"Jangan membuatku berubah pikiran."
-
-Hamada pergi membawa salinan peta.
-
-Ruang panitia pelan-pelan kembali menjadi ruangan yang hanya berisi pekerjaan. Suara gunting, kertas, dan langkah siswa menggantikan percakapan kami. Di luar jendela, langit sudah gelap. Kanya Festival belum dimulai, tetapi sekolah terasa seperti sedang menahan napas sebelum menjadi tempat yang berbeda selama dua hari.
-
-Chitanda berdiri di depan peta final.
-
-Aku berdiri agak jauh darinya. Jarak itu tidak punya alasan khusus. Atau mungkin punya, tetapi aku tidak berniat memeriksanya.
-
-"Oreki-san," katanya.
-
-"Ya."
-
-"Peta ini tidak menggambar jalan itu."
-
-"Ya."
-
-"Tapi orang masih bisa sampai ke tujuan."
-
-"Seharusnya."
-
-Ia menyentuh bagian peta yang kosong, tidak sampai mengenai kertas, hanya menunjuk udara di depannya.
-
-"Kadang peta juga perlu menyisakan tempat yang tidak dilewati."
-
-Kalimat itu cukup pelan sehingga mungkin hanya aku yang mendengar.
-
-Aku tidak menjawab.
-
-Ada beberapa jawaban yang bisa kuberikan. Bahwa peta seharusnya akurat. Bahwa festival membutuhkan kompromi. Bahwa tidak menulis sesuatu berbeda dari menyembunyikan sesuatu. Bahwa kami sudah sering melihat hal serupa akhir-akhir ini: partitur cadangan yang tidak dipakai, kupon yang tidak menyebut pemberi, bekas klub yang ditutup, kartu peminjam kosong, komentar yang tidak dicetak.
-
-Semua jawaban itu terlalu rapi.
-
-Kalau kurapikan terlalu jauh, ia akan menjadi kesimpulan. Dan tidak semua hal perlu dibuat menjadi kesimpulan.
-
-"Mungkin," kataku.
-
-Chitanda menoleh.
-
-"Kau tidak mengatakan 'itu tergantung kasusnya'?"
-
-"Aku bisa mengatakannya kalau kau ingin."
-
-"Tidak perlu."
-
-Ia tersenyum sedikit.
-
-Senyum itu berbeda dari senyum di ruang klub setelah paduan suara. Tidak lebih cerah secara mencolok. Hanya sedikit lebih mudah bertahan.
-
-"Aku tidak akan bertanya siapa yang menghapus jalan itu," katanya.
-
-"Itu mengejutkan."
-
-"Benarkah?"
-
-"Cukup."
-
-"Aku masih penasaran."
-
-"Kupikir begitu."
-
-"Tapi aku tidak harus selalu menanyakannya."
-
-Itu kalimat sederhana. Namun beberapa bulan lalu, mungkin aku akan menganggapnya mustahil keluar dari Chitanda. Atau mungkin bukan mustahil, hanya aku yang tidak melihat kemungkinan itu. Manusia sering gagal melihat jalan yang tidak digambar di peta yang ia bawa sendiri.
-
-Satoshi dan Ibara keluar dari ruang panitia. Satoshi membawa sisa kertas, Ibara membawa penggaris panjang.
-
-"Kalian sedang memandangi peta seolah itu lukisan terkenal," kata Satoshi.
-
-"Kami sedang memastikan tidak ada kesalahan," kata Chitanda.
-
-"Kalau begitu, sebagai database yang baru saja meninjau arsip peta lima tahun, aku menyatakan peta ini cukup layak untuk menyesatkan orang ke tempat yang benar."
-
-"Itu pernyataan yang buruk," kata Ibara.
-
-"Tapi fungsional."
-
-Kouno berteriak dari meja lain, "Kalau kalian sudah selesai, tolong jangan menambah pekerjaan lagi."
-
-"Kami pergi," jawab Ibara segera.
-
-Kami meninggalkan ruang panitia.
-
-Koridor sekolah malam hari lebih panjang daripada koridor siang hari. Lampu-lampu menyala dengan warna yang sedikit dingin. Dari beberapa ruang kelas terdengar suara siswa yang masih mempersiapkan festival. Ada yang tertawa, ada yang memalu sesuatu, ada yang dimarahi karena menumpahkan cat. SMA Kamiyama masih berjalan, bahkan setelah jam yang seharusnya membuat siswa pulang.
-
-Di depan papan pengumuman dekat kantin, poster Kanya yang dulu terlalu rendah kini berada di tempat yang wajar. Jadwal rapat yang menutup bekas klub lama masih ada. Tidak ada yang berhenti membacanya. Mungkin itu keberhasilan.
-
-Di dekat pintu kantin, aku melihat Nakajo dan beberapa siswa kelas satu berjalan sambil membawa kotak kecil. Salah satu dari mereka mengatakan sesuatu tentang kroket labu. Nakajo menjawab pendek, tetapi ia tidak berjalan terpisah dari yang lain.
-
-Di depan perpustakaan, lampu sudah mati. Buku yang kembali tanpa nama mungkin sudah berada di arsip, dengan catatan yang cukup dan kekosongan yang disengaja.
-
-Satoshi berjalan di sebelah Ibara. Ia mengatakan sesuatu yang membuat Ibara menghela napas. Aku tidak mendengar isinya. Dari cara Satoshi tersenyum, mungkin itu lelucon. Dari cara Ibara tidak benar-benar marah, mungkin bukan hanya lelucon.
-
-Chitanda berjalan sedikit di depan kami.
-
-Di tangannya ada salinan kecil peta final yang diberikan Kouno. Ia melipatnya dengan hati-hati, lalu memasukkannya ke tas.
-
-"Kau membawa peta itu?" tanyaku.
-
-"Ya. Kouno-san bilang boleh."
-
-"Untuk apa?"
-
-Chitanda berpikir sebentar.
-
-"Sebagai contoh."
-
-"Contoh peta yang tidak lengkap?"
-
-"Contoh peta yang cukup."
-
-Itu jawaban yang tidak bisa langsung kubantah.
-
-Kami sampai di pintu keluar.
-
-Udara malam masuk begitu pintu dibuka. Tidak hujan. Setelah beberapa hari membawa payung dan berkali-kali memikirkan hujan, langit akhirnya memilih tidak melakukan apa-apa. Keputusan yang patut dihargai.
-
-Di luar, jalan menuju gerbang utama terang oleh lampu sekolah. Jalan timur tidak terlihat dari sini. Ia tetap ada, tentu saja. Hanya tidak berada di peta pengunjung.
-
-Aku memikirkan garis yang tidak ditarik.
-
-Hal yang tidak ditulis bukan selalu kosong. Kadang ia hanya tidak disediakan untuk semua orang.
-
-Chitanda berhenti di dekat gerbang dan menoleh kepada kami.
+Ketika kami berpisah di persimpangan, ia membungkuk kecil.
 
 "Sampai besok."
 
-"Sampai besok," kata Ibara.
+"Ya."
 
-"Jangan terlambat untuk persiapan Kanya," kata Satoshi.
+Itu saja.
 
-"Itu nasihat untuk dirimu sendiri," balas Ibara.
+Hari itu benar-benar selesai.
 
-Mereka mulai berjalan ke arah masing-masing.
+Beberapa hari kemudian, aku menemukan selembar kertas di atas meja makan.
 
-Aku melihat Chitanda berjalan menuju tempat parkir sepeda. Ia tidak tampak seperti orang yang sudah menemukan seluruh jawabannya. Ia juga tidak tampak seperti orang yang tidak punya apa-apa untuk dipilih.
+Tulisan tangan di kertas itu miring ke kanan, seolah pemiliknya menulis sambil sudah berdiri untuk pergi. Aku mengenal tulisan itu. Sayangnya, mengenal tulisan seseorang tidak selalu berarti kita senang melihatnya.
 
-Mungkin hari itu, perbedaannya hanya sebesar satu garis di peta.
+Houtarou.
 
-Namun garis yang tidak ditarik pun bisa mengubah arah orang berjalan.
+Kalau kau sempat, ambil titipanku di toko buku Arkade Barat. Bilang saja namaku.
+
+Kalau tidak ada namaku, bukan berarti aku lupa menulisnya.
+
+Tomoe.
+
+Kalimat terakhir itu membuatku berhenti membaca selama beberapa detik.
+
+Kakakku memiliki kebiasaan buruk. Ia bisa menulis sesuatu yang tampak seperti candaan, tetapi jika diabaikan, kelak akan berubah menjadi benda yang lebih merepotkan. Surat dari India pernah membuatku bergabung dengan Klub Sastra Klasik. Surat dari Istanbul pernah membuatku membuka kotak lama. Jika seorang manusia pernah menjadi korban dua kali karena membaca surat, ia berhak memandang kertas ketiga dengan penuh kecurigaan.
+
+Aku melipat kertas itu dan memasukkannya ke saku.
+
+Tidak ada alasan untuk segera pergi.
+
+Dengan kata lain, mungkin aku akan pergi.
+
+## Cerita 2 - Buku yang Dipesan Tanpa Nama
+
+### 5 - Titipan dari Tomoe
+
+Arkade Barat Kamiyama tidak terletak jauh dari sekolah.
+
+Itu bukan berarti ia dekat.
+
+Jarak tidak selalu diukur dengan meter. Ada jalan yang terasa dekat karena setiap hari dilalui, dan ada jalan yang terasa jauh karena tidak ada alasan untuk melewatinya. Arkade Barat termasuk yang kedua. Letaknya di sisi kota yang dulu mungkin ramai, sebelum toko-toko baru pindah mendekati stasiun dan orang-orang mulai memilih jalan yang lebih lebar.
+
+Atap arkade itu rendah. Beberapa lampu neon menyala dengan warna yang tidak sama. Satu toko alat tulis memasang poster diskon kertas gambar yang sudah menguning di tepinya. Di sebelahnya ada toko jam yang etalasenya memajang jam dinding dengan jarum berhenti pada waktu berbeda-beda. Jika semua jam itu benar, Kamiyama sedang mengalami bencana waktu yang cukup besar.
+
+"Oreki-san."
+
+Aku menoleh.
+
+Chitanda berdiri di bawah papan nama arkade. Rambutnya bergerak sedikit oleh angin yang masuk dari jalan. Di tangannya tidak ada map paduan suara. Itu seharusnya membuatku lega, tetapi ia membawa tas sekolah dengan kedua tangan di depan tubuhnya, postur yang biasanya menandakan ia sedang menahan pertanyaan.
+
+"Kau benar-benar ikut?"
+
+"Aku tidak bermaksud mengganggu."
+
+"Kalau kau sudah sampai sini, itu kalimat yang agak terlambat."
+
+Chitanda menunduk sedikit. "Maaf."
+
+Aku tidak mengatakan bahwa ia tidak perlu meminta maaf. Jika kukatakan begitu, mungkin ia akan tersenyum, dan setelah itu pertanyaan yang ditahannya akan keluar. Menghemat satu kalimat kadang bisa menghemat tiga percakapan.
+
+Sayangnya, tidak hari itu.
+
+"Aku belum pernah masuk ke toko buku di arkade ini," katanya. "Dulu ayah pernah menyebut bahwa beberapa keluarga lama di Kamiyama memesan buku dari sini, tetapi aku tidak tahu apakah toko itu masih ada."
+
+"Kakakku tahu."
+
+"Tomoe-san?"
+
+Nama itu keluar dari mulut Chitanda dengan nada yang mengandung campuran hormat dan rasa ingin tahu. Sebagai adik yang cukup lama hidup di bawah bayang-bayang orang itu, aku tidak menyarankan siapa pun mencampur dua bahan tersebut.
+
+"Dia menulis supaya aku mengambil titipan."
+
+"Apa titipannya?"
+
+"Kalau aku tahu, aku tidak perlu mengambilnya."
+
+Chitanda tampak mempertimbangkan jawaban itu, lalu mengangguk seolah ada logika yang bisa diselamatkan darinya.
+
+"Fuku-chan dan Mayaka-san akan datang?"
+
+"Satoshi bilang dia ingin melihat toko lama. Ibara bilang ia perlu membeli pena."
+
+"Jadi mereka akan datang."
+
+"Begitulah akibat dari informasi yang menyebar."
+
+Kami berjalan di bawah atap arkade. Suara sepatu kami bergema tipis. Beberapa toko masih buka, tetapi tidak satu pun cukup ramai untuk membuat orang merasa bersalah jika hanya lewat. Toko buku yang dimaksud berada hampir di ujung, di antara toko kain dan sebuah tempat fotokopi yang mesinnya terdengar lebih tua daripada pemiliknya.
+
+Papan namanya bertuliskan KUSUNOKI.
+
+Huruf-hurufnya sudah pudar, tetapi kaca depannya bersih. Itu membuat toko tampak lebih keras kepala daripada reyot. Di balik kaca, buku-buku berdiri rapat di rak kayu. Ada buku pelajaran, novel lama, majalah kerajinan, buku panduan universitas, dan beberapa ensiklopedia yang ukurannya menunjukkan bahwa dulu manusia pernah percaya meja belajar lebih kuat daripada sekarang.
+
+Aku membuka pintu.
+
+Lonceng kecil berbunyi.
+
+Di meja kasir, seorang pria tua mengangkat wajah dari koran. Ia tidak berkata "selamat datang". Itu mungkin bentuk keramahan yang disesuaikan dengan arkade ini.
+
+"Saya Oreki," kataku.
+
+Pria itu menatapku dari atas kacamatanya.
+
+"Tomoe?"
+
+"Adiknya."
+
+"Tunggu."
+
+Ia berdiri, berjalan ke rak belakang, lalu menghilang di balik tumpukan buku. Aku mendengar suara kertas bergeser. Chitanda melihat sekeliling dengan mata yang mulai hidup. Aku berharap rak-rak di toko itu tidak menyimpan terlalu banyak misteri. Harapan semacam itu biasanya tidak punya dasar.
+
+Pintu terbuka lagi.
+
+"Wah," kata Satoshi, masuk sambil menunduk sedikit karena ambang pintu rendah. "Toko ini masih bertahan. Ada tempat yang membuat kota terasa seperti tidak bergerak sama sekali."
+
+"Kota bergerak," kata Ibara dari belakangnya. "Yang tidak bergerak itu kau kalau disuruh membantu."
+
+"Mayaka, komentar itu tidak akurat. Aku bergerak cukup banyak saat menghindari bantuan."
+
+"Itu bukan pembelaan."
+
+Pemilik toko kembali sebelum percakapan mereka berkembang menjadi sesuatu yang tidak ada hubungannya dengan buku. Ia membawa satu bungkusan kertas cokelat yang diikat tali.
+
+"Titipan Tomoe."
+
+Aku menerimanya. Tidak berat. Bentuknya seperti buku, yang dalam toko buku bukanlah petunjuk luar biasa.
+
+"Berapa?"
+
+"Sudah dibayar."
+
+Tentu saja.
+
+Orang yang membuatku berjalan ke arkade tua pada sore hari dan membuat orang lain tidak punya kesempatan menagihku secara langsung adalah Oreki Tomoe. Aku tidak tahu apakah itu perhatian atau bentuk lain dari gangguan. Dalam kasus kakakku, keduanya sering tidak bisa dibedakan.
+
+Saat aku memasukkan bungkusan itu ke tas, Chitanda berdiri di depan rak kecil di samping meja kasir.
+
+Rak itu bertuliskan PESANAN.
+
+Kebanyakan buku di sana diselipi kertas kecil dengan nama pemesan. Yamamoto. Fujii. Kurata. Tulisan tangan pada tiap slip berbeda-beda, tetapi semuanya punya satu fungsi yang sama: menunjukkan kepada siapa buku itu harus pergi.
+
+Di ujung rak, ada satu buku dengan slip kosong.
+
+Tidak ada nama.
+
+Tidak ada nomor.
+
+Hanya selembar kertas putih yang dilipat sedikit di bagian atas agar tidak jatuh.
+
+"Oreki-san," kata Chitanda.
+
+Aku sudah tahu.
+
+Aku melihat slip itu. Terlalu bersih untuk kertas yang terlupa. Terlalu sengaja untuk kertas yang tidak sengaja kosong.
+
+"Itu pesanan juga?" tanya Satoshi, yang rupanya sudah berdiri di belakang kami.
+
+Pemilik toko tidak menjawab. Ia hanya melipat korannya.
+
+Ibara melihat rak itu, lalu menatapku. "Jangan bilang ini akan menjadi urusan kita."
+
+"Tidak," kataku.
+
+Chitanda menatap buku itu.
+
+Sampulnya berwarna biru tua. Judulnya: Panduan Fakultas dan Pekerjaan Masa Depan.
+
+Sangat disayangkan. Ada buku yang judulnya sudah cukup melelahkan bahkan sebelum dibuka.
+
+Chitanda mengulurkan tangan, tetapi belum menyentuh buku itu.
+
+"Boleh saya melihatnya?"
+
+Pemilik toko memandangnya sebentar. "Bukan milikmu."
+
+"Maaf."
+
+Tangan Chitanda turun.
+
+Itu seharusnya mengakhiri masalah.
+
+Tetapi saat pemilik toko mengambil buku itu untuk memindahkannya sedikit ke dalam rak, halaman tengahnya terbuka sejenak. Ada bekas lipatan kecil di sudut kanan atas. Bukan satu halaman. Beberapa halaman.
+
+Aku tidak sempat membaca isinya.
+
+Chitanda juga tidak.
+
+Pemilik toko menutup buku itu dengan suara pelan.
+
+"Kalau urusan Tomoe sudah selesai, jangan berdiri di depan kasir."
+
+Itu kalimat yang masuk akal. Aku suka kalimat yang masuk akal, terutama jika kalimat itu menyuruhku pergi.
+
+Namun Chitanda masih melihat rak pesanan.
+
+"Oreki-san."
+
+"Aku tahu."
+
+"Aku belum mengatakan apa-apa."
+
+"Itu justru masalahnya."
+
+Satoshi mengangkat alis. Ibara mendesah. Lonceng pintu bergerak pelan tertiup angin dari luar.
+
+Di rak pesanan, slip kosong itu tetap putih.
+
+### 6 - Slip Kosong
+
+Aku membuka bungkusan dari Tomoe malam itu.
+
+Isinya buku tipis bersampul kelabu. Judulnya Kamiyama dan Toko-Toko yang Hilang. Tidak ada nama penerbit besar. Kertasnya agak kasar, jilidannya tidak terlalu kuat, dan di halaman pertama ada cap kecil bertuliskan Perpustakaan Lokal Arkade Barat. Dengan kata lain, buku itu tampak seperti sesuatu yang akan dibaca oleh orang yang sudah kehabisan cara normal untuk mengisi waktu.
+
+Di antara halaman terakhir, ada secarik kertas.
+
+Bukunya boleh kau simpan. Kalau kau tidak membutuhkannya, berikan pada ruang klubmu. Bagian tentang toko buku halaman 42 mungkin masih berguna.
+
+Tomoe.
+
+Aku membuka halaman 42.
+
+Di sana ada foto hitam putih arkade lama. Toko Kusunoki terlihat jauh lebih bersih, papan namanya masih baru, dan di depan pintu berdiri dua siswa berseragam SMA Kamiyama. Salah satunya mungkin kakakku. Aku tidak yakin, karena wajahnya sedikit buram. Orang bisa berubah banyak dalam beberapa tahun, tetapi sikap berdiri yang seolah dunia kebetulan berada di jalurnya tidak mudah berubah.
+
+Di bawah foto, ada paragraf pendek tentang toko itu.
+
+Kusunoki dahulu dikenal sebagai toko yang menerima pesanan buku sekolah dan buku khusus dari siswa. Pemiliknya menyimpan beberapa buku tanpa nama bagi pelanggan yang tidak ingin pesanannya diketahui. Kebiasaan itu disebut "rak putih" oleh beberapa siswa, meski tidak pernah menjadi layanan resmi.
+
+Aku menutup buku.
+
+Kakakku tidak lupa menulis namanya.
+
+Ia hanya menulis terlalu banyak dengan cara yang tidak langsung.
+
+Keesokan harinya, aku membawa buku itu ke ruang klub. Bukan karena ingin menyelidiki. Jika suatu benda sudah masuk ke rumahku akibat Tomoe, lebih baik benda itu segera dipindahkan ke tempat yang memiliki lebih banyak korban potensial.
+
+"Rak putih?" Satoshi membaca paragraf itu sambil menyandarkan punggung ke kursi. "Menarik. Layanan tidak resmi punya daya tahan lebih lama daripada aturan tertulis."
+
+"Jangan terdengar terlalu senang," kata Ibara. "Ini bukan festival."
+
+"Aku senang pada informasi, bukan pada peristiwa."
+
+"Lebih buruk."
+
+Chitanda membaca halaman itu setelah Satoshi. Ia tidak langsung bicara.
+
+Sejak hari paduan suara, ada beberapa detik tambahan sebelum Chitanda mengucapkan pertanyaan. Dulu ia seperti seseorang yang melihat pintu dan segera membukanya. Sekarang, ia lebih sering melihat gagangnya terlebih dahulu.
+
+"Jadi buku itu memang sengaja disimpan tanpa nama," katanya.
+
+"Kemungkinan besar."
+
+"Untuk siapa?"
+
+Aku menatapnya.
+
+Chitanda menunduk sedikit. "Maaf. Pertanyaan itu mungkin tidak tepat."
+
+Kalau seseorang meminta maaf sebelum membuat orang lain repot, apakah itu mengurangi kerepotannya? Secara administratif, mungkin tidak. Tetapi secara manusiawi, aku tidak punya rumusnya.
+
+"Kita belum tahu apakah tidak tepat," kataku. "Kita hanya tahu bahwa nama itu tidak ada."
+
+"Kalau begitu..."
+
+Ia berhenti.
+
+Satoshi menutup buku Tomoe dengan satu jari sebagai penanda halaman. "Ada cara yang relatif tidak mengganggu. Kita bisa pergi ke toko itu lagi. Bukan untuk bertanya siapa pemesannya, tetapi untuk membeli sesuatu. Mayaka butuh pena, bukan?"
+
+"Aku sudah membelinya kemarin."
+
+"Kalau begitu, beli cadangan."
+
+"Kau pikir semua orang membeli barang karena butuh alasan sosial?"
+
+"Bukankah sebagian besar ekonomi bergerak seperti itu?"
+
+Ibara memandang Satoshi dengan wajah yang cukup untuk membuat teori ekonomi itu mundur.
+
+Pada akhirnya, kami pergi setelah sekolah.
+
+Toko Kusunoki tampak sama seperti kemarin. Mungkin karena hanya satu hari berlalu. Aku tidak tahu mengapa aku mengharapkan perubahan. Lonceng pintu berbunyi, pemilik toko mengangkat wajah, lalu menurunkannya lagi. Tindakan itu bisa diartikan sebagai sambutan jika seseorang cukup murah hati.
+
+Ibara menuju rak alat tulis. Satoshi melihat buku sejarah lokal. Chitanda berdiri di dekat rak pesanan, tetapi tidak menyentuh apa pun.
+
+Buku bersampul biru masih ada.
+
+Slip kosongnya juga masih ada.
+
+Aku mendekat sambil berpura-pura melihat buku latihan ujian. Berpura-pura melihat buku latihan ujian adalah pengalaman yang tidak menyenangkan. Sampul-sampulnya penuh janji tentang cara cepat memahami hal yang sejak awal tidak ingin kupahami.
+
+Slip kosong itu tidak benar-benar kosong.
+
+Ada bekas tekanan pensil yang sangat samar di permukaannya. Bukan huruf. Garis pendek, mungkin bekas seseorang mulai menulis lalu berhenti. Atau bekas kertas lain di atasnya. Jika ini cerita detektif serius, aku mungkin akan mengarsirnya dengan pensil dan menemukan pesan rahasia. Sayangnya, aku tidak membawa pensil, dan lebih penting lagi, aku tidak ingin menjadi orang seperti itu.
+
+"Kau ingin buku latihan?" tanya pemilik toko dari kasir.
+
+"Tidak."
+
+"Kalau begitu jangan berdiri di depan buku latihan."
+
+Masuk akal lagi. Pria itu berbahaya.
+
+Aku berpindah ke samping. Dari posisi itu, aku bisa melihat meja kasir. Di bawah kaca meja ada kertas-kertas pesanan lain. Semua bernama. Slip kosong di rak pesanan justru diletakkan di tempat paling mudah terlihat, bukan disembunyikan. Jika pemilik toko ingin melindungi rahasia, ia memilih cara yang aneh: membuatnya tampak mencolok.
+
+Chitanda melihat hal yang sama.
+
+"Oreki-san," bisiknya.
+
+"Ya."
+
+"Kalau tidak ingin diketahui, bukankah lebih baik bukunya disimpan di belakang?"
+
+"Biasanya begitu."
+
+"Tapi kalau disimpan di belakang, orang yang datang tidak tahu apakah bukunya masih ada."
+
+Aku menatap Chitanda.
+
+Ia tampak sedikit terkejut oleh ucapannya sendiri. Mungkin ia baru sadar bahwa ia hampir menjawab pertanyaannya.
+
+Satoshi datang membawa buku tipis tentang jalur bus lama.
+
+"Kalian tahu," katanya pelan, "ada siswa yang memakai toko buku seperti ruang konsultasi tanpa guru."
+
+"Apa maksudnya?" tanya Ibara.
+
+"Di perpustakaan sekolah, buku panduan universitas dicatat. Di ruang guru, pertanyaan tentang jurusan akan diingat wali kelas. Di rumah, buku seperti itu bisa dilihat orang tua. Tapi di toko buku, kau bisa berdiri sepuluh menit dan membuka halaman yang sama tanpa harus menjelaskan apa-apa."
+
+Ibara memandang buku biru itu. "Itu menyedihkan."
+
+"Mungkin. Atau mungkin praktis."
+
+Chitanda melihat ke rak pesanan.
+
+Aku mengambil buku sejarah lokal dari tangan Satoshi dan membukanya secara acak. Bukan karena membutuhkannya, melainkan karena berdiri diam terlalu lama akan membuat pemilik toko mengusir kami dengan kalimat lain yang masuk akal.
+
+Saat itulah pintu berbunyi.
+
+Seorang siswa masuk.
+
+Ia memakai seragam SMA Kamiyama. Aku pernah melihat wajahnya, mungkin di koridor umum atau perpustakaan, tempat semua siswa tampak seperti pernah kulihat. Ia berjalan tidak sampai tiga langkah, lalu berhenti ketika melihat kami. Matanya bergerak ke rak pesanan.
+
+Ke buku biru.
+
+Ke slip kosong.
+
+Lalu ia menunduk sedikit kepada pemilik toko.
+
+"Saya datang lagi nanti."
+
+Pemilik toko tidak berkata apa-apa.
+
+Siswa itu keluar.
+
+Lonceng pintu berbunyi sekali lagi, lebih pelan daripada sebelumnya.
+
+Tidak ada yang bergerak selama beberapa detik.
+
+Ibara akhirnya berkata, "Kita menghalangi."
+
+Ia tidak bertanya siapa siswa itu. Aku menghargai itu.
+
+Chitanda menggenggam tali tasnya.
+
+Matanya masih mengarah ke pintu.
+
+Tetapi ia tidak mengatakan bahwa ia penasaran.
+
+### 7 - Buku yang Tidak Jadi Dibeli
+
+Kesimpulannya tidak rumit.
+
+Itu membuatnya lebih sulit.
+
+Jika kesimpulan rumit, orang bisa menyembunyikan ketidaknyamanan di balik penjelasan. Jika kesimpulan sederhana, yang tersisa hanya keputusan apakah perlu mengatakannya atau tidak. Aku lebih menyukai masalah yang menyusahkan otak daripada masalah yang menyusahkan mulut.
+
+Kami meninggalkan toko Kusunoki tanpa membeli apa pun kecuali satu pena yang akhirnya dibeli Ibara karena Satoshi terus mengatakan kata "cadangan". Aku tidak tahu apakah itu kemenangan Satoshi atau kekalahan Ibara. Dalam kedua kasus, ekonomi lokal mendapat keuntungan kecil.
+
+Di luar arkade, hujan turun tipis.
+
+Tidak cukup untuk membuka payung, tetapi cukup untuk membuat orang yang tidak membawanya merasa ditipu oleh langit. Kami berdiri di bawah atap arkade. Dari sana, jalan menuju stasiun tampak basah dan datar. Di seberang, toko mi menyalakan lampu. Bau kuah hangat samar-samar sampai ke tempat kami berdiri.
+
+"Jadi?" kata Ibara.
+
+Ia menatapku. Satoshi juga. Chitanda menunggu.
+
+Aku tidak ingin menjawab di depan toko. Pemilik toko mungkin tidak peduli, tetapi ada hal-hal yang terasa lebih buruk jika dikatakan dekat dengan sumbernya.
+
+"Buku itu tidak dipesan," kataku.
+
+Satoshi menyipitkan mata. "Hmm."
+
+"Tapi bukankah ada di rak pesanan?" tanya Chitanda.
+
+"Justru karena itu. Kalau benar-benar pesanan, pemilik toko tidak perlu slip kosong. Ia bisa menyimpannya di belakang dan menyerahkannya saat orangnya datang. Kalau orang itu belum membayar, ia bisa menulis nama. Kalau sudah membayar, ia bisa menulis tanda lain."
+
+"Jadi slip kosong itu untuk dilihat orangnya."
+
+Aku mengangguk.
+
+"Buku itu disimpan agar orang yang datang tahu bahwa buku itu masih ada. Ia tidak harus meminta kepada pemilik toko. Tidak harus menyebut judul. Tidak harus menyebut nama."
+
+Ibara memegang kantong kecil berisi pena. "Kalau begitu, dia hanya membaca di toko?"
+
+"Mungkin."
+
+"Kenapa tidak beli saja?"
+
+Pertanyaan itu terdengar keras, tetapi Ibara tidak mengatakannya dengan tajam. Ia hanya benar-benar tidak mengerti.
+
+Satoshi menjawab sebelum aku. "Karena membeli buku berarti membawanya pulang."
+
+Ibara terdiam.
+
+Di dunia yang ideal, membawa pulang buku panduan masa depan tidak lebih berat daripada membawa pulang buku lain. Tetapi dunia yang ideal tidak memerlukan rak putih di toko tua.
+
+"Mungkin ia belum ingin orang rumahnya melihat," kataku. "Mungkin jurusan di halaman yang dilipat bukan jurusan yang diharapkan. Mungkin ia sendiri belum yakin. Kalau ia membeli, pilihannya menjadi benda. Kalau ia hanya membaca di toko, pilihannya masih bisa disebut belum ada."
+
+Chitanda menatap jalan.
+
+"Belum ada," ulangnya pelan.
+
+"Aku tidak bilang itu benar."
+
+"Tapi bisa dimengerti."
+
+Kalimat itu bukan pertanyaan. Karena itu, aku tidak menjawab.
+
+Satoshi membuka buku sejarah lokal yang tadi akhirnya ia beli. Rupanya ia tidak mampu keluar dari toko tanpa membawa informasi. "Kusunoki punya kebiasaan ini sejak lama. Tomoe-san pasti tahu."
+
+"Dia sengaja menyuruhku datang," kataku.
+
+"Tentu saja. Kalau hanya ingin mengambil buku, dia bisa mengambil sendiri."
+
+"Kau membuatnya terdengar seperti hal wajar."
+
+"Untuk Tomoe-san, itu mungkin cukup wajar."
+
+Aku tidak bisa membantah. Itu membuatku merasa sedikit kalah.
+
+Chitanda masih melihat ke toko.
+
+"Apakah kita sebaiknya meminta maaf?"
+
+"Kepada siapa?"
+
+"Kepada siswa tadi. Karena kami membuatnya tidak bisa masuk."
+
+"Kalau kau meminta maaf, kau harus mengakui bahwa kau tahu alasannya datang."
+
+Chitanda menunduk.
+
+Aku melanjutkan, "Mungkin ia tidak ingin ada orang tahu bahwa ia perlu dimaafkan."
+
+Hujan mengetuk atap arkade. Di ujung jalan, seorang perempuan tua menutup etalase toko kain dengan gerakan lambat. Sore seperti ini membuat kota terlihat seolah sedang merapikan dirinya sendiri sebelum malam.
+
+"Lalu apa yang harus kita lakukan?" tanya Chitanda.
+
+"Tidak ada."
+
+Jawaban itu keluar lebih cepat daripada yang kukira.
+
+Ibara melihatku. "Tidak ada?"
+
+"Kita tidak mengambil bukunya. Tidak menyebut namanya. Tidak bertanya kepada pemilik toko. Kalau siswa itu datang lagi, ia akan melihat buku itu masih ada. Itu cukup."
+
+"Kau terdengar seperti orang yang sangat malas," kata Ibara.
+
+"Aku memang sangat malas."
+
+"Tapi kali ini, itu mungkin berguna."
+
+Komentar itu membuatku tidak tahu harus bersikap bagaimana. Jika kemalasan mulai dipuji, dunia akan kehilangan salah satu alat koreksinya.
+
+Chitanda akhirnya melepaskan tali tasnya.
+
+"Oreki-san."
+
+"Apa?"
+
+"Aku tidak akan bertanya siapa dia."
+
+"Bagus."
+
+"Tapi..."
+
+Tentu saja ada lanjutannya.
+
+"Aku ingin tahu apakah suatu hari nanti dia akan membeli buku itu."
+
+Itu rasa ingin tahu yang aman, pikirku. Tidak menuntut nama. Tidak membuka slip. Hanya melihat buku sebagai buku, dan hari depan sebagai hari depan.
+
+"Kalau dia membelinya, rak itu akan kosong," kataku.
+
+"Ya."
+
+"Kalau tidak, rak itu juga tetap punya fungsi."
+
+Chitanda mengangguk.
+
+Satoshi menutup bukunya. "Kalau begitu, kita telah menyaksikan salah satu layanan tidak resmi Kamiyama. Informasi ini bernilai."
+
+"Jangan masukkan ke database-mu," kata Ibara.
+
+"Tentu saja tidak. Database juga punya rak putih."
+
+"Kalimat itu terdengar seperti pembenaran."
+
+"Semua istilah teknis terdengar seperti pembenaran jika didengar dengan niat buruk."
+
+Mereka mulai berjalan lebih dulu.
+
+Aku tertinggal setengah langkah dan mengeluarkan kertas Tomoe dari saku. Kalimat terakhirnya masih sama.
+
+Kalau tidak ada namaku, bukan berarti aku lupa menulisnya.
+
+Kakakku tidak menulis jawaban. Ia hanya meninggalkan tempat kosong yang membuat orang lain melihat sesuatu. Cara itu menyebalkan, tetapi efektif. Aku melipat kertas itu lagi.
+
+Di perjalanan pulang, hujan bertambah sedikit.
+
+Kami memilih jalan memutar di dekat sungai karena atap arkade berakhir lebih cepat daripada perkiraan Satoshi. Di sisi jalan, ada halte tua yang papan jadwalnya sudah kusam. Bangkunya basah di bagian tepi, tetapi bagian tengahnya kering karena terlindung atap kecil.
+
+Di bangku itu, sebuah payung hitam terlipat rapi.
+
+Tidak ada orang di sekitar.
+
+Chitanda berhenti.
+
+Aku juga berhenti, meski seharusnya tidak.
+
+Payung itu tidak basah.
+
+## Cerita 3 - Payung di Halte Barat
+
+### 8 - Halte yang Tidak Dipakai Lagi
+
+Halte itu bernama Halte Barat Sungai Kamikura.
+
+Nama yang terlalu panjang biasanya diberikan kepada tempat yang tidak cukup penting untuk punya nama pendek. Papan jadwalnya miring sedikit ke kiri. Cat biru pada tiangnya terkelupas di beberapa bagian. Di belakangnya, sungai mengalir rendah, membawa daun dan sisa hujan entah ke mana.
+
+Payung hitam itu diletakkan di tengah bangku.
+
+Terlipat rapi. Ujungnya mengarah ke jalan. Pegangannya tidak menggantung, melainkan disandarkan pada papan belakang bangku. Jika seseorang meninggalkan payung karena lupa, ia telah lupa dengan sangat teratur.
+
+"Barang tertinggal?" tanya Satoshi.
+
+"Mungkin," kata Ibara.
+
+Chitanda mendekat satu langkah, lalu berhenti. "Kita sebaiknya menyerahkannya ke pos polisi."
+
+"Pos polisi terdekat ada di depan stasiun," kata Satoshi. "Dari sini, itu menambah sekitar lima belas menit perjalanan."
+
+"Kalau begitu aku bisa membawanya."
+
+Aku melihat payung itu.
+
+"Jangan."
+
+Chitanda menoleh. "Kenapa?"
+
+Pertanyaan yang wajar. Aku benci pertanyaan wajar karena sulit dihindari tanpa terlihat salah.
+
+"Payung itu kering."
+
+Ibara melihat lebih dekat. "Memang kering?"
+
+"Pegangannya tidak ada tetesan. Kainnya juga tidak mengilap. Hujan mulai dari tadi. Kalau seseorang memakainya sampai sini lalu lupa, setidaknya ujungnya basah."
+
+Satoshi menatap langit di luar atap kecil halte. "Bisa saja payung itu diletakkan sebelum hujan."
+
+"Kalau begitu bangkunya akan basah sebagian saat hujan miring. Tapi bagian bawah payung tidak terkena cipratan."
+
+Aku menunjuk lantai halte. Ada garis air di dekat tepi atap, tetapi area tepat di bawah payung tetap bersih.
+
+"Seseorang meletakkannya setelah hujan mulai, tanpa memakainya."
+
+Chitanda memandang payung itu dengan lebih hati-hati.
+
+"Kalau begitu, kenapa?"
+
+Aku ingin mengatakan bahwa aku juga tidak tahu. Sayangnya, itu jarang menghentikan Chitanda.
+
+Halte itu hampir tidak dipakai. Setidaknya, begitulah kesannya. Di papan jadwal, sebagian kertas sudah menguning. Ada kolom yang dicoret dengan spidol hitam, tanda rute yang dihentikan. Tersisa beberapa jam keberangkatan. Tidak ada bus dalam tiga puluh menit ke depan.
+
+"Mungkin seseorang menaruhnya agar diambil orang yang membutuhkan," kata Chitanda.
+
+"Kalau begitu, posisinya terlalu rapi."
+
+"Orang baik juga bisa rapi," kata Ibara.
+
+"Aku tidak menyangkal moralitas orang rapi."
+
+"Kau hanya mencurigainya."
+
+"Itu bagian dari menghargai usaha mereka."
+
+Ibara memutuskan untuk tidak menanggapi. Keputusan bijaksana.
+
+Satoshi membaca papan jadwal. "Rute ini menuju Rengou lama, arkade barat, lalu permukiman di utara sungai. Dulu mungkin cukup penting."
+
+"Dulu?"
+
+"Sekarang kebanyakan orang naik dari halte depan jalan besar. Yang ini tinggal sisa."
+
+Sisa.
+
+Kata itu cocok dengan halte ini. Sisa rute, sisa cat, sisa atap, sisa kebiasaan orang yang mungkin belum sepenuhnya pindah ke jalan besar.
+
+"Kalau kita tinggalkan," kata Chitanda, "bagaimana jika pemiliknya benar-benar lupa?"
+
+"Ia bisa kembali."
+
+"Kalau dicuri?"
+
+"Payung itu sudah berada di tempat umum. Kalau maksudnya diamankan, seharusnya tidak diletakkan di sini."
+
+Chitanda tidak langsung menjawab. Ia melihat payung, lalu papan jadwal, lalu jalan sempit yang menurun ke arah sungai.
+
+Aku tahu ekspresi itu. Ia tidak sedang menolak kesimpulan. Ia sedang tidak puas karena kesimpulan belum cukup manusiawi.
+
+"Kita lewat lagi besok," kata Ibara tiba-tiba.
+
+Aku menatapnya.
+
+"Apa?"
+
+"Aku bilang kita lewat lagi besok. Kalau payungnya masih ada, kita bisa pikirkan ulang. Kalau tidak ada, berarti pemiliknya kembali."
+
+"Itu menambah perjalanan."
+
+"Kau tidak harus ikut."
+
+Secara teori, itu benar.
+
+Secara praktik, jika Chitanda dan Ibara lewat lagi, Satoshi akan ikut karena ia menyukai semua hal yang tampak seperti percobaan lapangan. Jika Satoshi ikut, ia akan menceritakannya kepadaku. Jika aku mendengar ceritanya, hasil akhirnya mungkin sama saja dengan ikut, hanya tanpa data visual. Aku tidak suka usaha yang sia-sia, termasuk usaha menghindar yang gagal.
+
+"Baik," kataku.
+
+Chitanda tersenyum sedikit. "Terima kasih."
+
+"Aku belum melakukan apa-apa."
+
+"Kau bersedia tidak melakukan apa-apa di tempat yang sama besok."
+
+Itu terdengar seperti definisi baru untuk kegiatan klub. Tidak terlalu buruk.
+
+Keesokan harinya, payung itu tidak ada.
+
+Seharusnya, masalah selesai.
+
+Namun dua hari kemudian, hujan turun lagi. Kami melewati halte yang sama setelah sekolah, sebagian karena Chitanda mengusulkan, sebagian karena Satoshi menyebut bahwa arkade barat punya toko taiyaki yang hanya buka jika pemiliknya merasa ingin. Toko itu tutup. Dunia tidak selalu memberi kompensasi untuk usaha tambahan.
+
+Di bangku halte, payung hitam itu kembali ada.
+
+Terlipat rapi.
+
+Kering.
+
+Di tempat yang sama.
+
+Chitanda menatapnya cukup lama.
+
+"Oreki-san."
+
+"Aku tahu."
+
+Kali ini, bahkan aku tidak bisa menyebutnya barang tertinggal.
+
+### 9 - Jadwal Lama
+
+Satoshi membawa kabar buruk keesokan harinya.
+
+Kabar buruk dalam definisi Satoshi adalah kabar yang membuatnya harus mengakui bahwa database-nya tidak lengkap. Bagi manusia lain, itu mungkin hanya informasi biasa. Bagi Satoshi, itu semacam kerusakan cuaca.
+
+"Aku tidak punya jadwal lama rute Halte Barat."
+
+Ia mengatakan itu di ruang klub dengan nada seolah sedang melaporkan kegagalan panen.
+
+Ibara yang sedang membaca majalah tipis mengangkat wajah. "Tidak punya?"
+
+"Tidak semua informasi dunia tersedia untukku, Mayaka. Aku ingin kau menerima kenyataan itu dengan hati yang kuat."
+
+"Aku sudah menerimanya sejak lama."
+
+"Itu lebih menyakitkan daripada yang kuharapkan."
+
+Chitanda duduk dengan buku catatan terbuka. Di halamannya, ia menggambar tabel sederhana: hari, cuaca, posisi payung, bus. Aku tidak tahu sejak kapan Klub Sastra Klasik berubah menjadi lembaga pengamatan halte, tetapi setidaknya tabel itu rapi.
+
+"Kalau jadwal sekarang?" tanyanya.
+
+"Ada." Satoshi mengeluarkan selembar kertas. "Tapi sekarang hanya ada empat bus sehari yang berhenti di sana. Pagi dua, sore satu, malam satu."
+
+"Malam?"
+
+"Pukul tujuh lewat dua puluh."
+
+Aku melihat angka itu. "Bus terakhir."
+
+"Benar. Dari arah Rengou dan arkade barat, lalu naik ke permukiman utara sungai."
+
+Rengou.
+
+Nama itu membuatku ingat pada rumah sakit besar yang sering ditunjuk Satoshi saat menjelaskan keluarga Irisu. Dalam hidupku, ada beberapa nama tempat yang lebih baik tetap menjadi latar belakang. Rengou termasuk salah satunya.
+
+"Jadwal lama mungkin ada di balai kota," kata Chitanda.
+
+"Atau kantor bus," kata Ibara.
+
+Keduanya menatapku.
+
+"Kenapa melihatku?"
+
+Satoshi tersenyum. "Karena ada orang di keluargamu yang mungkin tahu hal semacam ini."
+
+"Kakakku bukan kantor arsip."
+
+"Tidak. Dia lebih berbahaya karena kadang berfungsi seperti kantor arsip tanpa jam buka."
+
+Aku tidak bisa menyangkalnya. Itu mulai menjadi pola yang merugikan posisiku dalam percakapan.
+
+Menghubungi Tomoe bukan hal yang sulit. Yang sulit adalah menerima bahwa tindakan itu diperlukan. Jika seseorang menolak meminta bantuan hanya karena harga dirinya, itu bukan hemat energi, melainkan pemborosan yang diberi nama lain. Aku tidak ingin menjadi boros.
+
+Malam itu, aku menelepon nomor tempat tinggal sementara Tomoe. Ia mengangkat pada dering kelima.
+
+"Houtarou?"
+
+"Ya."
+
+"Jarang sekali. Apa kau akhirnya mengakui bahwa kakakmu adalah sumber kebijaksanaan?"
+
+"Aku salah sambung."
+
+"Kalau begitu tutup saja. Tapi kau tidak akan."
+
+Aku melihat gagang telepon. Benda itu tidak bersalah.
+
+"Kau tahu rute Halte Barat Sungai Kamikura?"
+
+Di seberang, Tomoe diam sebentar. Aku mendengar suara pintu digeser, lalu sesuatu diletakkan di meja.
+
+"Masih ada?"
+
+"Halte-nya ada."
+
+"Busnya?"
+
+"Tinggal beberapa."
+
+"Dulu aku pernah naik dari sana. Kalau pulang terlalu sore dari arkade, rute itu menghemat jalan kaki. Tapi busnya memang jarang."
+
+"Ada jadwal lama?"
+
+"Mungkin ada di rumah. Di kotak brosur lama, kalau belum dibuang."
+
+Tentu saja ada kotak brosur lama. Rumah kami menyimpan benda yang tidak pernah dicari sampai suatu hari menjadi penting. Itu bukan kerapian; itu kemalasan yang dibiarkan mengendap.
+
+"Untuk apa?"
+
+"Ada payung di halte."
+
+"Payung?"
+
+"Muncul pada hari hujan. Kering. Di bangku yang sama."
+
+Tomoe tidak tertawa. Itu membuatku sedikit waspada.
+
+"Kalau masih ada yang menunggu di sana," katanya, "belum tentu yang ditunggu bus."
+
+"Itu jawaban?"
+
+"Itu kalimat."
+
+"Aku tahu."
+
+"Bagus. Adikku masih bisa membaca."
+
+Aku hampir menutup telepon.
+
+"Houtarou."
+
+"Apa?"
+
+"Orang yang tidak ingin ditanya biasanya memilih tempat yang punya alasan praktis. Halte, toko, ruang tunggu. Kalau ada yang melihat, mereka bisa berkata sedang menunggu sesuatu."
+
+"Dan sebenarnya?"
+
+"Mungkin memang sedang menunggu. Hanya saja bukan sesuatu yang punya jadwal tertulis."
+
+Kalimat itu terlalu mirip Tomoe: cukup jelas untuk membuat orang berpikir, cukup kabur untuk membuatnya tidak bertanggung jawab atas hasil pikiran itu.
+
+"Aku akan cari jadwalnya," katanya. "Kalau ada, kutinggalkan di meja."
+
+"Kau pulang?"
+
+"Mungkin."
+
+"Itu jawaban?"
+
+"Itu kalimat."
+
+Telepon terputus.
+
+Keesokan paginya, di meja makan ada salinan jadwal bus lama yang dilipat dua. Tidak ada catatan tambahan. Tomoe sudah pulang atau belum, aku tidak tahu. Di rumah kami, kemunculan kakakku kadang meninggalkan bukti lebih sedikit daripada hujan.
+
+Jadwal lama itu menunjukkan bahwa rute Halte Barat dulu jauh lebih sibuk. Ada bus setiap satu jam dari sore sampai malam. Jalurnya menghubungkan Rengou, arkade barat, halte sungai, dan permukiman utara. Bus terakhir tetap pukul tujuh lewat dua puluh.
+
+Di ruang klub, Satoshi membandingkan jadwal lama dan baru.
+
+"Rute malam tidak berubah."
+
+"Yang berubah jumlah busnya," kata Ibara.
+
+"Artinya, orang yang memakai bus terakhir masih mungkin orang yang sama seperti dulu. Kebiasaan yang bertahan setelah jadwal lain dipotong biasanya punya alasan."
+
+Chitanda menulis sesuatu di catatannya.
+
+"Payung muncul sebelum bus terakhir?"
+
+"Kita belum memastikan."
+
+"Kalau begitu, kita harus melihatnya."
+
+Aku menutup mata sebentar.
+
+Ada kalimat yang bisa membuat sore seseorang menghilang. "Kita harus melihatnya" adalah salah satunya.
+
+Maka sore itu, kami pergi ke Halte Barat lagi.
+
+Payung ada di sana.
+
+Satoshi memeriksa jam. "Enam lima puluh."
+
+Ibara berdiri di samping bangku, tidak menyentuh payung. "Pegangannya aus di satu sisi."
+
+Aku melihatnya. Benar. Bagian dalam pegangan lebih pudar, seolah sering digenggam oleh tangan yang sama. Bukan payung baru yang dibeli untuk amal spontan. Payung itu punya riwayat.
+
+Chitanda menatap jalan dari arah Rengou.
+
+Tidak ada bus.
+
+Belum.
+
+### 10 - Payung yang Tidak Basah
+
+Kami tidak menunggu sampai bus terakhir hari itu.
+
+Alasannya sederhana: jika empat siswa SMA berdiri di halte sepi selama tiga puluh menit sambil menatap sebuah payung, kami akan berubah dari pengamat menjadi bagian dari masalah. Lagi pula, Ibara punya urusan rumah, Satoshi punya rapat yang ia sebut tidak penting tetapi tetap dihadiri, dan aku punya kewajiban umum untuk tidak berada di luar terlalu lama tanpa alasan yang cukup kuat.
+
+Namun sebelum pergi, kami memindahkan posisi kami ke seberang jalan selama beberapa menit.
+
+Dari sana, halte tampak seperti bingkai kecil. Payung hitam berada di tengahnya. Jika seseorang datang dari arah sungai, payung itu terlihat jelas. Jika seseorang turun dari bus, payung itu juga langsung terlihat. Jika seseorang lewat dari jalan besar, ia mungkin tidak menyadarinya.
+
+Objek yang sama bisa menjadi terlihat atau tidak, tergantung dari mana orang datang.
+
+Itu bukan penemuan besar. Tetapi misteri sehari-hari jarang membutuhkan penemuan besar. Ia hanya membutuhkan orang yang cukup sial untuk memperhatikan sudut yang salah.
+
+Keesokan harinya hujan tidak turun.
+
+Payung tidak ada.
+
+Dua hari kemudian hujan turun sejak siang. Kami tidak pergi ke halte karena kegiatan klub lain membuat koridor penuh dan Chitanda diminta membantu guru membawa berkas. Aku menganggap kasus itu mulai kehilangan kesempatan untuk berkembang. Pandangan itu terlalu optimistis.
+
+Pada hari berikutnya, hujan turun lagi menjelang sore. Chitanda tidak perlu mengatakan apa-apa. Ia hanya menatap jendela ruang klub terlalu lama.
+
+"Baik," kataku.
+
+Ia menoleh. "Aku belum..."
+
+"Kau akan."
+
+Satoshi menutup bukunya. "Aku suka efisiensi semacam ini."
+
+"Kau suka karena bukan kau yang diseret," kata Ibara.
+
+"Aku ikut."
+
+"Itu karena kau suka diseret jika arahnya menarik."
+
+Kami tiba di halte pukul enam empat puluh.
+
+Payung ada.
+
+Kering.
+
+Di lantai halte, ada bekas air kecil dekat kaki bangku. Bentuknya tidak sesuai dengan tetesan dari payung. Lebih mirip bekas sepatu basah yang berhenti sebentar lalu pergi. Seseorang telah datang setelah hujan mulai. Seseorang itu basah. Payungnya tidak.
+
+"Berarti orang yang meletakkan payung tidak memakainya," kata Chitanda.
+
+"Atau membawa payung lain," kata Satoshi.
+
+"Kalau begitu untuk apa membawa payung kering ini?"
+
+Tidak ada yang langsung menjawab.
+
+Aku melihat jadwal bus.
+
+Bus terakhir dari arah Rengou: 19.20.
+
+Payung muncul sebelum itu. Hilang setelah itu. Muncul hanya saat hujan. Diletakkan di tempat yang terlihat oleh orang yang turun dari bus atau datang dari jalan sungai. Tidak basah karena bukan alat yang dipakai oleh orang yang meletakkannya.
+
+"Ini bukan payung," kataku.
+
+Ibara menatapku. "Itu jelas payung."
+
+"Maksudku, fungsi utamanya bukan payung."
+
+"Kalau begitu apa?"
+
+"Tanda."
+
+Chitanda melihat payung itu.
+
+"Tanda untuk siapa?"
+
+"Untuk orang yang pulang lewat sini."
+
+Satoshi menyilangkan tangan. "Orang yang turun dari bus terakhir?"
+
+"Mungkin. Atau orang yang berjalan ke halte seolah menunggu bus, padahal hanya perlu tempat untuk berhenti."
+
+Aku mengingat kalimat Tomoe. Tempat yang punya alasan praktis. Halte membuat orang tidak perlu menjelaskan kenapa ia berdiri sendirian di bawah atap kecil. Ia sedang menunggu bus. Itu cukup.
+
+"Payung ini diletakkan oleh orang lain," kataku. "Orang yang tahu ia akan lewat sini saat hujan. Kalau orang itu ingin menyambut langsung, ia bisa menunggu. Kalau ingin bertanya kenapa pulang lewat sini, ia bisa bertanya di rumah. Tapi ia tidak melakukan itu. Ia hanya meninggalkan payung."
+
+"Artinya..." Chitanda menggenggam tali tasnya.
+
+"Artinya, 'Aku tahu kau lewat sini. Kau boleh memakai ini. Aku tidak akan bertanya.'"
+
+Hujan turun lebih rapat. Sungai di belakang halte terdengar lebih gelap daripada biasanya.
+
+Chitanda tidak berkata apa-apa.
+
+Aku tidak tahu apakah kesimpulanku benar. Tidak ada nama, tidak ada saksi, tidak ada pengakuan. Hanya pola. Tetapi pola kadang lebih jujur daripada pengakuan, karena tidak tahu cara mempercantik dirinya sendiri.
+
+Ibara menatap payung itu dengan wajah sulit.
+
+"Kedengarannya seperti keluarga yang buruk."
+
+"Mungkin."
+
+"Atau baik."
+
+"Mungkin juga."
+
+Satoshi memasukkan tangan ke saku. "Bisa keduanya."
+
+Ia mengatakannya ringan, tetapi tidak bercanda.
+
+Chitanda akhirnya berbicara.
+
+"Kalau seseorang khawatir, bukankah lebih baik mengatakan langsung?"
+
+Pertanyaan itu tidak ditujukan kepadaku saja. Mungkin ditujukan kepada payung, kepada halte, kepada orang yang tidak ada di sana, dan sedikit kepada dirinya sendiri.
+
+"Lebih baik bagi siapa?" kataku.
+
+Chitanda menatapku.
+
+Aku melanjutkan, "Bagi orang yang khawatir, mungkin. Bagi orang yang pulang, belum tentu."
+
+Ia menunduk.
+
+Aku merasa sudah terlalu banyak bicara. Ketika seseorang mulai terdengar bijaksana, biasanya ia sedang memasuki wilayah yang bukan miliknya.
+
+"Kita tidak tahu keadaannya," tambahku. "Mungkin orang itu tidak ingin ditanya. Mungkin orang rumahnya tahu itu. Jadi payung ini cara mengatakan sesuatu tanpa membuatnya harus menjawab."
+
+Chitanda melihat payung itu lagi.
+
+"Kalau begitu, membawanya ke pos polisi..."
+
+"Akan menghapus kalimatnya."
+
+Kalimat payung. Itu ungkapan yang buruk. Jika Satoshi mengucapkannya, ia mungkin akan terdengar bangga. Karena aku yang mengucapkan dalam hati, aku bisa pura-pura tidak pernah terjadi.
+
+Bus lewat pukul tujuh lewat dua puluh.
+
+Kami tidak berdiri di halte. Kami menunggu di bawah atap toko tutup di seberang jalan, cukup jauh agar tidak terlihat seperti penyelidikan. Bus berhenti sebentar. Seseorang turun. Dari jarak itu, kami tidak bisa melihat wajahnya dengan jelas. Seragamnya gelap oleh hujan. Ia berdiri di depan halte, melihat payung, lalu mengambilnya.
+
+Tidak terburu-buru.
+
+Tidak tampak terkejut.
+
+Ia berjalan ke arah permukiman utara.
+
+Chitanda menghembuskan napas pelan.
+
+"Dia mengambilnya."
+
+"Ya."
+
+"Jadi itu memang untuknya."
+
+"Mungkin."
+
+"Oreki-san."
+
+"Apa?"
+
+"Aku tidak akan bertanya siapa dia."
+
+Ini kedua kalinya ia mengatakan hal seperti itu dalam beberapa hari. Kemajuan manusia kadang tampak seperti pengulangan dengan objek berbeda.
+
+"Bagus."
+
+"Tapi aku ingin tahu apakah payung itu akan kembali."
+
+Aku melihat halte yang sekarang kosong.
+
+"Kalau kembali, berarti kalimatnya belum selesai."
+
+Chitanda mengangguk.
+
+Hujan menutup suara langkah orang itu sampai tidak terdengar lagi.
+
+### 11 - Bus Terakhir
+
+Payung itu tidak muncul pada hujan berikutnya.
+
+Kami melewati Halte Barat setelah sekolah dengan alasan yang tidak lagi jelas. Satoshi mengatakan ia ingin memastikan validitas hipotesis. Ibara mengatakan hipotesis itu tidak perlu valid jika orangnya sudah memakai payung. Chitanda tidak mengatakan apa-apa, tetapi ia berjalan ke arah halte tanpa ragu. Aku ikut karena menolak akan membutuhkan penjelasan, dan penjelasan adalah bentuk kerja.
+
+Bangku halte kosong.
+
+Tidak ada payung.
+
+Tidak ada bekas air selain hujan biasa.
+
+Papan jadwal tetap miring. Sungai tetap mengalir. Dunia menunjukkan kemampuan luar biasa untuk tidak peduli pada penyelesaian misteri.
+
+"Mungkin hari ini orang itu tidak pulang lewat sini," kata Chitanda.
+
+"Mungkin," jawabku.
+
+"Atau mungkin tidak perlu lagi."
+
+"Mungkin."
+
+Chitanda tersenyum kecil. "Oreki-san, kau memakai kata itu terlalu banyak."
+
+"Itu kata yang hemat."
+
+Satoshi melihat papan jadwal. "Bus terakhir masih nanti. Kita tidak perlu menunggu, kan?"
+
+"Tidak," kata Ibara cepat.
+
+Aku setuju dengan Ibara, sebuah peristiwa yang seharusnya dicatat oleh seseorang, tetapi tidak olehku.
+
+Kami tetap berdiri beberapa saat. Ada sesuatu yang aneh pada tempat yang baru saja kehilangan objek misterinya. Saat payung ada, halte itu terasa seperti kalimat yang belum selesai. Setelah payung hilang, ia kembali menjadi halte tua. Tetapi justru karena itu, aku merasa sedikit tidak nyaman. Sebuah kalimat yang selesai tidak selalu memberi rasa lega. Kadang ia hanya membuat orang sadar bahwa mereka tidak lagi punya alasan untuk berada di sana.
+
+Chitanda mendekati bangku.
+
+Ia tidak duduk. Ia hanya melihat bagian tengahnya, tempat payung biasa diletakkan.
+
+"Kalau suatu hari payung itu muncul lagi," katanya, "apa sebaiknya kita membiarkannya?"
+
+"Ya."
+
+"Tapi kalau hujan miring, mungkin payungnya basah."
+
+"Kita bisa memindahkannya sedikit."
+
+Ibara melirikku.
+
+"Kau akan datang hanya untuk memindahkan payung?"
+
+"Aku tidak bilang aku akan datang."
+
+"Tapi kau tahu posisi yang lebih baik."
+
+"Mengetahui dan melakukan adalah dua hal yang berbeda."
+
+"Kalau begitu, semoga Chitanda-san mengingatnya."
+
+Chitanda mengangguk dengan serius, seolah Ibara baru saja memberinya tanggung jawab resmi. Aku berharap payung itu tidak benar-benar muncul lagi. Tidak semua hal perlu diuji berkali-kali demi kepuasan naratif.
+
+Bus terakhir lewat hari itu tanpa ada yang turun.
+
+Kami melihatnya dari jalan menuju persimpangan. Lampu bus memantul di aspal basah, lalu menghilang di tikungan. Halte tetap kosong.
+
+Satoshi menepuk tangannya sekali.
+
+"Baiklah. Dengan ini, eksperimen Halte Barat untuk sementara ditutup."
+
+"Kau tidak perlu memberi nama," kata Ibara.
+
+"Semua hal yang tidak diberi nama akan merepotkan saat masuk arsip."
+
+"Jangan masukkan ke arsip."
+
+"Database-ku bukan arsip. Ia lebih seperti kebun."
+
+"Lebih buruk. Kau pasti lupa mencabut rumputnya."
+
+Aku berjalan setengah langkah di belakang mereka. Chitanda berada di sampingku. Untuk beberapa saat, ia hanya mendengar hujan.
+
+"Oreki-san."
+
+"Apa?"
+
+"Hari ini aku tidak merasa harus tahu siapa orang itu."
+
+"Itu menghemat banyak hal."
+
+"Tapi bukan karena aku tidak peduli."
+
+"Aku tahu."
+
+Ia menatapku, lalu menunduk sedikit.
+
+"Benarkah?"
+
+Aku hampir menjawab dengan kalimat biasa: mungkin. Tetapi kali ini, kata itu tidak cukup.
+
+"Ya."
+
+Chitanda tidak mengatakan apa-apa lagi.
+
+Beberapa hari setelah itu, di ruang klub, ia mengeluarkan sebuah kartu dari tasnya.
+
+Kartu itu berwarna putih gading. Bahannya terlalu baik untuk selebaran sekolah, terlalu sederhana untuk undangan pesta, dan terlalu kosong untuk disebut jelas.
+
+Tidak ada nama penerima.
+
+Hanya tempat, tanggal, jam, dan satu kalimat pendek.
+
+Jika merasa perlu.
+
+Di bagian bawah, kecil sekali, tertulis: Ruang Samping Rengou.
+
+Aku melihat tulisan itu lebih lama daripada yang seharusnya.
+
+Nama Rengou membuatku teringat pada seseorang yang sebaiknya tidak muncul jika hari ingin tetap hemat energi.
+
+### 12 - Kartu Kosong
+
+"Ini datang kemarin," kata Chitanda.
+
+Kartu itu diletakkan di tengah meja ruang klub.
+
+Tidak seperti partitur cadangan, kartu itu tidak punya bekas lipatan. Tidak seperti slip pesanan toko buku, kartu itu tidak tampak menunggu nama ditulis. Kertasnya tebal, permukaannya halus, dan huruf-hurufnya dicetak dengan jarak yang teliti.
+
+Ruang Samping Rengou.
+
+Tanggalnya hari Sabtu.
+
+Jamnya pukul tiga sore.
+
+Kalimatnya hanya satu.
+
+Jika merasa perlu.
+
+Satoshi membaca kartu itu sambil memiringkan kepala. "Ini bukan undangan biasa."
+
+"Itu jelas," kata Ibara. "Undangan biasa menulis siapa yang diundang."
+
+"Ada jenis undangan yang menganggap penerimanya sudah tahu."
+
+"Itu jenis undangan yang menyebalkan."
+
+Aku tidak menyentuh kartu itu.
+
+Rengou adalah rumah sakit besar. Keluarga Irisu mengelolanya. Satoshi pernah menjelaskan hal itu dengan semangat seorang pemandu wisata yang tidak diminta. Jika sebuah kartu rapi tanpa nama mengarah ke ruang samping Rengou, kemungkinan nama yang tidak tertulis di kartu itu justru nama yang paling merepotkan.
+
+"Irisu-san," kata Chitanda pelan.
+
+Ia tidak bertanya. Ia menyebut nama itu seperti seseorang menyentuh gagang pintu yang dingin.
+
+Ibara melihatku. "Oreki?"
+
+"Apa?"
+
+"Wajahmu."
+
+"Masih ada."
+
+"Aku tidak bertanya itu."
+
+Satoshi menyandarkan siku ke meja. Senyumnya sedikit lebih tipis daripada biasa. "Houtarou dan Irisu-senpai punya sejarah."
+
+"Sejarah adalah kata yang terlalu besar," kataku.
+
+"Baiklah. Catatan kaki."
+
+Itu juga tidak lebih baik.
+
+Chitanda menatapku. "Oreki-san, pernah ada masalah dengan Irisu-san?"
+
+Pertanyaannya datang terlalu bersih. Tidak ada desakan. Justru karena itu, aku tidak bisa menghindarinya dengan mudah.
+
+"Tidak."
+
+Ibara menyipitkan mata. "Jawaban itu terlalu pendek."
+
+"Pertanyaannya juga pendek."
+
+Satoshi mengangkat kedua tangan sedikit, seperti ingin menahan udara. "Singkatnya, tahun lalu Irisu-senpai meminta Houtarou membantu film kelasnya. Houtarou menyusun penyelesaian. Filmnya selesai. Setelah itu, ternyata masalahnya tidak sesederhana permintaan bantuan."
+
+Itu ringkasan yang sopan.
+
+Terlalu sopan.
+
+Yang terjadi waktu itu bukan sekadar aku membantu film. Irisu Fuyumi mengatakan bahwa aku punya kemampuan. Ia membuat kata-kata itu terdengar seperti pengakuan yang tenang, seperti orang dewasa yang melihat sesuatu yang tidak kulihat pada diriku sendiri. Aku mempercayainya. Atau setidaknya, aku ingin mempercayainya. Lalu aku membuat kesimpulan yang berguna bagi film itu, tetapi bukan jawaban yang sebenarnya dicari Chitanda.
+
+Belakangan aku bertanya kepada Irisu apakah kata-katanya bohong.
+
+Ia menjawab bahwa kata-kata itu tidak berasal dari dasar hatinya. Apakah itu terhitung bohong, katanya, terserah aku.
+
+Kalimat semacam itu tidak mudah dibuang. Ia tinggal di suatu sudut, seperti buku yang tidak ingin dibaca tetapi juga tidak bisa dikembalikan.
+
+"Oreki-san?"
+
+Aku sadar Chitanda masih menungguku.
+
+"Aku hanya tidak terlalu suka undangan yang tidak menulis maksudnya."
+
+Ibara menatap kartu. "Tapi justru karena tidak menulis nama, Chitanda-san bisa mengabaikannya."
+
+"Atau justru merasa harus datang karena tidak tahu apakah boleh mengabaikannya," kata Satoshi.
+
+Itulah masalahnya.
+
+Nama yang tidak ditulis bisa memberi ruang. Tetapi ruang kosong juga bisa membuat orang bergerak untuk mengisinya. Jika yang membuat ruang itu Irisu, aku tidak bisa langsung menganggapnya kebaikan.
+
+Chitanda menyentuh tepi kartu dengan ujung jari.
+
+"Keluarga kami memang mengenal keluarga Irisu. Kalau ini undangan resmi, biasanya akan dikirim kepada ayah, atau ditulis kepada keluarga Chitanda. Tapi kartu ini datang ke rumah, ditujukan kepadaku, hanya saja namaku tidak dicetak."
+
+"Di amplop?" tanya Ibara.
+
+"Di amplop ada namaku. Di kartu tidak."
+
+Itu membuatnya lebih jelas.
+
+Kartu itu bukan tersesat. Nama Chitanda ada sampai batas tertentu, lalu hilang pada tempat yang paling terlihat.
+
+"Acara apa?" tanya Satoshi.
+
+"Tidak tertulis."
+
+"Ruang Samping Rengou biasanya dipakai untuk pertemuan kecil," kata Satoshi. "Donatur, diskusi keluarga, pengarahan sukarelawan, kadang acara sekolah kalau berhubungan dengan kesehatan."
+
+"Kau tahu banyak."
+
+"Aku berusaha menjadi orang yang berguna."
+
+"Berhati-hatilah," kataku. "Itu awal dari banyak masalah."
+
+Satoshi tertawa pendek.
+
+Chitanda tidak tertawa. Ia melihat kartu itu seperti melihat peta tanpa legenda.
+
+"Kalau aku datang," katanya, "aku tidak tahu sebagai siapa aku datang."
+
+Tidak ada yang langsung menjawab.
+
+Sebagai Chitanda Eru. Sebagai anak keluarga Chitanda. Sebagai kenalan Irisu Fuyumi. Sebagai seseorang yang kebetulan menerima kartu. Semua jawaban itu mungkin benar, dan justru karena itu tidak ada yang cukup.
+
+"Kalau kau tidak datang?" tanya Ibara.
+
+Chitanda menunduk. "Aku juga tidak tahu apa yang kutolak."
+
+Kartu kosong itu menjadi lebih berat daripada ukurannya.
+
+Aku melihat huruf kecil di bagian bawah.
+
+Ruang Samping Rengou.
+
+Kalau ini dari Irisu, ia pasti tahu apa yang ia lakukan. Tidak ada huruf yang hilang karena kelalaian. Tidak ada nama yang tidak tercetak karena tinta habis. Irisu Fuyumi bukan tipe orang yang membiarkan kebetulan berdiri di tengah ruangan tanpa memberinya pekerjaan.
+
+"Kita bisa pergi melihat tempatnya," kata Satoshi.
+
+"Kita?" Ibara mengulang.
+
+"Aku mengatakan itu sebagai bentuk dukungan sosial."
+
+"Kau mengatakan itu karena penasaran."
+
+"Dua hal bisa benar bersamaan."
+
+Chitanda menatapku.
+
+Aku tahu ia tidak akan memintaku memutuskan. Sejak gudang, ia sedikit lebih berhati-hati dalam menyerahkan pertanyaan hidupnya kepada orang lain. Tetapi melihat seseorang tidak meminta bukan berarti kita bebas tidak melihat.
+
+"Aku ikut," kataku.
+
+Satoshi tersenyum. Ibara tidak berkomentar.
+
+Chitanda memegang kartu itu dengan kedua tangan.
+
+"Terima kasih."
+
+"Jangan berterima kasih dulu. Kita belum tahu apakah ini akan menghemat apa pun."
+
+Kartu itu tetap kosong.
+
+Justru karena kosong, ia berhasil membuat kami bergerak.
+
+### 13 - Ruang Samping
+
+Ruang Samping Rengou bukan bagian utama rumah sakit.
+
+Bangunannya terletak sedikit terpisah, di sisi yang menghadap jalan kecil. Dari depan, orang bisa mengira itu gedung administrasi lama. Dindingnya bersih, jendelanya tinggi, dan pintunya tidak terlalu besar. Tidak ada papan besar. Hanya pelat logam kecil di samping pintu: Ruang Pertemuan Samping.
+
+Hari Sabtu, pukul dua lewat empat puluh.
+
+Kami datang terlalu cepat.
+
+Itu bukan salahku. Chitanda memperkirakan waktu perjalanan terlalu aman, Satoshi menyebut bahwa terlambat ke tempat milik keluarga Irisu sama seperti menantang tata krama lokal, dan Ibara berkata bahwa lebih baik menunggu daripada berlari. Ketiga alasan itu menyatu menjadi sesuatu yang tidak bisa kutolak tanpa terlihat sebagai orang yang ingin terlambat.
+
+Di lobi kecil, ada meja penerima tamu. Di atasnya terdapat daftar hadir.
+
+Daftar itu tidak panjang.
+
+Nama-nama keluarga lokal, beberapa perwakilan sekolah, satu dokter, dua orang yang sepertinya staf administrasi. Di bawahnya, ada denah tempat duduk. Setiap kursi diberi kartu nama kecil.
+
+Satu kursi tidak bernama.
+
+Kursi itu berada di sisi kanan, bukan di depan. Cukup dekat untuk dianggap hadir, cukup jauh untuk tidak dianggap mewakili siapa pun.
+
+Chitanda melihat kursi itu.
+
+"Itu..."
+
+"Kemungkinan besar," kata Satoshi.
+
+Ibara melipat tangan. "Rapi sekali sampai terasa tidak nyaman."
+
+Aku setuju. Tidak nyaman bukan karena ruangan itu buruk. Justru karena terlalu baik. Karpetnya bersih, kursinya sejajar, bunga di sudut ruangan tidak terlalu mencolok, dan jam dindingnya hampir tidak terdengar. Semua hal di ruangan itu tampak sudah memutuskan posisinya masing-masing.
+
+Kecuali satu kursi.
+
+"Selamat siang."
+
+Suara itu datang dari pintu samping.
+
+Irisu Fuyumi berdiri di sana.
+
+Sudah cukup lama sejak aku melihatnya dari dekat. Ia tidak memakai seragam sekolah. Pakaiannya sederhana, tetapi tidak ada bagian yang tampak dipilih tanpa pertimbangan. Rambutnya rapi. Ekspresinya tenang. Jika seseorang menyebutnya "Sang Permaisuri", aku masih menganggap julukan itu berlebihan, tetapi aku bisa memahami mengapa orang malas mencari julukan lain.
+
+"Irisu-san," kata Chitanda.
+
+Irisu mengangguk kecil. "Chitanda-san. Terima kasih sudah datang."
+
+Kalimat itu membuat posisi Chitanda sedikit berubah. Jika seseorang mengucapkan "terima kasih sudah datang", berarti ia memang diundang. Tetapi nama di kartu tetap kosong. Irisu memberi satu kepastian setelah membiarkan ketidakpastian bekerja sampai pintu ruangan.
+
+Ia melihat Satoshi dan Ibara, lalu aku.
+
+"Fukube-kun, Ibara-san. Oreki-kun."
+
+"Selamat siang," kata Satoshi dengan nada yang lebih sopan daripada biasanya.
+
+Ibara membungkuk singkat.
+
+Aku mengangguk.
+
+Mata Irisu berhenti padaku sesaat. Tidak lama. Cukup untuk menunjukkan bahwa ia ingat, tidak cukup untuk menyatakan apa yang diingat.
+
+"Aku tidak berniat meminta deduksi darimu hari ini," katanya.
+
+Kalimat itu seharusnya membuatku lega.
+
+Tidak.
+
+Kalimat itu hanya membuatku bertanya mengapa ia merasa perlu mengatakannya.
+
+Chitanda memegang kartu undangan di depan tubuhnya. "Irisu-san, kartu ini..."
+
+"Aku yang mengatur agar dikirim."
+
+Jawabannya cepat. Tidak mengelak. Orang yang bisa menjawab cepat tidak selalu jujur; kadang ia hanya sudah menyiapkan bagian mana yang boleh dikatakan.
+
+"Namaku tidak tertulis di dalamnya," kata Chitanda.
+
+"Ya."
+
+"Apakah itu disengaja?"
+
+"Ya."
+
+Ibara menatap Irisu. Satoshi tidak bergerak.
+
+Irisu melangkah masuk ke ruangan. Ia tidak mendekati kursi kosong, tetapi berdiri pada jarak yang membuat kursi itu masuk ke pandangan kami semua.
+
+"Undangan tanpa nama lebih mudah ditolak," katanya.
+
+Chitanda menahan napas sedikit.
+
+"Kalau namamu tercetak di sana, kau akan menjadi penerima undangan. Kalau tertulis keluarga Chitanda, kau akan menjadi wakil. Dengan kartu itu, kau hanya seseorang yang tahu waktu dan tempat."
+
+"Tapi amplopnya memakai namaku."
+
+"Agar tidak sampai ke orang lain."
+
+Jawaban itu masuk akal.
+
+Terlalu masuk akal.
+
+Irisu melihat kartu di tangan Chitanda. "Nama yang tidak dicetak tidak selalu berarti seseorang tidak diundang."
+
+"Lalu apa artinya?"
+
+"Kadang berarti ia boleh menentukan sendiri apakah ia perlu hadir."
+
+Chitanda menunduk pada kartu.
+
+Aku memperhatikan Irisu. Wajahnya tidak menunjukkan kemenangan. Tidak juga kebaikan hangat. Ia tampak seperti orang yang baru saja meletakkan alat di meja dan membiarkan orang lain memutuskan apakah akan memakainya.
+
+"Acara akan dimulai pukul tiga," kata Irisu. "Aku harus menyambut beberapa tamu."
+
+Ia membungkuk kecil kepada Chitanda.
+
+"Tidak ada kursi yang akan dipindahkan kalau kau tidak duduk di sana."
+
+Setelah mengatakan itu, ia pergi lewat pintu utama.
+
+Kemunculannya kurang dari lima menit.
+
+Ruang itu terasa lebih rapi setelah ia pergi, dan karena itu lebih tidak nyaman.
+
+Satoshi menghembuskan napas. "Dia tetap seperti yang kudengar."
+
+"Kau terdengar kagum," kata Ibara.
+
+"Aku selalu kagum pada orang yang bisa menggerakkan suasana tanpa menaikkan suara."
+
+"Itu bukan selalu hal baik."
+
+"Aku tidak bilang baik."
+
+Chitanda masih memegang kartu.
+
+"Oreki-san."
+
+"Apa?"
+
+"Irisu-san bilang tidak ada kursi yang akan dipindahkan."
+
+"Ya."
+
+"Apakah itu berarti aku boleh tidak duduk?"
+
+"Begitulah katanya."
+
+"Apakah itu benar?"
+
+Pertanyaan itu tidak lagi tentang tata ruang.
+
+Aku melihat kursi kosong. Kartunya putih. Tidak ada nama. Tidak ada cara bagi kursi untuk menjawab.
+
+"Belum tentu," kataku.
+
+Chitanda menatapku.
+
+"Tapi setidaknya," lanjutku, "kalau kau duduk, itu bukan karena namamu dipanggil dari kartu."
+
+Ia mengangguk pelan.
+
+Di luar ruangan, suara orang datang mulai terdengar.
+
+Kursi tanpa nama tetap kosong.
+
+### 14 - Orang yang Sudah Terbiasa
+
+Kami keluar dari ruang pertemuan sebelum acara dimulai.
+
+Itu bukan keputusan besar. Chitanda hanya berkata bahwa ia ingin melihat lorong sebentar, dan semua orang tahu "sebentar" kadang berarti "aku belum bisa berada di dalam ruangan itu". Tidak ada yang membantah. Bahkan Satoshi tidak menambahkan komentar.
+
+Lorong samping Rengou menghadap taman kecil. Taman itu bukan taman untuk berjalan-jalan, melainkan taman untuk dilihat dari jendela: beberapa batu, tanaman rendah, dan satu pohon yang cabangnya dipangkas terlalu rapi. Jika alam bisa diminta mengisi formulir, mungkin hasilnya seperti itu.
+
+Chitanda berdiri di dekat jendela.
+
+Ibara dan Satoshi sedikit menjauh, cukup untuk memberi ruang tanpa terlihat meninggalkan. Aku berdiri di sisi lain jendela. Di luar, hujan tidak turun, tetapi udara masih menyimpan kelembapan beberapa hari terakhir.
+
+"Oreki-san," kata Chitanda.
+
+"Ya."
+
+"Menurutmu, apakah Irisu-san sedang membantuku?"
+
+Pertanyaan sulit biasanya datang dengan kata-kata sederhana.
+
+"Mungkin."
+
+Chitanda tersenyum sedikit. "Kata itu lagi."
+
+"Kali ini perlu."
+
+"Kenapa?"
+
+Aku melihat bayangan kami di kaca. Karena cahaya lorong lebih terang daripada taman, wajah kami terlihat samar di atas batu-batu luar.
+
+"Kartu itu memberimu dua jalan," kataku. "Kalau kau masuk dan duduk di kursi itu, kau hadir sebagai dirimu sendiri. Setidaknya di atas kertas, bukan sebagai wakil keluarga Chitanda. Kalau kau tidak masuk, kau juga tidak menolak undangan resmi. Namamu tidak tertulis di kartu."
+
+"Jadi ia membantuku."
+
+"Sebagian."
+
+"Sebagian?"
+
+"Dia juga ingin melihat apa yang kau pilih."
+
+Chitanda tidak langsung menjawab.
+
+Aku tidak tahu apakah aku terlalu keras pada Irisu. Pengalaman membuat orang mudah mengira pola lama sedang berulang. Jika pernah terbakar oleh teh panas, uap dari sup pun bisa terlihat mencurigakan. Tetapi Irisu bukan sup. Perbandingan itu buruk sejak awal.
+
+"Dulu," kataku, "Irisu-senpai mengatakan sesuatu kepadaku. Ia membuatku percaya bahwa aku punya kemampuan yang harus dipakai. Kata-katanya berhasil. Aku melakukan apa yang ia butuhkan. Belakangan aku tahu bahwa kata-kata itu bukan seluruh kebenaran."
+
+Chitanda melihat bayanganku di kaca, bukan langsung ke wajahku.
+
+"Apakah ia berbohong?"
+
+Pertanyaan yang sama, setelah sekian lama.
+
+Teh di Hifumi. Meja kecil. Wajah Irisu yang tetap tenang ketika aku menuduhnya. Kalimatnya: bukan dari dasar hati. Apakah itu bohong, terserah aku.
+
+Aku tidak ingin membawa seluruh ruangan itu ke sini. Itu milikku, bukan milik Chitanda.
+
+"Aku belum memutuskan," kataku.
+
+Chitanda menunduk.
+
+"Tapi kau masih mengingatnya."
+
+"Ingatan tidak selalu menunggu keputusan."
+
+Di ujung lorong, beberapa orang masuk ke ruang pertemuan. Suara kursi digeser terdengar pelan. Acara mungkin segera mulai.
+
+Chitanda memegang kartu kosong. Ujung jarinya menekan bagian bawah kartu, dekat tulisan Ruang Samping Rengou.
+
+"Kalau bantuan tidak sepenuhnya murni," katanya, "apakah tetap boleh diterima?"
+
+Aku hampir menjawab tidak tahu.
+
+Kali ini, tidak cukup.
+
+"Kalau seseorang memberi payung di halte karena khawatir dan juga karena ingin tahu apakah payung itu dipakai, payungnya tetap bisa menahan hujan."
+
+Chitanda menatapku.
+
+"Itu contoh yang tidak adil," katanya pelan.
+
+"Ya."
+
+"Tapi aku mengerti."
+
+Aku memasukkan tangan ke saku. "Kau tidak harus memutuskan apakah Irisu-senpai baik atau buruk untuk memutuskan apa yang akan kau lakukan."
+
+"Kau bisa?"
+
+"Tidak."
+
+Chitanda tampak sedikit terkejut.
+
+"Aku tidak memutuskan tentang dia," kataku. "Aku hanya memutuskan apa yang kulakukan setelah mendengarnya."
+
+Itu mungkin terdengar lebih bagus daripada kenyataannya. Waktu itu, aku marah. Aku merasa dipakai. Aku juga merasa malu karena sebagian diriku senang saat dipuji. Jika ada hal yang lebih merepotkan daripada dimanfaatkan orang lain, itu adalah menyadari bahwa kita menyediakan pegangan yang cukup baik bagi orang yang ingin memanfaatkan kita.
+
+Chitanda melihat pintu ruang pertemuan.
+
+"Kalau aku masuk sekarang, semua orang akan melihatku."
+
+"Mungkin."
+
+"Kalau aku tidak masuk, aku akan merasa melarikan diri."
+
+"Mungkin."
+
+"Kau tidak akan memberi jawaban lain?"
+
+"Aku bisa, tapi jawaban itu akan menjadi milikku."
+
+Chitanda diam.
+
+Dari ruang pertemuan, terdengar suara seseorang memberi salam pembuka. Acara dimulai. Tidak ada yang datang mencari Chitanda. Tidak ada staf yang meminta kartu. Tidak ada Irisu yang muncul kembali untuk menuntunnya masuk.
+
+Kursi tanpa nama di dalam ruangan mungkin tetap kosong.
+
+Atau mungkin seseorang memindahkannya. Kami tidak tahu.
+
+Chitanda melipat kartu itu sekali.
+
+Gerakannya hati-hati, tetapi tegas. Kertas tebal itu memberi perlawanan kecil sebelum akhirnya mengikuti garis lipatan.
+
+"Aku ingin menunggu sampai selesai," katanya.
+
+Ibara dan Satoshi menoleh dari ujung lorong. Mereka tidak bertanya.
+
+"Di sini?" tanyaku.
+
+Chitanda menggeleng. "Di luar. Kalau aku tetap di lorong, aku hanya akan mendengar separuh-separuh."
+
+"Itu mungkin lebih melelahkan."
+
+"Ya."
+
+Ia memasukkan kartu ke tas.
+
+"Tapi aku tidak ingin pulang."
+
+Itu bukan jawaban final. Namun hari-hari belakangan ini membuatku mulai berpikir bahwa jawaban final mungkin terlalu sering diminta dari orang yang bahkan belum selesai berdiri.
+
+Kami keluar dari gedung samping.
+
+Di luar, langit mendung tanpa hujan. Jalan kecil di depan Rengou tampak bersih. Tidak ada payung di bangku mana pun. Tidak ada slip kosong. Tidak ada partitur.
+
+Hanya waktu yang perlu dilewati.
+
+### 15 - Nama yang Boleh Tidak Ditulis
+
+Menunggu adalah kegiatan yang tidak produktif.
+
+Karena itu, manusia menciptakan banyak cara untuk membuatnya tampak seperti kegiatan lain. Membaca. Berjalan. Membeli minuman dari mesin otomatis. Menghitung mobil yang lewat. Satoshi memilih membaca papan informasi Rengou dari ujung ke ujung. Ibara membeli teh kaleng lalu tidak langsung meminumnya. Chitanda berdiri di dekat pagar rendah, melihat daun-daun kecil yang bergerak oleh angin. Aku duduk di bangku batu dan berusaha tidak terlihat seperti orang yang sedang menunggu sesuatu.
+
+Pukul empat lewat sepuluh, orang-orang mulai keluar dari ruang samping.
+
+Mereka tidak banyak. Beberapa pria dewasa, dua perempuan yang membawa map, seorang guru yang pernah kulihat di sekolah, dan satu orang staf Rengou. Mereka berbicara pelan. Tidak ada yang tampak mencari Chitanda. Itu membuatku sedikit lega, meski aku tidak punya hak untuk lega.
+
+Irisu keluar di antara mereka.
+
+Ia berbicara dengan seorang pria berjas, mengangguk sekali, lalu berjalan ke arah gedung utama. Dari tempat kami menunggu, ia terlihat sebentar saja. Ia mungkin melihat kami. Mungkin tidak. Jika melihat pun, ia tidak menghampiri.
+
+Kemunculan yang singkat.
+
+Ketiadaan yang lebih panjang.
+
+Chitanda mengikuti Irisu dengan pandangan sampai sosoknya hilang di balik pintu utama.
+
+"Aku akan masuk," katanya.
+
+Tidak ada yang menahan.
+
+Ruang pertemuan setelah acara berbeda dari ruang sebelum acara. Kursi-kursi tidak lagi sejajar sempurna. Ada gelas kertas di meja samping. Satu map tertinggal, lalu segera diambil staf yang masuk dari pintu lain. Udara di dalamnya sedikit hangat karena dipakai banyak orang.
+
+Kursi tanpa nama masih ada.
+
+Kartu putih kecilnya tetap kosong.
+
+Tidak ada orang yang duduk di sana.
+
+Chitanda berdiri di depannya.
+
+Aku berhenti di dekat pintu. Satoshi dan Ibara tidak masuk jauh. Kami semua tampaknya memahami bahwa ruang di sekitar kursi itu bukan untuk dipenuhi sekaligus.
+
+"Jadi kursinya benar-benar tidak dipindahkan," kata Chitanda.
+
+"Ya."
+
+"Tidak ada yang duduk."
+
+"Sepertinya begitu."
+
+Ia menyentuh sandaran kursi dengan ujung jari.
+
+"Kalau aku datang sejak awal, mungkin aku akan duduk di sini."
+
+"Mungkin."
+
+"Kalau aku pulang, kursi ini juga akan tetap kosong."
+
+"Ya."
+
+Chitanda tersenyum tipis. "Kursi yang aneh."
+
+"Kursi biasanya tidak punya niat."
+
+"Tapi orang yang meletakkannya punya."
+
+Itu benar.
+
+Ia menarik kursi itu sedikit, tidak cukup untuk duduk, hanya cukup untuk membuat posisinya tidak lagi sempurna. Suaranya kecil di karpet.
+
+"Aku tidak datang sebagai kewajiban," katanya.
+
+Aku tidak menjawab.
+
+"Tapi aku juga tidak pulang."
+
+Ia menatap kartu nama kosong.
+
+"Aku belum tahu apakah ini pilihan yang baik."
+
+"Tidak semua pilihan langsung tahu dirinya baik."
+
+Kalimat itu keluar begitu saja. Setelah mengatakannya, aku merasa kalimat itu terdengar seperti sesuatu yang terlalu dewasa untukku. Aku mempertimbangkan untuk menariknya kembali, tetapi tidak ada prosedur pengembalian untuk ucapan semacam itu.
+
+Chitanda tidak tampak keberatan.
+
+"Partitur cadangan," katanya.
+
+Aku menatapnya.
+
+"Waktu itu, aku menyiapkan jalan agar orang lain tidak jatuh jika aku tidak bisa berdiri di tempatku. Kartu ini..." Ia menyentuh kartu kosong. "Kartu ini menyiapkan tempat agar aku tidak harus berdiri di sana sejak awal."
+
+Aku melihat kursi itu.
+
+Kebalikan dari partitur cadangan.
+
+Partitur menulis nama orang lain agar Chitanda boleh gagal tanpa merusak paduan suara. Kartu ini menghapus nama Chitanda agar ia boleh datang tanpa membawa seluruh rumahnya. Yang satu penuh catatan pensil. Yang satu kosong. Keduanya bekerja dengan cara yang tidak langsung.
+
+Aku tidak tahu apakah Irisu memikirkan hal yang sama. Mungkin ia hanya ingin melihat bagaimana Chitanda akan bergerak. Mungkin ia benar-benar memberi jalan keluar. Mungkin dua hal itu tidak perlu dipisahkan.
+
+Di sinilah bagian yang tidak nyaman: sesuatu bisa berguna meski tidak murni.
+
+"Oreki-san," kata Chitanda.
+
+"Apa?"
+
+"Aku masih belum tahu apa yang ingin kulakukan nanti."
+
+"Ya."
+
+"Tapi hari ini, aku tahu bahwa aku tidak ingin namaku ditulis di kursi itu sebelum aku sendiri tahu mengapa aku duduk di sana."
+
+Ia mengatakannya tanpa menangis. Tanpa senyum besar. Tanpa suara yang bergetar. Hanya sebuah kalimat yang diletakkan di ruangan setelah acara selesai.
+
+Itu cukup.
+
+Satoshi di belakang kami bergerak sedikit. Mungkin ia ingin mengatakan sesuatu. Ibara menyikutnya pelan sebelum ia sempat. Tindakan itu sangat tepat sehingga aku mempertimbangkan untuk memasukkannya ke daftar layanan publik.
+
+Chitanda mendorong kursi kembali ke tempatnya.
+
+Kali ini tidak persis seperti semula. Sedikit miring. Tidak cukup untuk disebut berantakan. Cukup untuk menunjukkan bahwa seseorang pernah menyentuhnya.
+
+Kami keluar dari ruang pertemuan.
+
+Di luar gedung, langit mulai cerah di satu sisi. Bukan cerah sepenuhnya. Hanya ada celah tipis di antara awan, dan cahaya sore masuk lewat sana. Jalan kecil menuju halte terlihat dari gerbang Rengou. Jika terus berjalan, kami mungkin akan sampai ke Halte Barat. Jika berbelok, kami bisa kembali ke jalan besar.
+
+"Pulang lewat mana?" tanya Satoshi.
+
+"Jalan besar," kata Ibara. "Hari ini cukup."
+
+Tidak ada yang membantah.
+
+Chitanda berjalan di sampingku. Tangannya tidak lagi memegang kartu. Kartu itu sudah disimpan di tas. Mungkin suatu hari ia akan membukanya lagi. Mungkin tidak. Kertas tebal bisa bertahan lama, tetapi tidak semua yang bertahan harus terus dibaca.
+
+"Oreki-san."
+
+"Ya."
+
+Ia berhenti sebentar di depan gerbang, melihat kembali ke gedung samping.
+
+Aku menunggu.
+
+Dulu, pada saat seperti ini, aku hampir pasti akan mendengar kalimat itu.
+
+Aku penasaran.
+
+Namun Chitanda tidak mengatakannya.
+
+Ia hanya membungkuk kecil, seolah kepada ruangan yang sudah tidak melihatnya.
+
+"Ayo pulang."
+
+"Ya."
+
+Kami berjalan ke jalan besar.
+
+Di belakang kami, ruang samping Rengou tetap berdiri dengan jendela-jendela rapi. Di dalamnya, mungkin masih ada kursi tanpa nama. Atau mungkin staf sudah membereskannya. Aku tidak tahu.
+
+Untuk pertama kalinya hari itu, ketidaktahuan itu tidak terasa seperti sesuatu yang harus segera diperbaiki.
+
+Hal yang tidak ditulis tidak selalu kosong.
+
+Kadang, ia hanya menunggu sampai seseorang cukup siap untuk menulis namanya sendiri.
+

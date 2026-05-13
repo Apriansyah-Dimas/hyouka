@@ -1,0 +1,1762 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+        />
+        <title>Novel Reader</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Playfair+Display:ital,wght@0,700;1,700&family=Nunito:wght@400;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            :root {
+                --bg: #fdf6ee;
+                --surface: #fff9f2;
+                --card: #fffcf7;
+                --ink: #2d1f14;
+                --ink2: #5a3e30;
+                --ink3: #9c7b68;
+                --accent: #c9622f;
+                --accent2: #e8a87c;
+                --accentbg: #fdeee4;
+                --border: #e8d8c8;
+                --shadow: rgba(100, 60, 30, 0.12);
+                --font-body: "Lora", Georgia, serif;
+                --font-ui: "Nunito", sans-serif;
+                --font-title: "Playfair Display", serif;
+                --size-body: 17px;
+                --line: 1.9;
+            }
+            .dark {
+                --bg: #1a1108;
+                --surface: #221608;
+                --card: #2a1d0e;
+                --ink: #f0e0cc;
+                --ink2: #c8a882;
+                --ink3: #7a6048;
+                --accent: #e07a45;
+                --accent2: #c05a25;
+                --accentbg: #2e1a08;
+                --border: #3a2810;
+                --shadow: rgba(0, 0, 0, 0.4);
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+                -webkit-tap-highlight-color: transparent;
+            }
+            html {
+                scroll-behavior: smooth;
+            }
+            body {
+                background: var(--bg);
+                color: var(--ink);
+                font-family: var(--font-ui);
+                min-height: 100vh;
+                transition:
+                    background 0.4s,
+                    color 0.4s;
+                overflow-x: hidden;
+            }
+
+            /* SVG ICONS */
+            .ico {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+            }
+            .ico svg {
+                display: block;
+            }
+
+            /* LOADING */
+            #loading {
+                position: fixed;
+                inset: 0;
+                background: var(--bg);
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                gap: 16px;
+                z-index: 999;
+                transition: opacity 0.5s;
+            }
+            #loading .load-icon {
+                animation: bounce 1.2s ease-in-out infinite;
+                color: var(--accent);
+            }
+            #loading p {
+                font-family: var(--font-ui);
+                color: var(--ink2);
+                font-size: 15px;
+            }
+            @keyframes bounce {
+                0%,
+                100% {
+                    transform: translateY(0);
+                }
+                50% {
+                    transform: translateY(-10px);
+                }
+            }
+
+            /* TOPBAR */
+            #topbar {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                background: var(--surface);
+                border-bottom: 1.5px solid var(--border);
+                padding: 11px 16px;
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                box-shadow: 0 2px 12px var(--shadow);
+                transition:
+                    background 0.4s,
+                    border-color 0.4s;
+            }
+            .tw {
+                flex: 1;
+                min-width: 0;
+            }
+            .ttl {
+                font-family: var(--font-title);
+                font-size: 15px;
+                font-weight: 700;
+                color: var(--ink);
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+            .tsub {
+                font-size: 11px;
+                color: var(--ink3);
+                margin-top: 1px;
+                font-family: var(--font-ui);
+            }
+            .icon-btn {
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                border: none;
+                background: var(--accentbg);
+                color: var(--accent);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                cursor: pointer;
+                flex-shrink: 0;
+                transition:
+                    background 0.2s,
+                    transform 0.1s;
+            }
+            .icon-btn:active {
+                transform: scale(0.9);
+            }
+            .icon-btn svg {
+                stroke: var(--accent);
+            }
+
+            /* PROGRESS */
+            #pbar {
+                height: 3px;
+                background: var(--border);
+                position: sticky;
+                top: 63px;
+                z-index: 99;
+            }
+            #pfill {
+                height: 100%;
+                background: linear-gradient(
+                    90deg,
+                    var(--accent),
+                    var(--accent2)
+                );
+                width: 0%;
+                transition: width 0.3s;
+                border-radius: 0 2px 2px 0;
+            }
+
+            /* DRAWER */
+            #doverlay {
+                position: fixed;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.45);
+                z-index: 200;
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.3s;
+            }
+            #doverlay.open {
+                opacity: 1;
+                pointer-events: all;
+            }
+            #drawer {
+                position: fixed;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                width: min(80vw, 300px);
+                background: var(--card);
+                z-index: 201;
+                transform: translateX(-100%);
+                transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+                display: flex;
+                flex-direction: column;
+                border-right: 1.5px solid var(--border);
+                box-shadow: 4px 0 24px var(--shadow);
+            }
+            #drawer.open {
+                transform: translateX(0);
+            }
+            #dhead {
+                padding: 22px 20px 14px;
+                border-bottom: 1.5px solid var(--border);
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+            }
+            .dht {
+                font-family: var(--font-title);
+                font-size: 19px;
+                font-weight: 700;
+                color: var(--ink);
+                line-height: 1.2;
+                flex: 1;
+                min-width: 0;
+                padding-right: 8px;
+            }
+            .dhs {
+                font-size: 12px;
+                color: var(--ink3);
+                margin-top: 4px;
+            }
+            #chaplist {
+                overflow-y: auto;
+                flex: 1;
+                padding: 8px 0 24px;
+                -webkit-overflow-scrolling: touch;
+            }
+            .ci {
+                padding: 13px 20px;
+                cursor: pointer;
+                display: block;
+                transition: background 0.15s;
+                border-left: 3px solid transparent;
+            }
+            .ci:active {
+                background: var(--accentbg);
+            }
+            .ci.active {
+                background: var(--accentbg);
+                border-left-color: var(--accent);
+            }
+            .cn {
+                display: block;
+                font-size: 10px;
+                font-weight: 700;
+                color: var(--accent);
+                min-width: 0;
+                margin: 0 0 4px;
+                font-family: var(--font-ui);
+                letter-spacing: 0.08em;
+            }
+            .cname {
+                display: block;
+                font-size: 14px;
+                color: var(--ink2);
+                line-height: 1.4;
+                font-family: var(--font-ui);
+            }
+            .ci.active .cname {
+                color: var(--ink);
+                font-weight: 600;
+            }
+
+            /* READER */
+            #reader {
+                padding: 0 0 100px;
+                max-width: 680px;
+                margin: 0 auto;
+            }
+
+            /* COVER */
+            #cover {
+                padding: 48px 28px 36px;
+                text-align: center;
+                animation: fadeUp 0.6s ease both;
+            }
+            .cover-icon {
+                margin-bottom: 20px;
+                color: var(--accent);
+            }
+            .ctitle {
+                font-family: var(--font-title);
+                font-size: 28px;
+                font-weight: 700;
+                font-style: italic;
+                color: var(--ink);
+                line-height: 1.25;
+                margin-bottom: 10px;
+            }
+            .cauthor {
+                font-size: 13px;
+                color: var(--ink3);
+                margin-bottom: 8px;
+                font-family: var(--font-ui);
+                letter-spacing: 0.04em;
+            }
+            .cdiv {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                justify-content: center;
+                margin: 24px 0 28px;
+            }
+            .cdiv::before,
+            .cdiv::after {
+                content: "";
+                height: 1px;
+                width: 60px;
+                background: var(--border);
+            }
+            .cdiv-dot {
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--accent2);
+            }
+            .sbtn {
+                display: inline-flex;
+                align-items: center;
+                gap: 10px;
+                background: var(--accent);
+                color: white;
+                border: none;
+                border-radius: 50px;
+                padding: 14px 32px;
+                font-size: 15px;
+                font-weight: 700;
+                font-family: var(--font-ui);
+                cursor: pointer;
+                box-shadow: 0 4px 18px rgba(180, 80, 30, 0.35);
+                transition:
+                    transform 0.15s,
+                    box-shadow 0.15s;
+            }
+            .sbtn svg {
+                stroke: white;
+            }
+            .sbtn:active {
+                transform: scale(0.97);
+                box-shadow: 0 2px 8px rgba(180, 80, 30, 0.2);
+            }
+
+            /* CHAPTER SECTION */
+            .csec {
+                animation: fadeUp 0.5s ease both;
+                padding: 28px 22px 0;
+            }
+            .chdr {
+                text-align: center;
+                padding: 20px 0 18px;
+            }
+            .cbadge {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                background: var(--accentbg);
+                color: var(--accent);
+                font-size: 10px;
+                font-weight: 700;
+                letter-spacing: 0.14em;
+                padding: 5px 14px;
+                border-radius: 20px;
+                font-family: var(--font-ui);
+                margin-bottom: 14px;
+                border: 1px solid var(--border);
+            }
+            .cbadge svg {
+                stroke: var(--accent);
+            }
+            .ctit {
+                font-family: var(--font-title);
+                font-size: 24px;
+                font-weight: 700;
+                font-style: italic;
+                color: var(--ink);
+                line-height: 1.28;
+                margin-bottom: 6px;
+            }
+            .csub {
+                font-size: 12px;
+                font-weight: 700;
+                letter-spacing: 0.08em;
+                color: var(--ink3);
+                font-family: var(--font-ui);
+                margin-bottom: 8px;
+            }
+            .cmeta {
+                font-size: 12px;
+                color: var(--ink3);
+                font-family: var(--font-ui);
+            }
+            .corn {
+                display: flex;
+                align-items: center;
+                gap: 8px;
+                justify-content: center;
+                margin: 18px 0 26px;
+            }
+            .ol {
+                height: 1px;
+                flex: 1;
+                max-width: 64px;
+                background: linear-gradient(90deg, transparent, var(--border));
+            }
+            .or {
+                background: linear-gradient(90deg, var(--border), transparent);
+            }
+            .corn-sym {
+                display: flex;
+                gap: 5px;
+            }
+            .corn-sym span {
+                display: inline-block;
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--accent2);
+            }
+            .corn-sym span:nth-child(2) {
+                background: var(--accent);
+                transform: scale(1.3);
+            }
+
+            /* NOVEL TEXT — justified, hyphenated, like a printed book */
+            .nt-body {
+                font-family: var(--font-body);
+                font-size: var(--size-body);
+                line-height: var(--line);
+                color: var(--ink);
+                word-break: break-word;
+                text-align: justify;
+                -webkit-hyphens: auto;
+                hyphens: auto;
+                hanging-punctuation: first last;
+            }
+            .nt-body p {
+                margin-bottom: 1.25em;
+                text-indent: 1.8em;
+            }
+            .nt-body p:first-child {
+                text-indent: 0;
+            }
+            .nt-body blockquote {
+                border-left: 3px solid var(--accent2);
+                padding: 12px 16px;
+                margin: 1.5em 0;
+                background: var(--accentbg);
+                border-radius: 0 12px 12px 0;
+                font-style: italic;
+                color: var(--ink2);
+                text-align: left;
+                hyphens: none;
+            }
+            .nt-body hr {
+                border: none;
+                text-align: center;
+                margin: 2em 0;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+            }
+            .nt-body hr::before,
+            .nt-body hr::after {
+                content: "";
+                flex: 1;
+                height: 1px;
+                background: var(--border);
+            }
+            .nt-body hr::after {
+                content: "";
+                background: var(--border);
+            }
+            .nt-body h1,
+            .nt-body h2,
+            .nt-body h3 {
+                font-family: var(--font-title);
+                color: var(--ink);
+                text-align: left;
+                text-indent: 0 !important;
+                hyphens: none;
+                margin: 1.6em 0 0.6em;
+            }
+
+            /* HR ornament override — use a custom element instead */
+            .nt-body .scene-break {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                margin: 2em 0;
+            }
+            .nt-body .scene-break::before,
+            .nt-body .scene-break::after {
+                content: "";
+                display: block;
+                height: 1px;
+                width: 48px;
+                background: var(--border);
+            }
+            .nt-body .scene-break span {
+                display: flex;
+                gap: 5px;
+                align-items: center;
+            }
+            .nt-body .scene-break span i {
+                display: inline-block;
+                width: 4px;
+                height: 4px;
+                border-radius: 50%;
+                background: var(--accent2);
+            }
+            .nt-body .scene-break span i:nth-child(2) {
+                background: var(--accent);
+            }
+
+            /* CHAPTER END */
+            .cend {
+                text-align: center;
+                padding: 36px 0 12px;
+            }
+            .eorn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 8px;
+                margin-bottom: 24px;
+                color: var(--accent2);
+            }
+            .eorn::before,
+            .eorn::after {
+                content: "";
+                display: block;
+                height: 1px;
+                width: 40px;
+                background: var(--border);
+            }
+            .eorn-dots {
+                display: flex;
+                gap: 5px;
+            }
+            .eorn-dots span {
+                display: inline-block;
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--accent2);
+            }
+            .eorn-dots span:nth-child(2) {
+                background: var(--accent);
+            }
+            .cnav {
+                display: flex;
+                gap: 12px;
+                justify-content: center;
+                flex-wrap: wrap;
+                padding: 0 0 8px;
+            }
+            .nbtn {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                padding: 13px 22px;
+                border-radius: 50px;
+                font-size: 14px;
+                font-weight: 700;
+                font-family: var(--font-ui);
+                cursor: pointer;
+                border: 1.5px solid var(--border);
+                background: var(--card);
+                color: var(--ink2);
+                transition: all 0.2s;
+            }
+            .nbtn svg {
+                stroke: currentColor;
+            }
+            .nbtn.pri {
+                background: var(--accent);
+                color: white;
+                border-color: var(--accent);
+                box-shadow: 0 4px 16px rgba(180, 80, 30, 0.3);
+            }
+            .nbtn.pri svg {
+                stroke: white;
+            }
+            .nbtn:active {
+                transform: scale(0.96);
+            }
+            .finish-msg {
+                font-size: 13px;
+                color: var(--ink3);
+                font-family: var(--font-ui);
+                margin-top: 8px;
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                justify-content: center;
+            }
+            .finish-msg svg {
+                stroke: var(--accent2);
+            }
+
+            /* SEP */
+            .csep {
+                display: flex;
+                align-items: center;
+                gap: 0;
+                margin: 8px 22px;
+            }
+            .csep .sl {
+                flex: 1;
+                height: 1px;
+                background: var(--border);
+            }
+            .csep .sd {
+                width: 5px;
+                height: 5px;
+                border-radius: 50%;
+                background: var(--border);
+                margin: 0 4px;
+            }
+
+            /* SETTINGS SHEET */
+            #soverlay {
+                position: fixed;
+                inset: 0;
+                background: rgba(0, 0, 0, 0.4);
+                z-index: 300;
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.3s;
+            }
+            #soverlay.open {
+                opacity: 1;
+                pointer-events: all;
+            }
+            #ssheet {
+                position: fixed;
+                left: 0;
+                right: 0;
+                bottom: 0;
+                background: var(--card);
+                border-radius: 24px 24px 0 0;
+                z-index: 301;
+                transform: translateY(100%);
+                transition: transform 0.35s cubic-bezier(0.25, 0.8, 0.25, 1);
+                padding-bottom: env(safe-area-inset-bottom);
+                border-top: 1.5px solid var(--border);
+                box-shadow: 0 -8px 32px var(--shadow);
+            }
+            #ssheet.open {
+                transform: translateY(0);
+            }
+            .shandle {
+                width: 40px;
+                height: 4px;
+                border-radius: 2px;
+                background: var(--border);
+                margin: 12px auto 0;
+            }
+            .stitle {
+                text-align: center;
+                font-size: 15px;
+                font-weight: 700;
+                color: var(--ink);
+                padding: 14px 20px 0;
+                font-family: var(--font-ui);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 7px;
+            }
+            .stitle svg {
+                stroke: var(--ink2);
+            }
+            .sbody {
+                padding: 20px 22px 28px;
+                display: flex;
+                flex-direction: column;
+                gap: 20px;
+            }
+            .srow {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .slabel {
+                font-size: 13px;
+                color: var(--ink2);
+                font-family: var(--font-ui);
+                font-weight: 600;
+                display: flex;
+                align-items: center;
+                gap: 7px;
+            }
+            .slabel svg {
+                stroke: var(--ink3);
+            }
+            .stepper {
+                display: flex;
+                align-items: center;
+                background: var(--bg);
+                border-radius: 12px;
+                overflow: hidden;
+                border: 1.5px solid var(--border);
+            }
+            .stepbtn {
+                width: 42px;
+                height: 38px;
+                border: none;
+                background: transparent;
+                color: var(--accent);
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .stepbtn svg {
+                stroke: var(--accent);
+            }
+            .stepval {
+                min-width: 36px;
+                text-align: center;
+                font-size: 14px;
+                font-weight: 700;
+                color: var(--ink);
+                font-family: var(--font-ui);
+            }
+            .ttog,
+            .ftog {
+                display: flex;
+                gap: 8px;
+                flex-wrap: wrap;
+            }
+            .tbtn,
+            .fbtn {
+                padding: 8px 16px;
+                border-radius: 10px;
+                border: 1.5px solid var(--border);
+                font-size: 13px;
+                font-weight: 700;
+                font-family: var(--font-ui);
+                cursor: pointer;
+                background: var(--bg);
+                color: var(--ink2);
+                transition: all 0.2s;
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+            }
+            .fbtn {
+                padding: 8px 13px;
+            }
+            .tbtn svg,
+            .fbtn svg {
+                stroke: currentColor;
+            }
+            .tbtn.active,
+            .fbtn.active {
+                background: var(--accent);
+                color: white;
+                border-color: var(--accent);
+            }
+            .tbtn.active svg,
+            .fbtn.active svg {
+                stroke: white;
+            }
+            .sdivider {
+                height: 1px;
+                background: var(--border);
+            }
+
+            /* BOTTOM NAV */
+            #bnav {
+                position: fixed;
+                bottom: 0;
+                left: 0;
+                right: 0;
+                background: var(--surface);
+                border-top: 1.5px solid var(--border);
+                padding: 8px 16px calc(8px + env(safe-area-inset-bottom));
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                box-shadow: 0 -4px 20px var(--shadow);
+                z-index: 98;
+                transition: background 0.4s;
+            }
+            .bnavbtn {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                gap: 3px;
+                border: none;
+                background: transparent;
+                cursor: pointer;
+                padding: 6px 12px;
+                border-radius: 12px;
+                transition: background 0.15s;
+            }
+            .bnavbtn:active {
+                background: var(--accentbg);
+            }
+            .bnavbtn svg {
+                stroke: var(--ink3);
+                transition: stroke 0.2s;
+            }
+            .bnavbtn:active svg {
+                stroke: var(--accent);
+            }
+            .bnl {
+                font-size: 10px;
+                color: var(--ink3);
+                font-family: var(--font-ui);
+                font-weight: 600;
+                margin-top: 1px;
+            }
+
+            /* EMPTY STATE */
+            #empty {
+                text-align: center;
+                padding: 60px 28px;
+                display: none;
+            }
+            .eico {
+                margin-bottom: 20px;
+                color: var(--ink3);
+                display: flex;
+                justify-content: center;
+            }
+            #empty h2 {
+                font-family: var(--font-title);
+                font-size: 22px;
+                color: var(--ink);
+                margin-bottom: 10px;
+            }
+            #empty p {
+                font-size: 14px;
+                color: var(--ink3);
+                line-height: 1.7;
+            }
+            @keyframes fadeUp {
+                from {
+                    opacity: 0;
+                    transform: translateY(16px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+            ::-webkit-scrollbar {
+                width: 4px;
+            }
+            ::-webkit-scrollbar-thumb {
+                background: var(--border);
+                border-radius: 4px;
+            }
+            ::selection {
+                background: var(--accentbg);
+                color: var(--accent);
+            }
+        </style>
+    </head>
+    <body>
+        <!-- LOADING -->
+        <div id="loading">
+            <div class="load-icon">
+                <svg
+                    width="52"
+                    height="52"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+                    <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+                </svg>
+            </div>
+            <p>Membuka novel...</p>
+        </div>
+
+        <!-- TOPBAR -->
+        <div id="topbar">
+            <button
+                class="icon-btn"
+                onclick="openDrawer()"
+                aria-label="Daftar Bab"
+            >
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <line x1="3" y1="6" x2="21" y2="6" />
+                    <line x1="3" y1="12" x2="21" y2="12" />
+                    <line x1="3" y1="18" x2="21" y2="18" />
+                </svg>
+            </button>
+            <div class="tw">
+                <div class="ttl" id="topbar-title">Novel Reader</div>
+                <div class="tsub" id="topbar-chap">Memuat...</div>
+            </div>
+            <button
+                class="icon-btn"
+                onclick="openSettings()"
+                aria-label="Pengaturan"
+            >
+                <svg
+                    width="20"
+                    height="20"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    />
+                </svg>
+            </button>
+        </div>
+        <div id="pbar"><div id="pfill"></div></div>
+
+        <!-- DRAWER -->
+        <div id="doverlay" onclick="closeDrawer()"></div>
+        <div id="drawer">
+            <div id="dhead">
+                <div>
+                    <div class="dht" id="drawer-title">Novel</div>
+                    <div class="dhs" id="drawer-sub">0 bab</div>
+                </div>
+                <button
+                    class="icon-btn"
+                    onclick="closeDrawer()"
+                    style="background: transparent"
+                >
+                    <svg
+                        width="18"
+                        height="18"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                    >
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+            <div id="chaplist"></div>
+        </div>
+
+        <!-- READER -->
+        <div id="reader"></div>
+
+        <!-- EMPTY STATE -->
+        <div id="empty">
+            <div class="eico">
+                <svg
+                    width="56"
+                    height="56"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="1.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <path
+                        d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                    />
+                    <polyline points="14 2 14 8 20 8" />
+                    <line x1="12" y1="18" x2="12" y2="12" />
+                    <line x1="9" y1="15" x2="15" y2="15" />
+                </svg>
+            </div>
+            <h2>novel.md belum terbaca</h2>
+            <p>
+                Letakkan file <strong>novel.md</strong> di folder yang sama<br />dengan
+                <strong>novel.html</strong>, lalu buka halaman lewat server lokal.
+            </p>
+        </div>
+
+        <!-- BOTTOM NAV -->
+        <div id="bnav">
+            <button class="bnavbtn" onclick="prevChap()">
+                <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <polyline points="15 18 9 12 15 6" />
+                </svg>
+                <span class="bnl">Sebelumnya</span>
+            </button>
+            <button class="bnavbtn" onclick="scrollToTop()">
+                <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <polyline points="17 11 12 6 7 11" />
+                    <polyline points="17 18 12 13 7 18" />
+                </svg>
+                <span class="bnl">Ke Atas</span>
+            </button>
+            <button class="bnavbtn" onclick="nextChap()">
+                <svg
+                    width="22"
+                    height="22"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <polyline points="9 18 15 12 9 6" />
+                </svg>
+                <span class="bnl">Berikutnya</span>
+            </button>
+        </div>
+
+        <!-- SETTINGS SHEET -->
+        <div id="soverlay" onclick="closeSettings()"></div>
+        <div id="ssheet">
+            <div class="shandle"></div>
+            <div class="stitle">
+                <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"
+                    />
+                </svg>
+                Pengaturan Baca
+            </div>
+            <div class="sbody">
+                <div class="srow">
+                    <span class="slabel">
+                        <svg
+                            width="15"
+                            height="15"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                        >
+                            <polyline points="4 7 4 4 20 4 20 7" />
+                            <line x1="9" y1="20" x2="15" y2="20" />
+                            <line x1="12" y1="4" x2="12" y2="20" />
+                        </svg>
+                        Ukuran Font
+                    </span>
+                    <div class="stepper">
+                        <button class="stepbtn" onclick="changeFontSize(-1)">
+                            <svg
+                                width="16"
+                                height="16"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                            >
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                        <span class="stepval" id="fsval">17</span>
+                        <button class="stepbtn" onclick="changeFontSize(1)">
+                            <svg
+                                width="16"
+                                height="16"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke-width="2.5"
+                                stroke-linecap="round"
+                            >
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sdivider"></div>
+
+                <div>
+                    <div class="slabel" style="margin-bottom: 12px">
+                        <svg
+                            width="15"
+                            height="15"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                        >
+                            <path d="M4 7V4h16v3" />
+                            <path d="M9 20h6" />
+                            <path d="M12 4v16" />
+                        </svg>
+                        Gaya Font
+                    </div>
+                    <div class="ftog">
+                        <button
+                            class="fbtn active"
+                            onclick="setFont(this, 'Lora,Georgia,serif')"
+                        >
+                            Lora
+                        </button>
+                        <button
+                            class="fbtn"
+                            onclick="setFont(this, 'EB Garamond,Georgia,serif')"
+                        >
+                            Garamond
+                        </button>
+                        <button
+                            class="fbtn"
+                            onclick="setFont(this, 'Nunito,sans-serif')"
+                        >
+                            Nunito
+                        </button>
+                    </div>
+                </div>
+
+                <div class="sdivider"></div>
+
+                <div>
+                    <div class="slabel" style="margin-bottom: 12px">
+                        <svg
+                            width="15"
+                            height="15"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                        >
+                            <circle cx="12" cy="12" r="5" />
+                            <line x1="12" y1="1" x2="12" y2="3" />
+                            <line x1="12" y1="21" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="3" y2="12" />
+                            <line x1="21" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                        </svg>
+                        Tema
+                    </div>
+                    <div class="ttog">
+                        <button
+                            class="tbtn active"
+                            onclick="setTheme('light', this)"
+                        >
+                            Terang
+                        </button>
+                        <button class="tbtn" onclick="setTheme('sepia', this)">
+                            Sepia
+                        </button>
+                        <button class="tbtn" onclick="setTheme('dark', this)">
+                            Gelap
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script>
+            let chapters = [],
+                novelTitle = "Novel",
+                novelAuthor = "",
+                curChap = 0,
+                fontSize = 17;
+
+            function esc(s) {
+                return String(s)
+                    .replace(/&/g, "&amp;")
+                    .replace(/</g, "&lt;")
+                    .replace(/>/g, "&gt;")
+                    .replace(/"/g, "&quot;");
+            }
+
+            function inline(t) {
+                return t
+                    .replace(
+                        /\*\*\*(.+?)\*\*\*/g,
+                        "<strong><em>$1</em></strong>",
+                    )
+                    .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
+                    .replace(/\*(.+?)\*/g, "<em>$1</em>")
+                    .replace(/_(.+?)_/g, "<em>$1</em>")
+                    .replace(/`(.+?)`/g, "<code>$1</code>");
+            }
+
+            function md2html(text) {
+                const lines = text.split("\n");
+                let html = "",
+                    inP = false,
+                    inBQ = false;
+                for (const line of lines) {
+                    if (line.startsWith("> ")) {
+                        if (inP) {
+                            html += "</p>";
+                            inP = false;
+                        }
+                        if (!inBQ) {
+                            html += "<blockquote>";
+                            inBQ = true;
+                        }
+                        html += inline(line.slice(2)) + " ";
+                        continue;
+                    } else if (inBQ) {
+                        html += "</blockquote>";
+                        inBQ = false;
+                    }
+                    if (/^[-*_]{3,}$/.test(line.trim())) {
+                        if (inP) {
+                            html += "</p>";
+                            inP = false;
+                        }
+                        html += `<div class="scene-break"><span><i></i><i></i><i></i></span></div>`;
+                        continue;
+                    }
+                    const hm = line.match(/^(#{1,3})\s+(.+)/);
+                    if (hm) {
+                        if (inP) {
+                            html += "</p>";
+                            inP = false;
+                        }
+                        html += `<h${hm[1].length}>${inline(hm[2])}</h${hm[1].length}>`;
+                        continue;
+                    }
+                    if (line.trim() === "") {
+                        if (inP) {
+                            html += "</p>";
+                            inP = false;
+                        }
+                        continue;
+                    }
+                    if (!inP) {
+                        html += "<p>";
+                        inP = true;
+                    } else html += " ";
+                    html += inline(line);
+                }
+                if (inP) html += "</p>";
+                if (inBQ) html += "</blockquote>";
+                return html;
+            }
+
+            function readHeading(line) {
+                const match = line.match(/^(#{1,6})\s+(.+?)\s*#*\s*$/);
+                if (!match) return null;
+                return { level: match[1].length, text: match[2].trim() };
+            }
+
+            function splitSectionTitle(text) {
+                const match = text.match(
+                    /^\s*((?:cerita|bagian|part|volume)\s+[\wIVXLCDM]+|\d+)\s*[-:]\s*(.+)$/i,
+                );
+                if (!match) return { label: "", title: text.trim() };
+                return {
+                    label: match[1].trim(),
+                    title: match[2].trim(),
+                };
+            }
+
+            function splitChapterTitle(text, fallbackNumber) {
+                const match = text.match(
+                    /^\s*(\d+|[IVXLCDM]+)\s*(?:[-:.]|\))\s*(.+)$/i,
+                );
+                if (!match) {
+                    return {
+                        number: String(fallbackNumber),
+                        title: text.trim() || `Bab ${fallbackNumber}`,
+                    };
+                }
+                return {
+                    number: match[1].trim(),
+                    title: match[2].trim(),
+                };
+            }
+
+            function trimBlankEdges(lines) {
+                let start = 0;
+                let end = lines.length;
+                while (start < end && lines[start].trim() === "") start++;
+                while (end > start && lines[end - 1].trim() === "") end--;
+                return lines.slice(start, end);
+            }
+
+            function parseNovel(md) {
+                md = md.replace(/\r\n/g, "\n").replace(/\r/g, "\n");
+                const lines = md.split("\n");
+                chapters = [];
+                novelTitle = "Novel";
+                novelAuthor = "";
+
+                let sectionLabel = "";
+                let sectionTitle = "";
+                let chapterTitle = "";
+                let chapterNumber = "";
+                let chapterLines = [];
+
+                function pushChapter() {
+                    const body = trimBlankEdges(chapterLines);
+                    if (!chapterTitle && !body.some((line) => line.trim())) {
+                        chapterLines = [];
+                        return;
+                    }
+
+                    const fallbackNumber = chapters.length + 1;
+                    chapters.push({
+                        title: chapterTitle || `Bab ${fallbackNumber}`,
+                        number: chapterNumber || String(fallbackNumber),
+                        subtitle: sectionTitle,
+                        subtitleLabel: sectionLabel,
+                        lines: body,
+                    });
+
+                    chapterTitle = "";
+                    chapterNumber = "";
+                    chapterLines = [];
+                }
+
+                for (const line of lines) {
+                    const heading = readHeading(line);
+
+                    if (heading) {
+                        if (heading.level === 1) {
+                            if (novelTitle === "Novel" && !chapters.length) {
+                                novelTitle = heading.text;
+                            } else {
+                                pushChapter();
+                                const section = splitSectionTitle(heading.text);
+                                sectionLabel = section.label;
+                                sectionTitle = section.title;
+                            }
+                            continue;
+                        }
+
+                        if (heading.level === 2) {
+                            pushChapter();
+                            const section = splitSectionTitle(heading.text);
+                            sectionLabel = section.label;
+                            sectionTitle = section.title;
+                            continue;
+                        }
+
+                        if (heading.level === 3) {
+                            pushChapter();
+                            const chapter = splitChapterTitle(
+                                heading.text,
+                                chapters.length + 1,
+                            );
+                            chapterNumber = chapter.number;
+                            chapterTitle = chapter.title;
+                            continue;
+                        }
+                    }
+
+                    const author = line.match(
+                        /[Pp]enulis[:\s]+(.+)|[Aa]uthor[:\s]+(.+)|^[Bb]y\s+(.+)/,
+                    );
+                    if (!chapterTitle && !sectionTitle && author) {
+                        novelAuthor = (
+                            author[1] ||
+                            author[2] ||
+                            author[3]
+                        ).trim();
+                        continue;
+                    }
+                    if (!chapterTitle && !sectionTitle && !novelAuthor && line.startsWith("> ")) {
+                        novelAuthor = line.slice(2).trim();
+                        continue;
+                    }
+
+                    if (!chapterTitle && line.trim()) {
+                        const fallbackNumber = chapters.length + 1;
+                        chapterTitle = sectionTitle ? "Pembuka" : `Bab ${fallbackNumber}`;
+                        chapterNumber = String(fallbackNumber);
+                    }
+                    chapterLines.push(line);
+                }
+
+                pushChapter();
+
+                if (!chapters.length) {
+                    chapters.push({
+                        title: novelTitle,
+                        number: "1",
+                        subtitle: "",
+                        subtitleLabel: "",
+                        lines: trimBlankEdges(lines),
+                    });
+                }
+            }
+
+            function chapterLabel(ch, idx) {
+                const label = `Bab ${ch.number || idx + 1}`;
+                return label;
+            }
+
+            function storyCount() {
+                return new Set(
+                    chapters
+                        .map((ch) => ch.subtitle || ch.subtitleLabel)
+                        .filter(Boolean),
+                ).size;
+            }
+
+            function bookMeta() {
+                const stories = storyCount();
+                return stories
+                    ? `${stories} cerita - ${chapters.length} bab`
+                    : `${chapters.length} bab`;
+            }
+
+            const BOOK_SVG = `<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`;
+            const ARROW_R = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>`;
+            const ARROW_L = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>`;
+            const CHECK_SVG = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`;
+
+            function render() {
+                const r = document.getElementById("reader");
+                r.innerHTML = "";
+
+                const cov = document.createElement("div");
+                cov.id = "cover";
+                cov.innerHTML = `
+    <div class="cover-icon" style="color:var(--accent);display:flex;justify-content:center">${BOOK_SVG}</div>
+    <div class="ctitle">${esc(novelTitle)}</div>
+    ${novelAuthor ? `<div class="cauthor">${esc(novelAuthor)}</div>` : ""}
+    <div class="cauthor">${esc(bookMeta())}</div>
+    <div class="cdiv"><div class="cdiv-dot"></div></div>
+    <button class="sbtn" onclick="goToChap(0)">
+      ${ARROW_R}
+      Mulai Membaca
+    </button>
+  `;
+                r.appendChild(cov);
+
+                chapters.forEach((ch, idx) => {
+                    if (idx > 0) {
+                        const sep = document.createElement("div");
+                        sep.className = "csep";
+                        sep.innerHTML =
+                            '<div class="sl"></div><div class="sd"></div><div class="sd"></div><div class="sd"></div><div class="sl"></div>';
+                        r.appendChild(sep);
+                    }
+                    const sec = document.createElement("div");
+                    sec.className = "csec";
+                    sec.id = `c${idx}`;
+                    sec.style.animationDelay = `${idx * 0.04}s`;
+                    const num = chapterLabel(ch, idx);
+                    const context = ch.subtitleLabel
+                        ? `${esc(ch.subtitleLabel)} - ${esc(num)}`
+                        : esc(num);
+                    const subtitle = ch.subtitle
+                        ? `<div class="csub">${esc(ch.subtitle)}</div>`
+                        : "";
+                    const prevBtn =
+                        idx > 0
+                            ? `<button class="nbtn" onclick="goToChap(${idx - 1})">${ARROW_L} Bab Sebelumnya</button>`
+                            : "";
+                    const nextBtn =
+                        idx < chapters.length - 1
+                            ? `<button class="nbtn pri" onclick="goToChap(${idx + 1})">Bab Berikutnya ${ARROW_R}</button>`
+                            : `<div class="finish-msg">${CHECK_SVG} Selesai dibaca</div>`;
+                    sec.innerHTML = `
+      <div class="chdr">
+        <div class="cbadge">${context}</div>
+        ${subtitle}
+        <div class="ctit">${esc(ch.title)}</div>
+        <div class="cmeta">${esc(chapterLabel(ch, idx))} dari ${chapters.length}</div>
+      </div>
+      <div class="corn">
+        <div class="ol"></div>
+        <div class="corn-sym"><span></span><span></span><span></span></div>
+        <div class="ol or"></div>
+      </div>
+      <div class="nt-body" lang="id">${md2html(ch.lines.join("\n"))}</div>
+      <div class="cend">
+        <div class="eorn"><div class="eorn-dots"><span></span><span></span><span></span></div></div>
+        <div class="cnav">${prevBtn}${nextBtn}</div>
+      </div>
+    `;
+                    r.appendChild(sec);
+                });
+                buildDrawer();
+                updateTop();
+            }
+
+            function buildDrawer() {
+                document.getElementById("drawer-title").textContent =
+                    novelTitle;
+                document.getElementById("drawer-sub").textContent =
+                    bookMeta();
+                const list = document.getElementById("chaplist");
+                list.innerHTML = "";
+                chapters.forEach((ch, idx) => {
+                    const item = document.createElement("div");
+                    item.className = "ci" + (idx === curChap ? " active" : "");
+                    item.id = `di${idx}`;
+                    const context = [
+                        ch.subtitleLabel || ch.subtitle,
+                        chapterLabel(ch, idx),
+                    ]
+                        .filter(Boolean)
+                        .join(" - ");
+                    item.innerHTML = `<span class="cn">${esc(context)}</span><span class="cname">${esc(ch.title)}</span>`;
+                    item.onclick = () => {
+                        goToChap(idx);
+                        closeDrawer();
+                    };
+                    list.appendChild(item);
+                });
+                document.getElementById("topbar-title").textContent =
+                    novelTitle;
+            }
+
+            function updateTop() {
+                const el = document.getElementById("topbar-chap");
+                const ch = chapters[curChap];
+                if (ch) {
+                    const context = [
+                        ch.subtitleLabel || ch.subtitle,
+                        `${chapterLabel(ch, curChap)} dari ${chapters.length}`,
+                    ]
+                        .filter(Boolean)
+                        .join(" - ");
+                    el.textContent = context;
+                }
+            }
+
+            function goToChap(idx) {
+                curChap = idx;
+                const el = document.getElementById(`c${idx}`);
+                if (el) {
+                    const off =
+                        el.getBoundingClientRect().top + window.scrollY - 72;
+                    window.scrollTo({ top: off, behavior: "smooth" });
+                }
+                updateTop();
+                document
+                    .querySelectorAll(".ci")
+                    .forEach((e, i) => e.classList.toggle("active", i === idx));
+            }
+
+            function prevChap() {
+                if (curChap > 0) goToChap(curChap - 1);
+            }
+            function nextChap() {
+                if (curChap < chapters.length - 1) goToChap(curChap + 1);
+            }
+            function scrollToTop() {
+                window.scrollTo({ top: 0, behavior: "smooth" });
+            }
+
+            window.addEventListener(
+                "scroll",
+                () => {
+                    const pct =
+                        (window.scrollY /
+                            (document.body.scrollHeight - window.innerHeight)) *
+                        100;
+                    document.getElementById("pfill").style.width =
+                        Math.min(pct, 100) + "%";
+                    for (let i = chapters.length - 1; i >= 0; i--) {
+                        const el = document.getElementById(`c${i}`);
+                        if (el && el.getBoundingClientRect().top <= 120) {
+                            if (curChap !== i) {
+                                curChap = i;
+                                updateTop();
+                                document
+                                    .querySelectorAll(".ci")
+                                    .forEach((e, j) =>
+                                        e.classList.toggle("active", j === i),
+                                    );
+                            }
+                            break;
+                        }
+                    }
+                },
+                { passive: true },
+            );
+
+            function openDrawer() {
+                document.getElementById("drawer").classList.add("open");
+                document.getElementById("doverlay").classList.add("open");
+            }
+            function closeDrawer() {
+                document.getElementById("drawer").classList.remove("open");
+                document.getElementById("doverlay").classList.remove("open");
+            }
+            function openSettings() {
+                document.getElementById("ssheet").classList.add("open");
+                document.getElementById("soverlay").classList.add("open");
+            }
+            function closeSettings() {
+                document.getElementById("ssheet").classList.remove("open");
+                document.getElementById("soverlay").classList.remove("open");
+            }
+
+            function changeFontSize(d) {
+                fontSize = Math.min(24, Math.max(13, fontSize + d));
+                document.documentElement.style.setProperty(
+                    "--size-body",
+                    fontSize + "px",
+                );
+                document.getElementById("fsval").textContent = fontSize;
+                save();
+            }
+            function setFont(btn, val) {
+                document
+                    .querySelectorAll(".fbtn")
+                    .forEach((b) => b.classList.remove("active"));
+                btn.classList.add("active");
+                document.documentElement.style.setProperty("--font-body", val);
+                save();
+            }
+            function setTheme(t, btn) {
+                document
+                    .querySelectorAll(".tbtn")
+                    .forEach((b) => b.classList.remove("active"));
+                btn.classList.add("active");
+                const r = document.documentElement;
+                r.classList.remove("dark");
+                const vars = [
+                    "--bg",
+                    "--surface",
+                    "--card",
+                    "--ink",
+                    "--ink2",
+                    "--ink3",
+                    "--border",
+                    "--accent",
+                    "--accent2",
+                    "--accentbg",
+                    "--shadow",
+                ];
+                if (t === "dark") {
+                    r.classList.add("dark");
+                } else if (t === "sepia") {
+                    [
+                        "#f4ece0",
+                        "#ede3d4",
+                        "#f9f3e8",
+                        "#3b2910",
+                        "#6b4c28",
+                        "#a07850",
+                        "#d4c0a0",
+                        "#8b5e3c",
+                        "#c49060",
+                        "#ede0c8",
+                        "rgba(80,50,20,.15)",
+                    ].forEach((v, i) => r.style.setProperty(vars[i], v));
+                } else {
+                    vars.forEach((v) => r.style.removeProperty(v));
+                }
+                save();
+            }
+            function save() {
+                try {
+                    localStorage.setItem("nrp", JSON.stringify({ fontSize }));
+                } catch (e) {}
+            }
+            function loadPrefs() {
+                try {
+                    const p = JSON.parse(localStorage.getItem("nrp") || "{}");
+                    if (p.fontSize) {
+                        fontSize = p.fontSize;
+                        document.documentElement.style.setProperty(
+                            "--size-body",
+                            fontSize + "px",
+                        );
+                        document.getElementById("fsval").textContent = fontSize;
+                    }
+                } catch (e) {}
+            }
+
+            function process(text) {
+                document.getElementById("empty").style.display = "none";
+                document.getElementById("reader").style.display = "";
+                curChap = 0;
+                parseNovel(text);
+                render();
+                hideLoad();
+            }
+            function hideLoad() {
+                const l = document.getElementById("loading");
+                l.style.opacity = "0";
+                setTimeout(() => (l.style.display = "none"), 500);
+            }
+
+            async function fetchNovelMarkdown() {
+                for (const fileName of ["novel.md", "NOVEL.md"]) {
+                    try {
+                        const res = await fetch(fileName, { cache: "no-store" });
+                        if (res.ok) return await res.text();
+                    } catch (e) {}
+                }
+                throw new Error("novel.md tidak ditemukan");
+            }
+
+            async function init() {
+                loadPrefs();
+                try {
+                    process(await fetchNovelMarkdown());
+                } catch (e) {
+                    hideLoad();
+                    document.getElementById("reader").style.display = "none";
+                    document.getElementById("empty").style.display = "block";
+                    document.getElementById("topbar-chap").textContent =
+                        "novel.md tidak ditemukan";
+                }
+            }
+            init();
+        </script>
+    </body>
+</html>
